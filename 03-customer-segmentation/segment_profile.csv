@@ -1,0 +1,5 @@
+segment,customers,recency_days,frequency_orders,avg_order_value,return_rate,total_spend,share_pct
+0,643,45.93,8.8,55.64,0.06,483.35,32.2
+1,385,15.73,26.24,122.87,0.03,3172.2,19.2
+2,587,157.5,2.9,40.07,0.08,114.3,29.4
+3,385,25.72,4.9,206.14,0.13,1008.88,19.2
