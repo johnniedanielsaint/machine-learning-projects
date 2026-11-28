@@ -1,0 +1,21 @@
+{
+  "horizon_days": 7,
+  "test_days": 90,
+  "results": {
+    "Seasonal naive (same weekday last week)": {
+      "mae": 37.42,
+      "rmse": 50.95,
+      "mape_pct": 9.44
+    },
+    "Ridge Regression": {
+      "mae": 23.36,
+      "rmse": 31.88,
+      "mape_pct": 5.96
+    },
+    "Gradient Boosting": {
+      "mae": 26.24,
+      "rmse": 33.52,
+      "mape_pct": 6.65
+    }
+  }
+}
