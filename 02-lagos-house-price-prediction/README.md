@@ -1,4 +1,4 @@
-# Project 2: Lagos House Price Prediction
+# Lagos House Price Prediction
 
 ## Business problem
 Property buyers, agents and investors in Lagos struggle to judge whether a listing is fairly
