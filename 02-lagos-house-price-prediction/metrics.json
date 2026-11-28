@@ -1,0 +1,33 @@
+{
+  "best_model": "Ridge Regression",
+  "results": {
+    "Baseline (median)": {
+      "cv_r2": -0.1294,
+      "test_r2": -0.123,
+      "mae_ngn_million": 122.8,
+      "rmse_ngn_million": 218.07,
+      "mape_pct": 80.27
+    },
+    "Ridge Regression": {
+      "cv_r2": 0.9536,
+      "test_r2": 0.9618,
+      "mae_ngn_million": 20.07,
+      "rmse_ngn_million": 40.23,
+      "mape_pct": 10.17
+    },
+    "Random Forest": {
+      "cv_r2": 0.9171,
+      "test_r2": 0.9369,
+      "mae_ngn_million": 26.26,
+      "rmse_ngn_million": 51.68,
+      "mape_pct": 13.08
+    },
+    "Gradient Boosting": {
+      "cv_r2": 0.9385,
+      "test_r2": 0.9477,
+      "mae_ngn_million": 22.81,
+      "rmse_ngn_million": 47.08,
+      "mape_pct": 11.26
+    }
+  }
+}
