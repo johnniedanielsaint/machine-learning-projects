@@ -1,4 +1,4 @@
-# Project 3: Customer Segmentation (K-Means)
+#  Customer Segmentation (K-Means)
 
 ## Business problem
 Treating every customer the same wastes marketing budget. This project groups customers by
