@@ -1,0 +1,3001 @@
+location,property_type,bedrooms,bathrooms,size_sqm,property_age_years,has_generator,has_security,distance_to_main_road_km,price_ngn_million
+Yaba,Flat/Apartment,3,2,127.3,16,0,0,1.52,82.2
+Ikorodu,Terraced duplex,3,2,89.5,26,0,1,0.19,40.9
+Surulere,Terraced duplex,3,2,84.4,6,1,0,0.15,94.2
+Lekki Phase 1,Detached house,5,5,207.2,17,1,1,0.42,861.6
+Lekki (Ajah),Detached house,6,5,240.5,15,1,0,0.83,495.7
+Ikorodu,Flat/Apartment,2,3,84.2,30,1,1,0.26,37.5
+Victoria Island,Detached house,5,4,161.7,25,1,0,0.48,466.3
+Ikorodu,Flat/Apartment,2,2,38.4,13,0,1,1.37,21.6
+Surulere,Terraced duplex,3,2,98.9,20,1,1,1.36,91.3
+Ikeja GRA,Detached house,6,5,181.0,12,0,1,1.91,556.7
+Lekki (Ajah),Terraced duplex,3,4,131.9,1,1,1,2.94,214.1
+Lekki Phase 1,Terraced duplex,3,2,99.3,23,1,1,0.83,209.9
+Lekki Phase 1,Flat/Apartment,1,1,45.7,8,1,0,2.62,66.5
+Lekki (Ajah),Terraced duplex,4,4,151.5,30,0,1,0.04,195.4
+Ikeja GRA,Flat/Apartment,3,3,114.9,20,0,1,1.09,129.5
+Yaba,Flat/Apartment,2,1,72.8,10,1,0,1.22,62.6
+Maryland,Flat/Apartment,1,1,30.0,7,0,0,0.63,38.8
+Surulere,Detached house,5,5,200.5,7,1,0,1.12,304.3
+Yaba,Terraced duplex,4,3,188.9,28,1,0,2.38,194.8
+Maryland,Terraced duplex,4,3,145.4,25,1,0,0.28,147.2
+Lekki Phase 1,Flat/Apartment,2,3,70.8,22,0,0,0.24,105.6
+Lekki Phase 1,Flat/Apartment,1,1,48.5,8,1,0,0.16,92.2
+Yaba,Detached house,5,4,136.2,21,1,1,0.97,293.0
+Victoria Island,Flat/Apartment,3,4,94.8,4,1,1,1.77,230.6
+Victoria Island,Detached house,4,4,170.6,7,1,1,2.77,819.8
+Ikeja GRA,Flat/Apartment,3,4,140.8,17,1,1,0.07,205.7
+Ikeja GRA,Flat/Apartment,2,1,102.5,22,1,1,0.76,124.9
+Maryland,Flat/Apartment,1,2,30.0,9,1,1,0.8,59.2
+Yaba,Flat/Apartment,1,2,40.9,22,1,1,2.76,52.9
+Ikeja GRA,Flat/Apartment,3,2,71.8,3,1,0,0.97,129.7
+Ikeja GRA,Flat/Apartment,2,3,79.6,23,0,0,1.82,90.9
+Lekki Phase 1,Terraced duplex,3,3,114.6,19,0,1,0.02,237.4
+Victoria Island,Flat/Apartment,1,1,36.2,7,1,1,2.47,99.8
+Lekki Phase 1,Flat/Apartment,3,3,125.2,12,1,0,0.23,182.3
+Surulere,Flat/Apartment,3,3,144.9,10,1,1,0.33,100.6
+Lekki Phase 1,Flat/Apartment,3,3,87.3,3,0,1,2.16,135.0
+Lekki (Ajah),Flat/Apartment,3,4,123.1,29,0,1,4.1,81.8
+Victoria Island,Flat/Apartment,2,3,74.1,9,1,1,0.4,180.4
+Ikorodu,Terraced duplex,4,3,153.8,24,0,1,0.81,69.5
+Ikoyi,Flat/Apartment,3,3,78.0,12,0,0,1.05,130.3
+Lekki Phase 1,Flat/Apartment,2,2,92.2,15,1,1,2.54,130.5
+Ikorodu,Terraced duplex,4,5,135.1,4,1,1,0.6,100.0
+Ikeja GRA,Flat/Apartment,2,1,85.6,26,0,0,0.84,88.4
+Ikorodu,Detached house,6,5,191.5,21,0,1,3.24,139.9
+Yaba,Terraced duplex,4,5,121.6,28,1,1,0.84,120.9
+Surulere,Flat/Apartment,2,2,92.4,1,1,1,0.79,60.4
+Victoria Island,Flat/Apartment,1,2,37.0,10,0,1,0.1,119.7
+Ikeja GRA,Terraced duplex,4,5,183.7,13,1,1,0.31,405.3
+Ikeja GRA,Flat/Apartment,3,3,146.8,29,0,1,0.19,174.6
+Ikorodu,Terraced duplex,3,4,106.2,9,0,0,0.52,51.3
+Lekki (Ajah),Detached house,4,5,170.2,28,1,1,0.37,382.0
+Yaba,Terraced duplex,3,3,55.9,28,0,1,0.36,72.6
+Victoria Island,Flat/Apartment,2,3,91.7,27,1,1,1.58,152.5
+Lekki (Ajah),Detached house,5,6,189.8,3,1,1,0.75,536.5
+Lekki (Ajah),Flat/Apartment,1,1,57.9,15,1,1,0.57,68.4
+Ikoyi,Flat/Apartment,2,2,74.8,2,1,1,0.66,221.3
+Ikorodu,Flat/Apartment,2,3,82.6,21,0,1,1.44,25.3
+Lekki (Ajah),Terraced duplex,4,4,128.1,10,0,0,0.03,150.1
+Maryland,Detached house,5,5,191.6,20,0,1,0.28,373.7
+Yaba,Terraced duplex,3,2,117.2,29,1,1,1.01,123.8
+Yaba,Flat/Apartment,2,3,85.3,1,1,0,0.82,88.2
+Yaba,Detached house,5,6,145.9,14,0,0,0.56,241.3
+Yaba,Flat/Apartment,1,1,55.4,30,0,1,1.33,46.6
+Ikoyi,Flat/Apartment,1,1,30.0,27,1,0,1.15,87.9
+Lekki (Ajah),Terraced duplex,4,5,182.2,5,0,1,0.37,293.5
+Lekki Phase 1,Flat/Apartment,2,3,79.6,1,1,1,0.53,190.8
+Lekki (Ajah),Flat/Apartment,3,4,124.0,30,1,1,1.0,97.3
+Victoria Island,Terraced duplex,3,3,113.0,24,0,1,0.74,274.9
+Maryland,Terraced duplex,3,2,113.9,14,1,1,2.4,144.0
+Lekki Phase 1,Detached house,4,4,124.7,22,1,0,2.82,372.2
+Yaba,Flat/Apartment,1,1,30.0,13,0,1,0.24,40.4
+Lekki (Ajah),Detached house,5,4,221.6,30,1,1,0.97,381.9
+Ikorodu,Terraced duplex,3,3,93.5,21,1,0,1.51,37.0
+Yaba,Flat/Apartment,3,4,82.5,5,0,1,0.61,99.5
+Ikoyi,Flat/Apartment,1,2,37.5,16,1,0,2.09,107.5
+Ikorodu,Terraced duplex,3,2,120.9,3,0,1,1.8,65.1
+Maryland,Flat/Apartment,2,1,85.1,15,1,1,2.59,63.4
+Ikorodu,Flat/Apartment,1,2,36.6,30,1,1,0.03,18.8
+Yaba,Detached house,4,3,158.2,11,1,0,3.9,263.7
+Ikoyi,Flat/Apartment,1,2,46.0,28,1,1,0.71,106.3
+Lekki Phase 1,Flat/Apartment,2,2,97.0,1,1,1,0.6,198.4
+Maryland,Flat/Apartment,3,2,130.1,15,1,1,1.32,102.4
+Yaba,Detached house,6,5,242.2,24,0,1,1.97,483.4
+Lekki Phase 1,Terraced duplex,3,4,123.1,27,0,1,7.86,185.3
+Ikorodu,Flat/Apartment,2,2,75.7,16,0,1,2.71,27.9
+Yaba,Detached house,6,6,233.5,25,1,1,1.38,518.6
+Yaba,Flat/Apartment,2,2,69.2,25,0,0,0.63,59.0
+Lekki (Ajah),Terraced duplex,4,3,126.9,17,0,1,2.19,172.7
+Lekki (Ajah),Flat/Apartment,3,3,94.1,22,0,1,1.73,79.8
+Lekki Phase 1,Terraced duplex,3,3,110.6,14,1,1,2.43,276.7
+Victoria Island,Terraced duplex,3,2,97.2,4,1,1,0.25,253.3
+Ikorodu,Detached house,6,7,251.7,0,0,1,0.43,395.1
+Ikeja GRA,Flat/Apartment,3,4,117.2,7,0,1,0.54,175.5
+Ikeja GRA,Flat/Apartment,2,2,67.6,20,1,1,2.53,87.9
+Lekki (Ajah),Terraced duplex,3,2,109.0,27,1,1,2.15,119.4
+Surulere,Detached house,5,6,225.4,23,0,0,0.56,435.1
+Victoria Island,Flat/Apartment,2,2,64.5,0,1,1,2.26,173.9
+Lekki (Ajah),Flat/Apartment,3,4,132.7,18,1,0,3.7,113.0
+Victoria Island,Flat/Apartment,3,2,111.3,27,1,1,0.79,210.3
+Ikoyi,Detached house,4,5,170.0,23,0,1,0.25,873.9
+Maryland,Flat/Apartment,1,1,35.9,18,0,1,0.05,44.6
+Yaba,Flat/Apartment,3,4,125.0,14,1,1,0.51,108.7
+Lekki (Ajah),Flat/Apartment,1,1,32.3,11,0,0,1.1,51.7
+Ikeja GRA,Detached house,4,3,144.8,7,0,1,1.28,470.6
+Ikorodu,Flat/Apartment,1,1,30.0,23,0,1,0.75,18.4
+Lekki (Ajah),Terraced duplex,4,5,156.8,29,1,1,0.6,235.3
+Yaba,Terraced duplex,4,4,109.3,16,1,0,1.82,112.1
+Surulere,Flat/Apartment,3,4,124.8,2,1,0,0.55,83.1
+Lekki (Ajah),Terraced duplex,3,3,102.1,25,1,1,0.64,121.2
+Ikeja GRA,Flat/Apartment,1,1,46.3,8,1,0,0.05,74.6
+Surulere,Flat/Apartment,2,3,68.6,15,1,1,1.63,53.4
+Ikorodu,Flat/Apartment,2,3,83.0,6,1,1,0.1,42.7
+Ikoyi,Flat/Apartment,2,3,79.5,18,1,1,0.53,170.3
+Maryland,Terraced duplex,4,3,130.5,18,0,1,1.08,136.5
+Victoria Island,Flat/Apartment,2,1,88.9,1,1,1,1.07,167.0
+Surulere,Flat/Apartment,3,2,129.2,14,0,1,0.87,60.5
+Ikorodu,Detached house,4,5,179.1,20,0,1,0.35,178.0
+Ikoyi,Flat/Apartment,3,3,128.2,17,1,1,0.89,292.6
+Lekki (Ajah),Flat/Apartment,2,1,61.2,3,1,0,0.12,76.2
+Ikorodu,Terraced duplex,3,2,77.6,14,0,1,0.86,43.7
+Victoria Island,Flat/Apartment,2,3,73.2,26,1,1,1.48,146.6
+Yaba,Flat/Apartment,3,2,134.9,18,1,0,0.46,94.7
+Surulere,Flat/Apartment,1,1,30.0,10,1,0,1.57,40.8
+Ikeja GRA,Terraced duplex,4,4,133.8,3,1,0,2.89,228.5
+Surulere,Flat/Apartment,2,1,85.4,20,0,1,0.19,53.7
+Lekki Phase 1,Detached house,4,5,138.2,11,1,1,0.47,505.5
+Lekki Phase 1,Terraced duplex,3,4,72.7,21,0,1,0.35,188.3
+Lekki (Ajah),Flat/Apartment,1,1,30.0,16,0,0,3.93,37.7
+Lekki Phase 1,Detached house,6,6,254.5,27,1,1,2.11,840.9
+Lekki (Ajah),Flat/Apartment,1,2,30.0,18,1,0,0.29,45.8
+Maryland,Flat/Apartment,3,2,150.0,13,1,0,0.07,100.4
+Yaba,Detached house,5,5,144.0,13,0,1,0.79,295.8
+Lekki (Ajah),Flat/Apartment,2,3,76.2,21,0,1,2.5,71.2
+Lekki Phase 1,Flat/Apartment,3,3,111.6,1,1,0,0.59,164.7
+Maryland,Terraced duplex,4,4,148.4,3,1,1,0.39,226.1
+Lekki (Ajah),Terraced duplex,4,3,111.0,21,1,1,0.45,122.4
+Maryland,Terraced duplex,3,3,101.1,18,1,1,1.51,107.9
+Ikeja GRA,Flat/Apartment,2,1,65.2,15,1,1,0.98,100.3
+Ikeja GRA,Flat/Apartment,1,2,62.1,28,1,0,0.49,92.2
+Ikorodu,Flat/Apartment,2,3,76.6,29,0,0,2.01,25.7
+Surulere,Flat/Apartment,1,2,53.7,23,1,0,4.38,36.8
+Yaba,Flat/Apartment,3,4,79.9,10,1,1,0.23,83.6
+Lekki (Ajah),Terraced duplex,3,2,141.6,2,1,1,0.24,205.6
+Ikorodu,Flat/Apartment,2,2,80.7,21,1,1,1.47,34.3
+Lekki (Ajah),Flat/Apartment,1,1,40.7,23,1,0,2.07,43.8
+Maryland,Detached house,6,7,280.6,1,1,0,0.86,931.1
+Victoria Island,Flat/Apartment,1,2,30.0,19,0,1,0.52,105.6
+Lekki (Ajah),Detached house,6,6,207.5,21,1,1,0.41,601.0
+Ikeja GRA,Terraced duplex,3,4,101.2,23,0,1,1.04,211.4
+Maryland,Terraced duplex,3,2,107.0,2,0,0,1.42,138.3
+Lekki Phase 1,Flat/Apartment,1,1,40.3,9,1,0,0.34,96.8
+Surulere,Terraced duplex,4,5,104.9,19,1,1,1.56,97.8
+Yaba,Flat/Apartment,3,2,111.5,26,1,1,3.97,62.9
+Surulere,Flat/Apartment,2,3,88.4,19,0,0,0.57,53.9
+Yaba,Detached house,6,6,164.4,2,1,1,3.55,335.0
+Maryland,Flat/Apartment,1,1,30.0,22,1,1,0.13,34.3
+Lekki (Ajah),Flat/Apartment,1,2,30.9,30,0,1,0.22,41.4
+Lekki (Ajah),Terraced duplex,3,4,85.2,15,1,0,1.34,146.2
+Lekki Phase 1,Flat/Apartment,3,3,99.3,29,1,1,1.43,132.7
+Victoria Island,Flat/Apartment,2,2,79.7,15,1,1,0.9,165.2
+Lekki Phase 1,Detached house,6,5,270.3,16,1,1,1.33,1301.7
+Maryland,Flat/Apartment,1,2,44.1,3,1,1,0.12,64.7
+Ikorodu,Flat/Apartment,2,2,102.4,19,1,1,0.8,33.7
+Ikoyi,Detached house,5,6,162.5,7,1,0,0.35,899.4
+Yaba,Flat/Apartment,1,1,32.7,16,1,0,0.05,49.9
+Ikeja GRA,Flat/Apartment,1,2,35.8,24,1,0,5.51,58.2
+Yaba,Detached house,4,5,123.5,27,0,1,0.59,212.6
+Yaba,Flat/Apartment,3,2,112.1,29,1,1,0.56,80.6
+Lekki (Ajah),Detached house,5,5,139.5,7,1,1,1.4,350.3
+Maryland,Detached house,4,5,157.8,10,1,1,0.29,292.8
+Ikeja GRA,Detached house,4,4,143.4,21,1,1,2.5,302.5
+Yaba,Flat/Apartment,3,2,114.6,16,0,0,2.79,69.7
+Yaba,Flat/Apartment,2,2,80.1,21,0,1,0.66,64.4
+Lekki Phase 1,Terraced duplex,3,4,113.5,8,0,1,4.81,247.8
+Victoria Island,Detached house,6,5,262.0,27,1,0,0.18,1158.2
+Lekki (Ajah),Flat/Apartment,1,1,45.8,8,0,0,0.25,54.9
+Surulere,Flat/Apartment,3,4,122.1,7,1,0,0.43,89.0
+Ikorodu,Flat/Apartment,3,4,,24,0,0,5.29,26.7
+Surulere,Flat/Apartment,3,2,97.5,2,1,0,0.17,68.3
+Ikoyi,Flat/Apartment,3,4,114.7,25,1,0,0.4,225.4
+Maryland,Flat/Apartment,2,2,67.0,19,1,0,1.46,58.3
+Surulere,Terraced duplex,3,3,131.7,19,1,1,0.82,118.3
+Ikorodu,Flat/Apartment,1,1,31.7,14,1,1,1.85,22.1
+Ikeja GRA,Flat/Apartment,2,2,60.5,26,0,1,2.87,71.9
+Maryland,Flat/Apartment,3,2,87.5,18,1,1,0.87,65.5
+Victoria Island,Flat/Apartment,2,2,78.3,0,1,0,0.27,165.7
+Victoria Island,Flat/Apartment,2,2,63.9,10,0,1,0.25,129.1
+Victoria Island,Detached house,4,5,170.4,28,0,1,0.55,694.4
+Lekki Phase 1,Flat/Apartment,3,2,93.4,10,1,1,0.7,163.6
+Lekki Phase 1,Flat/Apartment,2,1,95.9,3,1,1,2.95,148.0
+Lekki Phase 1,Terraced duplex,4,5,176.8,6,0,0,3.63,383.0
+Yaba,Detached house,4,5,118.1,0,1,1,4.78,248.0
+Victoria Island,Terraced duplex,3,3,142.9,30,1,1,0.43,395.1
+Yaba,Terraced duplex,3,3,99.1,3,1,0,1.58,142.9
+Lekki Phase 1,Flat/Apartment,1,1,35.0,12,1,1,1.56,86.8
+Yaba,Flat/Apartment,1,1,38.8,7,1,1,0.17,63.2
+Victoria Island,Flat/Apartment,2,3,69.0,1,1,0,2.09,132.4
+Lekki (Ajah),Terraced duplex,4,5,164.9,16,1,1,0.66,227.2
+Maryland,Terraced duplex,4,5,114.1,3,0,1,2.22,138.4
+Ikeja GRA,Flat/Apartment,1,1,35.6,1,0,1,0.63,91.7
+Ikorodu,Detached house,6,6,206.5,1,0,1,1.47,235.1
+Yaba,Terraced duplex,3,2,110.5,28,1,0,2.1,88.2
+Yaba,Terraced duplex,3,2,120.1,8,1,1,2.07,134.3
+Lekki Phase 1,Flat/Apartment,3,4,91.5,13,1,0,2.8,115.0
+Yaba,Flat/Apartment,1,1,30.0,14,1,1,0.08,43.0
+Victoria Island,Flat/Apartment,2,3,77.2,30,1,0,0.29,115.4
+Surulere,Detached house,6,6,221.7,30,1,0,1.01,341.1
+Maryland,Terraced duplex,3,2,103.2,22,1,1,1.51,108.8
+Ikorodu,Detached house,5,5,141.1,26,1,1,1.43,126.8
+Victoria Island,Detached house,6,7,244.0,7,1,0,0.34,1872.1
+Lekki (Ajah),Terraced duplex,3,3,125.6,6,0,1,0.18,193.1
+Lekki (Ajah),Flat/Apartment,2,2,65.1,6,0,0,4.63,45.2
+Ikoyi,Terraced duplex,4,5,138.3,1,0,0,0.3,431.2
+Yaba,Flat/Apartment,2,1,82.5,25,1,1,1.25,74.4
+Surulere,Terraced duplex,3,4,91.6,8,0,1,1.96,98.2
+Lekki (Ajah),Flat/Apartment,1,1,32.3,17,1,1,1.23,51.8
+Ikorodu,Detached house,4,5,121.0,11,1,1,4.18,109.8
+Surulere,Detached house,5,4,208.1,2,0,0,2.0,284.4
+Ikoyi,Flat/Apartment,3,4,96.1,3,0,1,0.12,258.5
+Surulere,Terraced duplex,3,3,111.7,8,1,1,1.65,113.7
+Ikorodu,Detached house,4,3,153.4,25,1,1,0.1,109.4
+Lekki Phase 1,Flat/Apartment,3,3,,3,1,1,0.11,214.3
+Yaba,Terraced duplex,4,4,156.4,29,1,0,1.09,189.5
+Yaba,Flat/Apartment,1,1,30.0,18,0,1,0.09,43.6
+Yaba,Terraced duplex,3,3,96.3,26,1,0,0.54,85.6
+Victoria Island,Detached house,4,5,145.2,27,0,0,0.89,468.4
+Yaba,Terraced duplex,3,2,108.9,10,1,1,0.87,123.7
+Yaba,Flat/Apartment,1,1,38.4,11,0,0,0.08,35.2
+Ikorodu,Terraced duplex,3,4,90.6,19,1,1,0.79,53.3
+Surulere,Terraced duplex,4,3,184.4,0,0,1,0.15,227.2
+Lekki (Ajah),Flat/Apartment,2,2,90.9,0,0,1,0.38,85.3
+Surulere,Flat/Apartment,3,4,99.8,29,0,1,1.62,56.2
+Ikorodu,Flat/Apartment,3,3,110.1,7,1,0,2.7,41.7
+Ikorodu,Flat/Apartment,3,3,88.7,25,0,1,0.03,31.6
+Lekki Phase 1,Flat/Apartment,1,1,30.0,27,1,0,0.18,65.9
+Victoria Island,Terraced duplex,4,5,109.1,1,0,1,1.98,337.7
+Yaba,Detached house,5,5,197.0,3,0,1,1.81,435.2
+Lekki Phase 1,Flat/Apartment,1,1,45.8,8,1,1,2.17,98.1
+Yaba,Terraced duplex,3,3,91.4,3,0,1,0.45,138.4
+Maryland,Terraced duplex,4,4,155.5,11,0,1,0.95,176.5
+Lekki (Ajah),Terraced duplex,4,5,166.5,24,0,1,3.37,167.1
+Lekki Phase 1,Terraced duplex,4,3,153.6,30,1,1,1.32,295.2
+Lekki (Ajah),Flat/Apartment,1,2,46.3,15,0,1,1.22,50.9
+Yaba,Detached house,4,5,144.6,1,0,1,0.08,427.4
+Ikoyi,Flat/Apartment,3,2,113.8,24,1,0,4.05,158.7
+Lekki (Ajah),Flat/Apartment,3,2,148.3,30,0,1,1.23,124.6
+Ikoyi,Flat/Apartment,3,2,118.1,27,0,1,0.72,197.5
+Yaba,Terraced duplex,4,5,150.9,19,1,1,2.08,193.5
+Ikorodu,Terraced duplex,4,3,145.1,2,0,1,2.47,95.8
+Lekki (Ajah),Flat/Apartment,3,3,96.6,12,1,0,3.15,82.6
+Lekki (Ajah),Detached house,4,3,168.0,29,1,0,0.91,249.8
+Ikeja GRA,Terraced duplex,4,5,161.6,12,1,1,0.23,359.4
+Lekki Phase 1,Detached house,5,6,172.4,23,0,1,4.34,448.9
+Lekki Phase 1,Flat/Apartment,1,1,43.4,20,1,1,1.9,76.6
+Lekki (Ajah),Flat/Apartment,2,1,55.5,10,0,1,0.1,68.8
+Lekki (Ajah),Flat/Apartment,3,4,68.5,9,1,0,4.67,49.2
+Victoria Island,Terraced duplex,4,3,195.9,20,1,1,0.79,665.0
+Surulere,Flat/Apartment,2,1,84.4,9,0,1,0.3,65.0
+Yaba,Flat/Apartment,2,1,79.2,18,1,1,0.56,65.2
+Lekki (Ajah),Flat/Apartment,1,2,48.3,24,0,1,2.03,59.5
+Victoria Island,Flat/Apartment,1,1,31.1,3,0,1,3.01,131.3
+Surulere,Flat/Apartment,1,1,48.7,10,1,1,2.76,48.8
+Ikoyi,Flat/Apartment,2,1,75.1,17,1,1,0.35,122.1
+Ikoyi,Detached house,6,5,246.0,25,0,1,1.48,966.0
+Ikoyi,Flat/Apartment,2,1,65.5,1,1,1,2.26,182.5
+Victoria Island,Detached house,6,7,194.6,10,1,1,2.18,909.5
+Ikorodu,Detached house,6,5,225.0,8,0,1,2.89,247.8
+Lekki Phase 1,Flat/Apartment,3,2,114.2,21,1,1,0.89,149.7
+Lekki (Ajah),Terraced duplex,4,4,179.4,21,1,0,1.4,219.3
+Ikorodu,Terraced duplex,4,4,163.6,0,1,1,0.03,121.1
+Yaba,Flat/Apartment,2,3,82.1,20,0,0,2.41,58.3
+Lekki Phase 1,Terraced duplex,4,5,172.4,16,0,1,1.0,323.7
+Lekki (Ajah),Detached house,6,5,204.4,2,1,0,0.61,510.5
+Ikorodu,Flat/Apartment,2,1,69.2,13,1,1,1.27,27.5
+Lekki (Ajah),Detached house,6,7,251.5,19,0,1,1.64,735.3
+Surulere,Flat/Apartment,2,1,63.9,24,1,1,0.7,40.5
+Victoria Island,Flat/Apartment,1,2,,29,0,1,0.13,99.6
+Surulere,Flat/Apartment,2,1,66.6,18,1,0,4.53,39.9
+Surulere,Flat/Apartment,1,1,,26,0,1,0.81,30.3
+Ikorodu,Flat/Apartment,2,2,60.6,20,0,1,1.25,23.4
+Yaba,Flat/Apartment,3,3,104.4,3,0,1,0.17,103.4
+Lekki (Ajah),Flat/Apartment,2,3,72.0,5,1,1,1.77,81.2
+Victoria Island,Detached house,6,7,200.1,25,0,0,0.35,900.5
+Ikeja GRA,Detached house,6,7,176.6,26,0,1,1.53,459.9
+Surulere,Flat/Apartment,1,1,40.7,2,0,1,1.27,38.0
+Lekki Phase 1,Flat/Apartment,2,1,,25,1,1,1.09,95.4
+Lekki Phase 1,Terraced duplex,4,3,95.9,25,0,1,3.78,165.7
+Ikeja GRA,Flat/Apartment,1,1,30.0,16,0,1,0.84,79.5
+Surulere,Flat/Apartment,3,2,141.7,12,1,1,0.73,111.4
+Ikorodu,Terraced duplex,3,3,111.6,20,1,1,1.04,49.0
+Ikoyi,Flat/Apartment,3,4,143.0,2,0,1,0.4,356.7
+Lekki Phase 1,Terraced duplex,3,4,100.0,8,1,0,0.03,245.4
+Surulere,Terraced duplex,3,4,115.3,12,0,1,0.1,117.9
+Yaba,Flat/Apartment,2,3,73.1,8,1,1,0.21,90.4
+Surulere,Flat/Apartment,3,3,127.8,9,1,1,0.08,120.1
+Maryland,Flat/Apartment,1,1,48.7,17,1,1,5.62,40.9
+Maryland,Flat/Apartment,2,1,54.7,7,1,0,0.53,53.8
+Ikorodu,Detached house,6,5,238.0,13,1,1,0.26,313.6
+Surulere,Terraced duplex,4,3,119.2,21,1,1,1.1,115.5
+Lekki (Ajah),Flat/Apartment,2,3,92.2,3,0,1,0.44,95.0
+Yaba,Terraced duplex,4,4,149.0,2,1,1,0.41,251.7
+Lekki Phase 1,Terraced duplex,4,5,135.0,27,1,1,0.3,336.3
+Surulere,Flat/Apartment,3,4,111.0,20,1,0,0.78,64.2
+Surulere,Flat/Apartment,3,2,94.2,22,0,1,1.46,61.9
+Surulere,Flat/Apartment,3,3,96.4,10,1,1,1.1,65.4
+Lekki (Ajah),Detached house,6,7,166.1,5,0,1,3.31,438.9
+Lekki (Ajah),Flat/Apartment,1,1,48.3,5,1,0,1.73,50.8
+Lekki (Ajah),Flat/Apartment,1,2,49.3,28,0,0,0.42,40.3
+Victoria Island,Detached house,5,5,195.0,15,1,1,0.2,816.8
+Ikorodu,Flat/Apartment,2,3,112.4,17,1,1,2.73,40.2
+Ikeja GRA,Detached house,6,7,270.0,7,0,1,2.94,1214.5
+Lekki (Ajah),Flat/Apartment,1,1,30.0,14,1,0,1.64,43.5
+Ikeja GRA,Flat/Apartment,1,1,39.7,10,0,0,0.91,68.8
+Surulere,Flat/Apartment,1,1,40.0,26,1,1,2.13,32.6
+Lekki (Ajah),Detached house,6,6,236.0,8,1,0,0.58,595.9
+Ikorodu,Terraced duplex,4,3,156.8,3,1,1,0.42,102.2
+Maryland,Flat/Apartment,2,1,87.0,20,0,0,2.63,51.7
+Lekki (Ajah),Flat/Apartment,1,1,52.4,2,0,1,0.78,60.3
+Ikoyi,Flat/Apartment,3,3,76.4,4,0,0,3.05,160.9
+Surulere,Flat/Apartment,3,4,86.8,30,1,0,0.29,45.2
+Maryland,Flat/Apartment,2,1,51.9,22,0,0,1.62,33.9
+Ikoyi,Terraced duplex,4,3,161.8,3,0,0,4.7,440.7
+Surulere,Flat/Apartment,3,4,83.6,21,1,1,0.31,56.1
+Ikorodu,Flat/Apartment,3,4,99.7,13,1,1,0.35,46.4
+Maryland,Flat/Apartment,1,2,45.4,27,0,1,2.97,34.8
+Ikoyi,Flat/Apartment,3,2,119.0,30,0,0,1.47,135.1
+Victoria Island,Detached house,5,6,221.7,2,0,1,2.9,1022.4
+Maryland,Flat/Apartment,2,3,78.5,9,0,1,0.04,66.4
+Ikoyi,Terraced duplex,3,3,117.9,27,1,1,0.54,353.7
+Lekki Phase 1,Flat/Apartment,2,2,83.1,28,1,1,1.61,100.9
+Yaba,Terraced duplex,4,3,147.5,9,0,1,0.77,184.5
+Lekki (Ajah),Terraced duplex,3,4,98.4,5,0,0,1.12,122.9
+Surulere,Flat/Apartment,1,2,30.0,29,1,0,5.29,25.4
+Lekki Phase 1,Terraced duplex,4,4,150.3,27,1,1,1.75,248.5
+Maryland,Detached house,5,6,138.4,6,0,0,0.13,301.0
+Lekki Phase 1,Terraced duplex,4,3,162.3,0,1,1,0.15,450.2
+Surulere,Terraced duplex,4,4,122.2,18,1,1,0.54,113.5
+Victoria Island,Flat/Apartment,3,2,130.1,15,1,1,0.84,255.3
+Ikeja GRA,Flat/Apartment,1,1,32.8,7,1,1,1.06,69.3
+Victoria Island,Terraced duplex,3,2,96.5,28,1,1,0.36,205.4
+Lekki (Ajah),Detached house,6,6,189.5,27,1,1,1.08,399.0
+Lekki (Ajah),Flat/Apartment,1,1,30.0,24,0,0,1.18,44.6
+Surulere,Flat/Apartment,2,1,66.1,0,1,1,0.92,54.9
+Lekki (Ajah),Flat/Apartment,3,4,127.0,21,1,1,2.9,126.7
+Victoria Island,Terraced duplex,3,2,99.9,0,1,0,0.8,327.9
+Maryland,Flat/Apartment,2,3,37.1,14,0,1,1.83,42.6
+Ikorodu,Detached house,6,5,197.7,26,1,1,3.71,168.9
+Maryland,Terraced duplex,4,5,168.6,24,1,1,0.99,223.6
+Lekki Phase 1,Detached house,5,6,196.3,18,1,0,0.75,625.5
+Lekki (Ajah),Terraced duplex,3,2,126.1,22,1,0,1.88,145.0
+Lekki Phase 1,Terraced duplex,3,2,109.5,4,1,1,1.58,211.4
+Ikoyi,Detached house,6,7,228.0,4,0,1,1.61,1752.4
+Victoria Island,Flat/Apartment,1,1,34.5,20,0,1,2.94,99.9
+Ikeja GRA,Terraced duplex,3,4,131.3,22,1,1,0.22,301.7
+Ikoyi,Flat/Apartment,3,3,110.4,24,0,1,0.49,216.9
+Lekki Phase 1,Terraced duplex,4,5,123.8,25,1,1,0.66,273.7
+Ikorodu,Flat/Apartment,1,1,38.7,5,1,0,1.52,19.7
+Ikeja GRA,Terraced duplex,4,4,124.6,20,1,1,0.27,297.2
+Lekki Phase 1,Flat/Apartment,2,3,49.9,7,1,0,0.68,117.7
+Yaba,Terraced duplex,4,3,144.7,7,1,1,0.88,213.1
+Lekki Phase 1,Terraced duplex,4,3,177.0,22,1,0,0.47,315.9
+Ikeja GRA,Detached house,5,4,166.9,12,1,1,0.48,415.4
+Lekki Phase 1,Detached house,4,5,159.5,16,1,1,0.64,610.7
+Ikeja GRA,Flat/Apartment,3,3,114.5,6,0,1,0.22,149.4
+Yaba,Terraced duplex,3,4,97.0,11,1,1,1.57,131.1
+Ikeja GRA,Flat/Apartment,3,2,101.0,11,1,1,1.22,147.9
+Lekki (Ajah),Flat/Apartment,2,3,59.4,0,1,1,0.03,72.9
+Surulere,Terraced duplex,4,3,154.6,12,1,1,0.17,167.7
+Ikorodu,Detached house,6,6,,3,1,1,1.14,390.2
+Lekki Phase 1,Terraced duplex,3,4,79.0,24,1,1,0.93,168.8
+Ikoyi,Flat/Apartment,2,1,71.1,0,0,1,2.48,178.5
+Ikoyi,Terraced duplex,4,4,105.8,23,1,1,0.65,257.1
+Maryland,Terraced duplex,4,5,124.7,2,0,1,0.28,164.8
+Maryland,Terraced duplex,3,3,114.0,5,1,1,1.88,138.9
+Lekki Phase 1,Flat/Apartment,2,3,87.5,9,0,1,2.26,153.8
+Maryland,Detached house,6,5,223.4,25,1,1,0.29,444.1
+Lekki Phase 1,Flat/Apartment,3,4,107.5,24,0,1,0.4,162.2
+Ikeja GRA,Detached house,4,5,153.5,21,1,0,0.62,364.1
+Ikeja GRA,Terraced duplex,4,3,125.6,30,1,0,1.97,145.3
+Maryland,Terraced duplex,4,5,133.7,10,1,1,5.66,145.4
+Victoria Island,Detached house,6,6,178.8,23,1,1,1.24,933.2
+Lekki (Ajah),Detached house,5,4,190.0,18,1,1,0.11,429.5
+Yaba,Detached house,5,4,196.9,25,1,1,1.91,328.6
+Victoria Island,Flat/Apartment,2,1,50.0,3,1,0,1.93,112.9
+Lekki Phase 1,Flat/Apartment,2,1,83.7,26,0,1,3.38,109.6
+Ikeja GRA,Terraced duplex,4,5,124.1,5,1,0,3.0,264.5
+Ikorodu,Detached house,5,6,202.0,26,1,1,2.12,155.6
+Surulere,Terraced duplex,3,2,98.9,8,1,0,0.58,73.7
+Ikorodu,Flat/Apartment,3,4,89.3,0,0,1,1.7,55.1
+Surulere,Flat/Apartment,1,1,54.7,24,1,0,0.48,37.7
+Surulere,Flat/Apartment,3,4,100.6,5,0,1,0.38,79.1
+Ikorodu,Terraced duplex,3,2,100.4,5,0,1,0.62,62.8
+Surulere,Detached house,6,5,200.0,27,1,1,1.51,288.5
+Surulere,Flat/Apartment,3,2,123.9,8,1,1,1.04,84.2
+Lekki (Ajah),Flat/Apartment,2,2,96.1,30,1,1,2.51,66.7
+Lekki Phase 1,Flat/Apartment,2,3,71.7,15,1,1,0.68,101.8
+Surulere,Flat/Apartment,3,2,92.3,8,0,1,0.6,61.7
+Lekki Phase 1,Flat/Apartment,2,3,80.2,12,1,1,0.55,135.3
+Maryland,Flat/Apartment,2,3,60.0,20,0,0,0.68,56.3
+Yaba,Flat/Apartment,3,3,106.7,6,1,0,2.03,100.3
+Lekki (Ajah),Detached house,4,3,162.0,9,1,1,0.54,326.1
+Maryland,Flat/Apartment,1,1,45.2,16,1,1,0.59,49.4
+Ikoyi,Detached house,6,6,168.6,6,1,1,0.22,1015.1
+Ikeja GRA,Flat/Apartment,1,2,35.8,30,0,0,0.83,73.0
+Victoria Island,Flat/Apartment,1,2,33.3,19,1,1,0.13,125.4
+Maryland,Terraced duplex,4,4,156.2,15,1,1,1.82,169.2
+Yaba,Flat/Apartment,1,2,36.4,7,0,0,0.36,58.6
+Surulere,Detached house,6,5,200.9,26,1,1,0.3,279.1
+Lekki Phase 1,Detached house,4,5,163.3,26,1,0,0.35,549.9
+Surulere,Detached house,4,3,121.4,26,1,0,0.28,142.4
+Surulere,Flat/Apartment,1,1,42.7,7,1,1,0.98,39.2
+Yaba,Terraced duplex,3,4,91.0,4,0,1,0.9,124.3
+Maryland,Terraced duplex,3,2,124.2,23,0,1,0.48,114.0
+Lekki (Ajah),Detached house,6,6,192.7,15,0,1,3.55,435.8
+Lekki (Ajah),Flat/Apartment,1,2,30.0,17,1,0,0.55,54.6
+Surulere,Flat/Apartment,1,1,30.0,13,1,1,0.15,32.0
+Ikorodu,Terraced duplex,4,5,147.7,17,0,1,0.4,82.1
+Lekki (Ajah),Flat/Apartment,1,1,49.0,25,0,1,0.83,54.0
+Yaba,Flat/Apartment,2,2,81.3,3,1,1,2.64,83.4
+Lekki Phase 1,Flat/Apartment,2,1,62.6,21,0,0,0.47,91.6
+Yaba,Terraced duplex,3,4,83.4,9,0,0,0.64,115.0
+Surulere,Flat/Apartment,3,3,110.9,19,0,0,0.7,67.0
+Victoria Island,Terraced duplex,3,3,107.6,16,1,0,0.94,305.0
+Surulere,Terraced duplex,3,2,136.8,27,1,0,0.84,92.9
+Victoria Island,Flat/Apartment,2,3,77.7,24,1,0,1.52,100.4
+Maryland,Detached house,5,6,158.9,3,0,1,0.18,375.3
+Ikeja GRA,Detached house,6,5,220.3,1,1,1,0.98,878.4
+Lekki (Ajah),Detached house,4,5,174.7,3,0,0,0.62,308.1
+Surulere,Terraced duplex,3,3,84.0,4,1,0,1.55,88.7
+Ikeja GRA,Flat/Apartment,1,1,30.0,15,1,0,0.85,61.8
+Surulere,Flat/Apartment,1,2,37.8,25,0,0,2.27,29.2
+Victoria Island,Detached house,6,7,232.8,20,0,1,0.27,964.0
+Yaba,Flat/Apartment,2,3,89.3,14,1,1,0.51,89.0
+Yaba,Flat/Apartment,1,2,46.0,20,1,0,3.31,43.0
+Maryland,Terraced duplex,3,4,90.8,30,1,1,0.08,102.6
+Victoria Island,Terraced duplex,4,4,153.6,26,0,1,1.66,315.8
+Lekki (Ajah),Terraced duplex,4,4,131.1,1,1,1,0.12,193.8
+Yaba,Terraced duplex,3,3,119.5,5,1,1,0.07,188.8
+Yaba,Flat/Apartment,2,1,66.8,7,0,1,0.97,68.6
+Victoria Island,Terraced duplex,4,5,176.1,3,1,0,3.2,499.5
+Yaba,Flat/Apartment,2,1,61.4,26,1,1,0.17,46.7
+Lekki Phase 1,Flat/Apartment,2,3,84.1,10,0,1,1.99,140.8
+Lekki Phase 1,Detached house,4,5,129.8,5,0,0,1.15,409.4
+Ikorodu,Detached house,6,7,220.9,21,0,0,0.72,233.3
+Lekki Phase 1,Terraced duplex,4,5,149.5,0,1,1,1.45,386.4
+Lekki (Ajah),Flat/Apartment,1,1,30.0,9,0,0,0.12,47.4
+Surulere,Flat/Apartment,2,1,76.0,23,1,1,2.41,46.9
+Surulere,Detached house,4,3,114.5,22,1,1,1.86,136.1
+Yaba,Detached house,5,5,192.9,14,0,1,0.72,418.7
+Surulere,Flat/Apartment,1,2,30.0,16,1,1,0.03,34.1
+Ikeja GRA,Terraced duplex,4,4,164.6,26,1,1,0.2,354.1
+Yaba,Flat/Apartment,3,4,92.4,8,1,0,0.9,81.9
+Ikorodu,Flat/Apartment,2,1,68.1,25,0,1,3.32,21.2
+Yaba,Terraced duplex,4,4,175.7,17,1,1,0.22,227.6
+Yaba,Flat/Apartment,1,1,42.8,8,0,1,0.36,51.5
+Lekki (Ajah),Terraced duplex,3,3,94.1,14,0,0,6.36,79.5
+Yaba,Detached house,4,4,168.2,3,1,1,1.64,374.7
+Lekki (Ajah),Flat/Apartment,3,4,91.2,26,0,1,2.11,66.0
+Surulere,Terraced duplex,3,4,137.5,2,0,1,2.41,136.0
+Lekki (Ajah),Flat/Apartment,3,2,109.3,24,0,1,1.48,78.8
+Ikeja GRA,Flat/Apartment,3,3,132.7,14,0,0,0.77,148.8
+Surulere,Flat/Apartment,2,1,77.8,7,1,1,2.0,51.1
+Ikeja GRA,Flat/Apartment,2,3,65.4,3,1,0,0.8,123.5
+Lekki (Ajah),Detached house,4,3,110.6,6,1,0,1.5,262.9
+Ikorodu,Terraced duplex,3,3,135.5,15,1,1,3.26,65.5
+Lekki (Ajah),Flat/Apartment,2,3,71.8,26,0,1,2.29,64.2
+Ikorodu,Flat/Apartment,3,3,128.8,5,0,1,0.39,51.1
+Surulere,Detached house,4,5,153.3,26,1,1,0.3,210.9
+Lekki (Ajah),Terraced duplex,4,4,138.4,24,0,0,0.59,124.5
+Surulere,Terraced duplex,4,4,145.5,26,1,0,0.53,109.7
+Victoria Island,Flat/Apartment,1,2,30.0,12,1,1,0.32,106.4
+Lekki (Ajah),Detached house,6,6,233.2,11,1,0,1.38,569.6
+Ikorodu,Terraced duplex,3,2,102.4,3,1,0,0.11,59.5
+Yaba,Terraced duplex,3,2,131.0,3,1,0,0.9,202.1
+Yaba,Flat/Apartment,3,3,133.2,19,1,0,1.96,84.3
+Yaba,Terraced duplex,3,2,105.1,16,1,1,0.77,131.9
+Yaba,Flat/Apartment,3,4,112.0,15,1,1,1.15,110.5
+Yaba,Flat/Apartment,1,1,45.7,29,1,1,2.59,34.1
+Lekki (Ajah),Terraced duplex,4,5,162.4,10,0,0,2.03,162.9
+Lekki Phase 1,Detached house,4,3,94.6,18,1,1,1.15,338.9
+Lekki (Ajah),Flat/Apartment,3,3,129.2,18,1,1,1.01,96.7
+Lekki (Ajah),Flat/Apartment,2,2,82.4,21,0,0,0.69,59.0
+Lekki (Ajah),Flat/Apartment,3,4,128.9,29,0,1,1.47,68.5
+Maryland,Terraced duplex,3,3,142.2,0,1,0,0.45,158.2
+Lekki (Ajah),Terraced duplex,3,4,138.6,28,1,0,0.41,141.8
+Lekki (Ajah),Flat/Apartment,2,3,76.6,12,1,0,0.52,84.6
+Lekki (Ajah),Flat/Apartment,3,2,131.5,4,1,0,0.89,146.7
+Yaba,Flat/Apartment,1,2,42.4,5,1,1,0.42,58.3
+Maryland,Flat/Apartment,2,1,67.8,1,0,1,0.92,77.7
+Ikorodu,Flat/Apartment,1,1,30.0,2,1,0,2.25,22.4
+Lekki (Ajah),Flat/Apartment,2,3,90.9,14,1,1,1.58,83.3
+Lekki Phase 1,Flat/Apartment,1,1,51.2,6,1,1,1.03,107.2
+Ikorodu,Detached house,4,4,130.1,6,1,1,1.52,123.4
+Ikeja GRA,Flat/Apartment,3,2,108.5,8,1,1,1.88,123.9
+Surulere,Flat/Apartment,1,1,67.3,14,1,1,0.42,50.5
+Victoria Island,Terraced duplex,4,3,114.6,15,0,1,0.61,255.7
+Ikorodu,Flat/Apartment,2,1,81.5,13,1,1,0.88,35.2
+Lekki (Ajah),Flat/Apartment,2,2,71.4,18,1,1,0.09,97.8
+Ikeja GRA,Detached house,5,4,209.2,6,1,0,0.11,629.6
+Lekki Phase 1,Flat/Apartment,3,3,145.6,16,0,0,1.86,216.9
+Lekki (Ajah),Flat/Apartment,1,1,42.0,19,0,1,1.21,42.0
+Ikorodu,Detached house,5,6,161.9,11,0,0,1.4,136.8
+Ikorodu,Detached house,5,5,141.5,8,0,0,0.96,138.2
+Ikeja GRA,Detached house,6,5,208.6,4,1,0,0.72,814.8
+Surulere,Flat/Apartment,2,1,60.6,21,1,1,0.03,52.1
+Lekki (Ajah),Terraced duplex,3,4,133.2,15,1,1,6.06,169.8
+Lekki (Ajah),Detached house,5,6,198.3,26,1,1,0.83,407.3
+Ikeja GRA,Flat/Apartment,3,3,128.8,27,1,1,1.69,136.8
+Lekki Phase 1,Detached house,5,6,149.2,25,1,1,1.5,525.2
+Lekki (Ajah),Flat/Apartment,1,1,38.4,27,1,0,1.27,43.5
+Surulere,Terraced duplex,4,5,154.5,2,1,0,0.15,219.5
+Surulere,Flat/Apartment,2,2,76.2,28,0,1,0.16,35.6
+Victoria Island,Flat/Apartment,3,3,132.3,30,1,1,0.22,241.3
+Surulere,Flat/Apartment,1,2,44.1,27,1,1,1.09,39.8
+Ikorodu,Detached house,4,3,132.2,29,1,0,1.24,82.4
+Lekki (Ajah),Flat/Apartment,3,2,127.7,17,0,0,0.35,83.6
+Victoria Island,Detached house,5,4,179.5,2,0,1,0.77,789.8
+Surulere,Flat/Apartment,1,1,62.6,16,0,1,0.51,40.8
+Lekki Phase 1,Flat/Apartment,1,1,50.8,25,0,1,2.65,92.4
+Yaba,Flat/Apartment,1,1,30.0,6,1,0,0.94,47.9
+Lekki (Ajah),Detached house,5,4,138.3,11,0,0,0.53,240.8
+Yaba,Flat/Apartment,1,1,47.5,23,0,1,0.42,47.0
+Lekki Phase 1,Detached house,6,6,194.4,12,1,1,1.83,844.7
+Ikeja GRA,Flat/Apartment,1,2,43.5,18,0,1,1.95,82.1
+Ikeja GRA,Detached house,5,6,161.6,3,1,0,0.68,575.0
+Yaba,Terraced duplex,3,3,71.9,12,1,0,0.85,93.5
+Lekki Phase 1,Flat/Apartment,3,3,98.0,10,1,1,1.76,146.4
+Maryland,Flat/Apartment,1,2,70.2,1,1,1,0.96,75.0
+Lekki Phase 1,Flat/Apartment,2,1,90.6,6,0,1,0.17,140.8
+Lekki (Ajah),Flat/Apartment,2,2,60.3,5,1,1,3.28,62.8
+Lekki Phase 1,Flat/Apartment,1,1,62.0,9,1,0,0.41,103.2
+Victoria Island,Terraced duplex,3,3,97.9,21,0,1,0.05,284.5
+Lekki (Ajah),Terraced duplex,3,2,122.6,1,0,1,0.6,182.8
+Surulere,Flat/Apartment,2,2,78.7,15,1,0,1.74,51.3
+Surulere,Flat/Apartment,3,4,114.9,0,1,1,1.2,112.0
+Lekki Phase 1,Detached house,4,3,153.2,24,1,0,0.98,411.2
+Ikoyi,Flat/Apartment,2,1,64.4,10,0,0,0.59,154.5
+Lekki (Ajah),Flat/Apartment,2,2,67.9,3,0,0,1.16,67.2
+Surulere,Flat/Apartment,2,3,,2,1,1,2.09,89.5
+Ikeja GRA,Flat/Apartment,3,2,140.4,20,0,1,1.9,162.2
+Maryland,Flat/Apartment,2,1,63.3,3,0,0,0.12,56.0
+Yaba,Flat/Apartment,1,1,39.6,27,1,0,2.24,33.0
+Yaba,Flat/Apartment,3,2,71.5,0,1,1,1.52,80.9
+Surulere,Flat/Apartment,3,2,148.6,0,1,1,2.05,111.5
+Surulere,Terraced duplex,3,3,115.1,24,1,1,0.5,89.4
+Lekki (Ajah),Flat/Apartment,2,1,56.5,30,1,1,1.56,48.4
+Lekki Phase 1,Flat/Apartment,1,1,40.9,21,0,0,0.29,69.2
+Lekki (Ajah),Flat/Apartment,1,1,37.7,1,0,1,0.02,62.5
+Ikeja GRA,Flat/Apartment,2,1,71.4,17,1,1,0.29,88.1
+Ikoyi,Terraced duplex,4,3,140.3,22,0,1,0.29,361.5
+Lekki (Ajah),Flat/Apartment,2,1,51.0,10,1,1,0.58,78.8
+Yaba,Flat/Apartment,3,2,126.8,16,0,0,1.23,95.1
+Ikoyi,Flat/Apartment,3,4,144.1,29,0,1,2.97,227.4
+Ikoyi,Flat/Apartment,1,1,32.7,9,0,1,0.11,145.2
+Lekki Phase 1,Detached house,4,4,146.1,29,1,1,0.14,416.4
+Lekki Phase 1,Flat/Apartment,1,2,55.1,10,1,1,2.7,117.5
+Maryland,Flat/Apartment,1,1,39.4,20,0,1,2.24,41.7
+Victoria Island,Flat/Apartment,3,2,110.9,1,1,1,0.77,229.0
+Lekki Phase 1,Detached house,5,5,161.9,8,1,1,1.14,674.9
+Lekki Phase 1,Flat/Apartment,1,1,36.5,23,1,1,0.66,108.0
+Ikeja GRA,Detached house,5,6,159.5,27,0,1,3.76,350.7
+Victoria Island,Detached house,6,5,194.3,0,0,1,0.63,947.3
+Lekki (Ajah),Flat/Apartment,1,1,32.1,19,1,0,0.63,54.1
+Lekki Phase 1,Flat/Apartment,1,1,30.0,29,1,0,1.06,59.9
+Lekki Phase 1,Terraced duplex,3,3,108.5,21,1,0,3.36,180.9
+Surulere,Flat/Apartment,3,2,116.9,30,0,0,0.8,50.7
+Lekki Phase 1,Flat/Apartment,3,2,104.2,25,0,0,2.86,98.8
+Yaba,Flat/Apartment,1,2,43.3,25,1,1,0.15,53.4
+Lekki (Ajah),Terraced duplex,4,5,138.1,14,1,1,0.97,174.9
+Lekki (Ajah),Detached house,6,7,209.3,3,0,1,0.42,533.2
+Ikorodu,Detached house,5,6,198.9,19,1,1,0.3,205.9
+Lekki Phase 1,Terraced duplex,4,4,157.9,19,1,1,0.4,379.3
+Maryland,Flat/Apartment,1,1,34.2,1,0,0,0.08,56.7
+Ikorodu,Detached house,6,7,173.8,25,1,1,0.33,171.0
+Yaba,Terraced duplex,3,2,86.3,30,1,1,0.43,102.5
+Victoria Island,Detached house,6,5,250.1,12,0,1,1.6,1562.6
+Yaba,Terraced duplex,3,3,136.6,23,1,1,1.22,157.1
+Yaba,Terraced duplex,3,3,81.9,13,1,1,3.14,113.7
+Surulere,Terraced duplex,4,4,142.4,20,1,1,1.83,127.3
+Lekki Phase 1,Flat/Apartment,2,3,69.3,24,0,0,5.73,65.2
+Maryland,Flat/Apartment,3,2,96.1,30,0,0,1.12,59.5
+Ikorodu,Flat/Apartment,2,1,73.5,0,0,1,0.04,31.5
+Ikoyi,Detached house,6,7,210.2,30,1,0,1.82,988.6
+Lekki (Ajah),Detached house,6,7,276.8,11,0,1,1.48,789.6
+Victoria Island,Terraced duplex,4,4,157.9,0,0,1,0.45,447.4
+Ikorodu,Flat/Apartment,3,3,91.7,26,1,1,1.37,33.5
+Maryland,Flat/Apartment,1,2,43.4,28,0,1,0.63,36.4
+Maryland,Flat/Apartment,2,2,77.5,24,0,1,1.15,56.5
+Yaba,Flat/Apartment,1,1,44.6,18,1,0,2.08,43.2
+Yaba,Flat/Apartment,2,3,67.3,28,1,1,0.29,59.3
+Yaba,Flat/Apartment,3,2,109.2,4,1,0,0.73,112.5
+Yaba,Terraced duplex,3,4,79.0,26,1,0,2.3,93.3
+Maryland,Terraced duplex,4,3,119.2,13,0,0,0.04,119.8
+Yaba,Flat/Apartment,3,2,120.2,6,0,1,0.84,112.6
+Lekki (Ajah),Flat/Apartment,3,4,87.6,24,0,1,2.17,74.6
+Ikeja GRA,Flat/Apartment,1,1,30.0,28,1,0,1.17,55.3
+Victoria Island,Flat/Apartment,2,1,60.9,28,1,0,0.01,90.7
+Surulere,Terraced duplex,4,5,114.0,7,0,1,1.15,113.9
+Surulere,Flat/Apartment,2,1,72.2,10,0,1,1.99,61.4
+Lekki (Ajah),Detached house,4,4,150.5,17,1,1,1.53,290.9
+Ikorodu,Flat/Apartment,3,2,123.3,11,1,1,0.77,53.7
+Surulere,Flat/Apartment,2,3,80.0,17,1,0,5.15,55.0
+Lekki (Ajah),Terraced duplex,3,2,90.1,3,1,1,0.4,126.7
+Victoria Island,Detached house,5,4,181.3,20,1,1,1.46,840.9
+Ikoyi,Detached house,4,4,153.7,13,0,1,0.26,519.4
+Lekki Phase 1,Flat/Apartment,2,3,85.4,19,1,0,0.89,108.8
+Lekki (Ajah),Flat/Apartment,3,4,118.3,5,1,1,1.18,97.2
+Lekki (Ajah),Flat/Apartment,3,3,95.0,7,1,1,0.3,101.3
+Maryland,Detached house,4,4,150.9,6,1,1,0.68,308.8
+Lekki Phase 1,Terraced duplex,4,4,152.4,26,0,1,2.22,249.5
+Ikorodu,Terraced duplex,3,4,89.2,6,1,1,0.08,61.7
+Surulere,Flat/Apartment,3,4,118.1,4,1,1,0.07,140.6
+Ikorodu,Detached house,5,5,216.8,24,0,0,0.53,190.5
+Lekki (Ajah),Flat/Apartment,1,1,38.6,23,1,1,1.07,51.2
+Victoria Island,Terraced duplex,3,3,87.0,2,0,1,0.8,248.8
+Surulere,Terraced duplex,4,4,112.8,0,0,1,0.04,121.2
+Lekki Phase 1,Terraced duplex,4,4,185.3,28,0,1,0.73,369.4
+Ikoyi,Terraced duplex,3,2,117.2,27,1,0,2.23,236.1
+Surulere,Flat/Apartment,2,2,,23,1,1,0.78,49.6
+Surulere,Flat/Apartment,3,4,103.5,27,0,1,1.09,58.5
+Lekki Phase 1,Detached house,6,5,165.7,29,0,0,1.5,345.2
+Lekki Phase 1,Terraced duplex,3,2,105.6,8,0,1,1.67,229.8
+Maryland,Flat/Apartment,1,1,30.0,11,0,1,0.27,46.3
+Lekki Phase 1,Flat/Apartment,3,2,94.9,17,0,0,0.88,128.0
+Surulere,Terraced duplex,4,5,153.4,17,1,1,1.96,166.8
+Ikoyi,Detached house,6,7,238.9,14,0,0,0.44,1698.4
+Ikorodu,Terraced duplex,3,3,118.3,21,0,0,2.03,49.0
+Ikoyi,Flat/Apartment,1,1,33.5,28,0,1,1.03,96.0
+Ikeja GRA,Terraced duplex,3,3,100.5,0,0,0,1.51,231.2
+Victoria Island,Detached house,5,6,153.2,9,0,1,0.26,708.0
+Yaba,Terraced duplex,4,5,147.7,23,1,1,2.17,197.0
+Ikorodu,Terraced duplex,3,3,126.9,2,1,1,1.14,79.8
+Victoria Island,Detached house,6,6,175.9,4,1,1,0.46,939.7
+Lekki Phase 1,Terraced duplex,3,3,149.3,12,0,1,1.09,275.6
+Surulere,Flat/Apartment,1,1,39.5,22,0,0,1.25,30.3
+Yaba,Flat/Apartment,3,4,135.7,9,0,1,0.05,161.7
+Lekki (Ajah),Terraced duplex,4,3,172.7,18,0,1,1.02,254.5
+Yaba,Detached house,6,6,153.9,8,1,1,0.75,362.1
+Lekki (Ajah),Detached house,5,5,152.8,25,0,0,3.12,236.7
+Ikorodu,Flat/Apartment,2,3,74.0,24,0,1,0.07,34.3
+Lekki (Ajah),Flat/Apartment,2,2,60.6,10,1,1,1.89,59.6
+Surulere,Terraced duplex,3,4,153.9,11,1,1,0.8,157.3
+Yaba,Detached house,5,6,210.9,22,1,0,1.68,396.0
+Surulere,Flat/Apartment,1,2,42.3,4,1,0,2.87,33.1
+Lekki (Ajah),Terraced duplex,3,3,118.8,22,0,1,0.3,122.2
+Surulere,Flat/Apartment,1,1,36.8,5,0,0,1.03,34.7
+Surulere,Detached house,5,5,217.3,20,1,1,2.49,336.0
+Lekki (Ajah),Flat/Apartment,3,2,110.5,26,0,0,0.25,71.1
+Victoria Island,Flat/Apartment,2,2,79.1,11,1,0,0.35,118.3
+Maryland,Terraced duplex,3,2,101.0,14,1,1,4.43,105.8
+Surulere,Flat/Apartment,1,2,30.0,3,1,0,0.84,38.9
+Lekki Phase 1,Flat/Apartment,3,2,105.8,6,1,0,1.26,165.6
+Surulere,Flat/Apartment,3,2,108.2,19,1,1,0.02,75.0
+Lekki Phase 1,Flat/Apartment,1,1,34.9,14,1,0,0.12,81.5
+Ikeja GRA,Flat/Apartment,1,1,31.6,21,0,0,0.84,73.7
+Ikorodu,Flat/Apartment,3,4,100.9,3,1,0,0.67,38.3
+Lekki (Ajah),Terraced duplex,3,2,152.4,14,0,1,2.8,162.2
+Lekki Phase 1,Flat/Apartment,2,2,80.0,14,1,1,0.41,135.1
+Lekki (Ajah),Terraced duplex,4,5,124.7,17,0,1,1.64,184.2
+Victoria Island,Detached house,4,4,121.3,7,1,0,0.01,521.3
+Lekki Phase 1,Terraced duplex,3,3,112.5,20,0,0,1.1,207.6
+Lekki Phase 1,Flat/Apartment,2,1,79.4,11,0,1,1.09,121.9
+Lekki Phase 1,Detached house,5,4,185.9,18,0,1,0.2,791.6
+Victoria Island,Flat/Apartment,2,2,76.7,28,0,0,2.98,99.8
+Ikeja GRA,Flat/Apartment,3,4,117.8,0,0,1,2.98,155.2
+Lekki Phase 1,Flat/Apartment,2,1,78.4,15,1,1,1.43,112.5
+Surulere,Terraced duplex,3,2,102.3,1,1,0,0.86,108.2
+Maryland,Flat/Apartment,2,2,80.1,22,1,1,0.35,76.5
+Lekki Phase 1,Flat/Apartment,1,1,32.1,9,0,1,1.93,62.6
+Yaba,Terraced duplex,4,4,157.4,10,0,0,0.45,159.0
+Ikeja GRA,Flat/Apartment,1,1,36.8,5,1,1,0.11,108.4
+Victoria Island,Flat/Apartment,3,4,99.3,5,1,1,0.8,220.3
+Ikoyi,Flat/Apartment,1,1,61.4,16,1,1,2.74,122.1
+Ikorodu,Flat/Apartment,3,3,132.2,10,1,1,0.5,54.5
+Ikeja GRA,Flat/Apartment,3,3,85.4,10,1,0,0.62,109.6
+Surulere,Terraced duplex,4,5,175.5,6,0,1,0.95,176.3
+Victoria Island,Flat/Apartment,2,3,54.6,18,0,1,0.22,130.0
+Yaba,Flat/Apartment,1,1,46.3,15,1,0,0.6,44.8
+Ikorodu,Terraced duplex,3,2,88.7,7,0,0,1.1,58.7
+Ikorodu,Terraced duplex,4,4,130.8,20,1,1,0.52,56.0
+Victoria Island,Terraced duplex,3,4,116.7,24,1,1,1.26,312.0
+Ikeja GRA,Flat/Apartment,3,4,118.9,8,1,1,2.53,158.7
+Lekki (Ajah),Detached house,6,5,211.1,9,0,1,1.02,610.7
+Surulere,Flat/Apartment,2,2,80.0,21,1,0,0.31,43.9
+Victoria Island,Terraced duplex,3,4,120.0,8,1,1,1.57,381.2
+Lekki Phase 1,Flat/Apartment,1,1,30.0,15,1,1,2.94,94.9
+Ikorodu,Flat/Apartment,3,4,79.9,24,1,1,1.68,35.3
+Ikeja GRA,Detached house,5,5,146.3,24,1,1,1.45,377.0
+Lekki (Ajah),Terraced duplex,4,5,167.2,7,1,0,2.23,223.5
+Maryland,Detached house,4,4,144.9,23,0,0,0.69,206.8
+Lekki (Ajah),Detached house,4,3,134.4,4,0,1,7.3,250.5
+Victoria Island,Flat/Apartment,3,4,129.4,29,1,1,2.14,209.8
+Lekki (Ajah),Flat/Apartment,2,1,68.1,21,1,0,1.01,59.9
+Ikoyi,Terraced duplex,4,3,141.0,21,1,0,0.63,308.6
+Victoria Island,Flat/Apartment,1,1,,29,1,1,0.07,114.5
+Yaba,Flat/Apartment,1,1,42.1,1,1,1,6.5,56.9
+Maryland,Detached house,5,6,146.0,14,0,1,0.01,275.4
+Yaba,Flat/Apartment,2,3,75.7,10,1,1,2.36,69.7
+Yaba,Flat/Apartment,2,3,83.8,15,1,0,2.68,63.1
+Lekki (Ajah),Flat/Apartment,2,2,97.1,12,1,1,1.03,102.7
+Yaba,Flat/Apartment,3,2,104.3,4,1,1,4.43,91.6
+Surulere,Flat/Apartment,3,3,107.8,27,0,0,0.44,57.8
+Yaba,Flat/Apartment,1,2,37.2,14,0,1,0.91,45.5
+Surulere,Detached house,5,5,,26,1,1,0.79,269.0
+Yaba,Flat/Apartment,1,1,50.7,20,1,1,2.06,56.4
+Lekki Phase 1,Terraced duplex,4,3,144.1,6,1,1,0.65,334.2
+Yaba,Flat/Apartment,2,2,70.7,16,1,1,1.3,72.7
+Ikeja GRA,Flat/Apartment,3,3,124.7,27,0,1,3.28,131.3
+Lekki Phase 1,Detached house,6,5,207.4,15,0,1,0.48,733.3
+Yaba,Flat/Apartment,1,2,44.7,12,0,1,0.02,48.8
+Ikorodu,Detached house,6,6,271.6,3,1,1,1.78,465.0
+Ikoyi,Flat/Apartment,3,2,85.1,20,1,0,1.46,117.9
+Ikeja GRA,Terraced duplex,4,4,162.0,16,1,0,0.13,231.7
+Surulere,Terraced duplex,3,4,93.1,20,0,1,2.5,98.2
+Lekki (Ajah),Flat/Apartment,2,2,50.9,6,1,0,3.52,50.4
+Lekki Phase 1,Flat/Apartment,2,2,72.6,13,1,1,0.11,132.5
+Lekki (Ajah),Flat/Apartment,1,2,48.6,7,1,0,1.91,65.4
+Ikeja GRA,Flat/Apartment,3,3,103.3,17,1,1,1.82,172.8
+Surulere,Flat/Apartment,1,1,30.0,7,1,1,1.05,36.2
+Yaba,Flat/Apartment,2,1,70.5,14,1,0,0.98,57.3
+Ikoyi,Flat/Apartment,2,3,66.0,6,0,0,0.01,180.0
+Ikorodu,Flat/Apartment,1,1,30.3,21,1,1,2.3,19.7
+Maryland,Flat/Apartment,3,4,112.1,24,1,1,1.55,76.7
+Ikoyi,Flat/Apartment,1,1,38.9,25,1,1,0.57,123.2
+Lekki Phase 1,Flat/Apartment,3,2,111.1,28,1,1,1.3,112.4
+Lekki Phase 1,Terraced duplex,3,2,113.0,16,0,1,0.01,252.7
+Ikorodu,Flat/Apartment,3,3,107.9,7,0,1,2.47,42.6
+Maryland,Detached house,5,5,195.2,27,1,0,0.85,314.0
+Victoria Island,Flat/Apartment,1,2,30.0,8,0,0,0.23,95.4
+Lekki (Ajah),Detached house,4,4,176.0,15,1,0,0.45,327.4
+Lekki Phase 1,Flat/Apartment,2,2,93.9,2,1,0,0.76,173.2
+Ikeja GRA,Flat/Apartment,2,3,71.4,1,1,0,4.06,109.4
+Maryland,Flat/Apartment,3,4,101.9,26,0,1,0.3,85.4
+Victoria Island,Detached house,4,4,179.2,18,0,1,0.36,775.6
+Lekki Phase 1,Flat/Apartment,1,1,37.0,5,1,1,6.58,76.5
+Ikeja GRA,Detached house,5,6,179.3,10,1,1,1.43,625.7
+Ikeja GRA,Terraced duplex,4,4,140.8,14,0,0,0.37,247.9
+Surulere,Flat/Apartment,2,1,97.6,22,0,1,1.91,48.4
+Lekki (Ajah),Flat/Apartment,2,3,63.1,28,0,1,1.5,64.9
+Ikoyi,Flat/Apartment,2,2,73.5,8,1,1,1.19,156.2
+Lekki (Ajah),Flat/Apartment,3,4,127.6,5,0,1,0.42,158.1
+Maryland,Terraced duplex,4,3,128.2,19,1,0,0.14,120.0
+Surulere,Flat/Apartment,2,1,80.3,12,1,0,1.53,44.8
+Ikoyi,Detached house,5,6,,5,1,1,1.89,797.9
+Surulere,Flat/Apartment,1,1,30.9,2,0,0,0.38,32.4
+Lekki (Ajah),Flat/Apartment,3,3,96.9,20,0,1,2.19,92.4
+Surulere,Terraced duplex,4,3,182.5,24,0,0,2.74,157.1
+Victoria Island,Flat/Apartment,2,2,49.2,18,1,1,0.39,148.2
+Ikorodu,Terraced duplex,4,5,133.6,26,1,1,0.78,91.7
+Lekki Phase 1,Flat/Apartment,2,2,41.0,21,0,1,1.98,93.2
+Lekki (Ajah),Flat/Apartment,2,1,70.2,24,1,1,2.08,46.3
+Yaba,Flat/Apartment,1,1,36.2,1,0,0,0.68,54.0
+Ikeja GRA,Flat/Apartment,1,2,,22,0,1,0.25,67.8
+Lekki Phase 1,Detached house,5,4,198.2,13,1,1,1.42,816.8
+Ikoyi,Terraced duplex,3,4,112.0,12,1,1,0.08,361.7
+Lekki Phase 1,Flat/Apartment,3,4,112.8,23,0,1,0.08,151.8
+Victoria Island,Terraced duplex,3,2,96.8,0,1,1,0.6,279.3
+Lekki Phase 1,Detached house,6,6,202.6,13,1,1,1.18,910.7
+Ikoyi,Flat/Apartment,1,1,,24,1,0,0.96,112.6
+Ikeja GRA,Detached house,5,4,181.1,9,1,0,0.08,503.4
+Lekki (Ajah),Flat/Apartment,2,3,80.3,26,0,0,0.24,63.7
+Yaba,Terraced duplex,4,3,146.0,23,0,1,0.12,163.2
+Lekki Phase 1,Flat/Apartment,2,3,72.1,27,1,1,3.15,100.1
+Victoria Island,Flat/Apartment,1,1,36.2,20,1,1,0.53,102.2
+Lekki (Ajah),Flat/Apartment,3,3,100.6,9,1,1,0.67,116.7
+Surulere,Terraced duplex,4,4,158.3,13,0,1,0.94,179.7
+Lekki Phase 1,Flat/Apartment,3,2,127.9,23,0,1,0.96,171.0
+Lekki (Ajah),Terraced duplex,3,2,85.5,26,0,1,0.95,99.9
+Surulere,Detached house,6,6,211.7,12,0,1,1.39,411.5
+Lekki (Ajah),Flat/Apartment,2,1,61.5,21,0,0,3.84,41.1
+Ikorodu,Flat/Apartment,3,3,102.9,18,1,1,1.85,39.4
+Maryland,Terraced duplex,3,4,118.3,30,0,1,0.79,112.6
+Lekki (Ajah),Flat/Apartment,2,1,67.2,21,1,1,0.1,56.6
+Surulere,Flat/Apartment,1,2,30.0,20,1,0,0.23,37.8
+Lekki Phase 1,Flat/Apartment,1,1,40.7,4,1,1,0.66,132.3
+Ikoyi,Terraced duplex,3,2,98.9,29,1,1,2.37,291.0
+Lekki (Ajah),Detached house,5,5,183.9,7,1,1,0.14,451.2
+Yaba,Detached house,5,6,160.5,22,1,0,4.32,234.7
+Maryland,Terraced duplex,3,4,112.1,28,0,0,0.27,92.0
+Ikoyi,Flat/Apartment,2,1,94.4,13,1,1,0.54,209.3
+Surulere,Detached house,5,6,195.9,21,0,1,0.05,313.4
+Ikeja GRA,Terraced duplex,3,4,111.8,0,0,1,0.45,296.8
+Ikoyi,Flat/Apartment,3,3,119.6,18,1,0,0.75,191.0
+Maryland,Detached house,6,7,167.2,22,1,1,0.35,343.2
+Surulere,Flat/Apartment,2,2,75.4,29,1,0,0.18,40.4
+Ikoyi,Terraced duplex,4,3,184.0,13,1,1,0.49,612.2
+Ikorodu,Terraced duplex,4,5,176.9,26,1,1,1.04,99.3
+Ikoyi,Detached house,6,7,181.3,26,0,1,1.06,663.2
+Victoria Island,Terraced duplex,3,2,89.8,2,0,1,1.05,291.9
+Lekki (Ajah),Detached house,4,5,145.8,27,1,1,0.2,275.0
+Maryland,Flat/Apartment,3,3,127.0,11,1,1,2.73,102.0
+Victoria Island,Flat/Apartment,2,1,,25,0,1,1.43,113.4
+Maryland,Flat/Apartment,3,3,87.4,2,1,0,0.24,73.9
+Yaba,Terraced duplex,3,3,134.0,16,0,1,2.35,141.2
+Victoria Island,Flat/Apartment,1,2,30.0,0,1,0,1.05,129.9
+Yaba,Flat/Apartment,1,1,60.4,19,1,1,2.41,65.0
+Lekki (Ajah),Flat/Apartment,1,2,34.3,13,0,1,0.32,54.2
+Yaba,Terraced duplex,4,3,137.6,19,1,1,2.85,137.6
+Surulere,Flat/Apartment,1,2,61.0,4,1,0,0.86,58.9
+Yaba,Terraced duplex,3,2,89.8,13,0,1,1.21,101.8
+Maryland,Flat/Apartment,1,2,34.5,2,1,0,0.06,51.9
+Ikoyi,Detached house,5,4,152.6,12,1,0,4.69,569.1
+Ikorodu,Terraced duplex,3,4,111.8,5,0,0,0.0,72.4
+Lekki (Ajah),Flat/Apartment,2,3,73.6,30,1,0,0.64,50.5
+Surulere,Flat/Apartment,2,2,80.2,15,0,0,1.44,47.9
+Ikorodu,Flat/Apartment,3,3,120.7,0,1,0,0.21,54.1
+Maryland,Flat/Apartment,3,4,100.7,19,1,1,0.92,80.1
+Lekki Phase 1,Flat/Apartment,3,4,139.3,26,1,1,0.28,245.0
+Lekki (Ajah),Flat/Apartment,3,3,116.2,4,0,0,0.89,84.0
+Maryland,Flat/Apartment,1,1,37.8,4,1,0,1.72,47.3
+Maryland,Flat/Apartment,2,1,66.5,1,1,1,2.52,66.9
+Lekki (Ajah),Flat/Apartment,3,3,121.4,3,1,1,0.3,132.5
+Maryland,Detached house,4,4,140.5,27,1,1,0.95,260.3
+Lekki (Ajah),Terraced duplex,4,4,145.6,23,1,1,0.44,141.1
+Lekki (Ajah),Flat/Apartment,3,3,116.1,9,1,0,1.39,96.2
+Surulere,Flat/Apartment,2,2,83.7,0,1,0,0.81,57.6
+Ikeja GRA,Flat/Apartment,3,2,131.4,2,0,1,0.29,158.8
+Lekki (Ajah),Flat/Apartment,3,3,104.8,20,1,1,0.42,86.3
+Lekki (Ajah),Flat/Apartment,3,3,113.6,5,1,0,0.5,112.1
+Lekki (Ajah),Flat/Apartment,2,3,57.1,7,1,1,2.19,68.2
+Ikoyi,Flat/Apartment,1,2,69.2,23,1,1,2.44,173.7
+Victoria Island,Terraced duplex,3,4,118.2,26,1,0,0.03,229.2
+Surulere,Flat/Apartment,1,1,30.0,8,0,0,1.79,34.4
+Yaba,Terraced duplex,4,3,148.5,17,0,1,0.21,175.2
+Yaba,Flat/Apartment,1,1,51.8,8,0,0,0.03,53.8
+Surulere,Flat/Apartment,1,1,46.3,7,1,1,1.37,49.3
+Lekki Phase 1,Flat/Apartment,1,1,38.2,8,1,1,0.09,98.4
+Lekki Phase 1,Flat/Apartment,3,3,118.1,18,0,0,0.66,158.4
+Lekki Phase 1,Flat/Apartment,1,1,39.4,5,0,1,0.2,95.7
+Lekki (Ajah),Flat/Apartment,2,3,65.2,22,0,1,1.23,57.4
+Surulere,Detached house,6,6,252.8,11,1,1,0.13,525.8
+Lekki (Ajah),Flat/Apartment,3,4,111.8,26,1,0,1.88,77.8
+Lekki (Ajah),Flat/Apartment,1,1,30.0,22,1,0,1.45,44.3
+Yaba,Flat/Apartment,1,1,30.0,0,1,0,0.17,50.0
+Lekki Phase 1,Terraced duplex,4,5,188.0,23,0,1,0.38,454.0
+Ikoyi,Detached house,5,5,,28,1,1,2.16,565.1
+Surulere,Terraced duplex,3,4,114.7,8,0,1,1.09,117.5
+Surulere,Flat/Apartment,2,1,90.0,25,1,0,2.68,51.3
+Lekki (Ajah),Terraced duplex,4,5,139.5,19,1,0,2.0,141.9
+Yaba,Detached house,5,5,147.9,7,1,1,0.49,330.1
+Victoria Island,Flat/Apartment,2,3,44.4,3,0,1,0.12,160.0
+Lekki (Ajah),Terraced duplex,4,3,138.4,18,1,1,1.66,177.3
+Yaba,Terraced duplex,4,3,113.9,2,0,0,1.0,144.0
+Lekki Phase 1,Flat/Apartment,1,1,37.9,16,1,0,0.99,95.0
+Lekki (Ajah),Flat/Apartment,1,1,70.3,8,1,1,0.92,70.0
+Yaba,Terraced duplex,3,3,129.0,18,0,1,4.61,123.6
+Yaba,Flat/Apartment,1,2,32.0,16,1,0,0.49,56.9
+Ikoyi,Flat/Apartment,3,2,118.7,7,1,1,0.74,228.4
+Surulere,Flat/Apartment,3,3,98.9,26,0,0,3.53,49.6
+Victoria Island,Detached house,6,5,181.3,28,0,0,1.15,651.0
+Maryland,Flat/Apartment,2,2,47.3,17,0,1,0.83,51.4
+Lekki Phase 1,Flat/Apartment,1,2,52.9,21,1,1,1.46,102.2
+Lekki Phase 1,Flat/Apartment,3,3,108.0,19,1,1,0.83,147.1
+Lekki Phase 1,Detached house,5,6,211.5,17,0,1,0.87,842.1
+Maryland,Flat/Apartment,3,4,133.6,16,0,1,0.28,106.7
+Lekki Phase 1,Terraced duplex,4,5,124.5,29,1,0,0.41,245.7
+Yaba,Flat/Apartment,2,1,78.9,3,0,1,1.21,74.9
+Maryland,Terraced duplex,4,4,117.0,11,1,1,0.0,193.9
+Maryland,Flat/Apartment,1,2,,14,1,0,3.27,49.2
+Victoria Island,Terraced duplex,4,3,144.4,16,1,1,0.8,498.2
+Ikeja GRA,Flat/Apartment,3,3,134.6,3,1,0,0.81,216.3
+Yaba,Terraced duplex,3,2,127.7,19,1,1,0.25,153.2
+Surulere,Flat/Apartment,1,1,30.0,10,1,1,3.6,39.4
+Lekki (Ajah),Flat/Apartment,2,3,78.4,19,0,0,2.81,69.8
+Lekki (Ajah),Flat/Apartment,3,4,100.4,2,1,1,0.36,108.2
+Victoria Island,Flat/Apartment,3,4,77.9,10,0,1,0.88,146.9
+Victoria Island,Flat/Apartment,2,2,57.6,12,1,1,0.89,120.3
+Yaba,Flat/Apartment,3,2,126.2,18,1,1,0.94,109.3
+Victoria Island,Flat/Apartment,2,1,84.1,9,1,0,1.47,145.3
+Lekki Phase 1,Flat/Apartment,2,2,81.2,13,0,1,0.69,123.4
+Lekki (Ajah),Detached house,5,5,144.0,15,0,0,0.21,269.9
+Victoria Island,Flat/Apartment,1,1,30.0,22,1,0,0.48,98.5
+Victoria Island,Flat/Apartment,1,2,36.3,30,1,1,2.38,87.9
+Maryland,Terraced duplex,3,4,128.0,11,0,0,0.35,128.6
+Lekki (Ajah),Detached house,6,7,209.3,23,1,0,0.91,429.5
+Lekki Phase 1,Terraced duplex,3,4,113.1,13,0,0,1.42,244.1
+Surulere,Flat/Apartment,3,4,87.2,7,0,0,0.71,61.9
+Victoria Island,Flat/Apartment,1,2,50.2,18,1,1,0.35,137.2
+Lekki Phase 1,Flat/Apartment,1,2,51.5,7,1,1,0.06,135.9
+Maryland,Terraced duplex,4,4,133.9,5,1,1,0.9,178.5
+Ikorodu,Flat/Apartment,1,2,50.9,6,0,0,0.6,24.1
+Yaba,Flat/Apartment,3,3,86.2,16,1,1,0.44,70.4
+Victoria Island,Flat/Apartment,2,1,64.5,13,0,1,1.78,118.9
+Lekki (Ajah),Detached house,5,6,210.6,27,1,0,3.08,337.9
+Victoria Island,Flat/Apartment,1,2,30.0,30,0,0,0.54,81.4
+Lekki Phase 1,Terraced duplex,4,4,117.2,21,0,1,2.95,186.4
+Victoria Island,Terraced duplex,3,2,91.5,27,0,0,1.05,185.4
+Ikoyi,Flat/Apartment,2,3,90.7,15,0,1,2.88,165.6
+Yaba,Terraced duplex,3,2,139.5,16,0,1,1.66,158.9
+Ikoyi,Flat/Apartment,2,1,91.1,4,0,0,1.68,150.3
+Ikoyi,Flat/Apartment,1,1,40.3,15,1,0,0.52,116.1
+Ikorodu,Flat/Apartment,3,2,94.3,17,1,0,6.36,29.7
+Lekki (Ajah),Flat/Apartment,1,1,46.6,8,1,0,0.84,46.6
+Lekki (Ajah),Terraced duplex,4,4,106.1,12,1,1,0.83,158.8
+Victoria Island,Flat/Apartment,3,4,102.6,7,0,1,0.68,205.2
+Surulere,Flat/Apartment,2,1,85.4,11,1,1,1.85,51.8
+Yaba,Flat/Apartment,3,3,114.5,12,1,0,0.26,80.2
+Ikeja GRA,Terraced duplex,4,5,192.7,22,1,1,1.78,395.3
+Yaba,Flat/Apartment,1,2,37.9,8,1,1,0.89,54.0
+Ikoyi,Flat/Apartment,3,3,119.0,30,0,0,0.72,168.9
+Lekki Phase 1,Terraced duplex,4,4,171.1,23,1,0,0.42,370.0
+Yaba,Terraced duplex,3,4,95.2,16,1,1,0.07,91.8
+Maryland,Terraced duplex,3,2,115.8,13,1,1,0.6,147.3
+Ikorodu,Flat/Apartment,2,2,100.6,5,1,0,0.15,55.2
+Yaba,Flat/Apartment,2,2,68.2,13,0,0,0.15,58.9
+Ikeja GRA,Flat/Apartment,1,1,41.9,21,0,0,3.72,55.0
+Victoria Island,Detached house,5,6,164.0,29,1,1,4.79,558.1
+Ikorodu,Terraced duplex,4,4,171.8,13,1,1,0.61,123.9
+Victoria Island,Flat/Apartment,3,3,124.1,13,0,0,2.31,256.2
+Ikoyi,Detached house,5,4,167.2,26,1,1,0.54,640.5
+Surulere,Flat/Apartment,2,1,53.6,16,0,1,0.58,29.3
+Ikorodu,Flat/Apartment,3,3,123.8,23,0,1,0.03,45.7
+Surulere,Terraced duplex,3,3,100.7,22,0,0,0.3,78.8
+Lekki (Ajah),Detached house,6,7,186.0,11,0,0,0.13,412.9
+Lekki Phase 1,Flat/Apartment,3,4,115.6,2,1,0,4.0,171.0
+Victoria Island,Flat/Apartment,2,3,61.1,25,1,1,2.53,94.4
+Ikorodu,Flat/Apartment,1,1,30.0,9,1,1,0.39,25.6
+Maryland,Terraced duplex,3,4,125.5,16,0,1,0.17,132.5
+Lekki Phase 1,Flat/Apartment,2,1,92.4,7,1,1,0.31,158.4
+Ikorodu,Terraced duplex,4,4,155.8,21,1,0,0.57,76.9
+Lekki (Ajah),Terraced duplex,4,4,114.2,25,1,0,0.8,112.5
+Lekki (Ajah),Flat/Apartment,2,1,87.8,1,0,1,0.29,70.5
+Ikeja GRA,Detached house,6,7,250.2,29,0,1,3.15,948.0
+Victoria Island,Flat/Apartment,2,3,61.0,8,1,1,0.02,163.5
+Lekki (Ajah),Terraced duplex,4,5,124.4,30,1,0,1.68,134.4
+Lekki Phase 1,Flat/Apartment,2,2,79.6,26,0,0,1.6,111.8
+Surulere,Flat/Apartment,1,2,48.8,23,1,1,0.09,45.2
+Ikeja GRA,Flat/Apartment,2,3,102.5,0,0,0,1.3,146.1
+Ikorodu,Flat/Apartment,1,1,30.0,4,0,1,1.59,17.8
+Ikorodu,Flat/Apartment,3,2,98.9,21,1,1,0.35,43.2
+Lekki (Ajah),Flat/Apartment,1,1,,26,1,1,0.45,50.4
+Lekki Phase 1,Flat/Apartment,1,1,34.6,28,0,0,1.02,55.5
+Maryland,Flat/Apartment,3,2,88.3,7,1,1,0.44,68.7
+Ikeja GRA,Flat/Apartment,3,3,92.6,26,1,1,1.04,120.9
+Victoria Island,Terraced duplex,3,3,103.6,0,1,1,0.88,336.0
+Victoria Island,Detached house,4,5,128.7,4,0,1,0.73,722.4
+Maryland,Flat/Apartment,2,2,47.0,28,1,1,1.11,39.1
+Yaba,Detached house,4,3,179.4,3,0,0,0.46,335.3
+Victoria Island,Terraced duplex,3,2,92.4,23,1,0,0.87,222.0
+Ikeja GRA,Flat/Apartment,3,4,97.2,11,1,1,0.97,159.1
+Ikeja GRA,Flat/Apartment,1,1,30.0,19,1,1,2.57,57.8
+Lekki (Ajah),Detached house,4,5,156.3,1,0,1,0.17,320.1
+Maryland,Flat/Apartment,3,3,120.1,9,1,1,3.71,88.9
+Maryland,Flat/Apartment,2,1,91.5,19,0,0,0.05,76.2
+Ikoyi,Terraced duplex,4,4,143.2,11,0,1,0.4,402.3
+Ikoyi,Terraced duplex,3,2,125.9,20,1,0,0.37,290.5
+Lekki (Ajah),Detached house,6,7,263.7,0,0,0,1.9,885.7
+Ikorodu,Flat/Apartment,3,4,123.8,21,1,0,3.21,42.8
+Yaba,Flat/Apartment,2,3,64.5,20,1,1,0.39,76.8
+Surulere,Flat/Apartment,2,3,81.2,25,0,0,0.79,42.2
+Yaba,Flat/Apartment,3,3,122.8,5,0,1,1.56,99.7
+Lekki Phase 1,Terraced duplex,4,5,136.9,9,1,1,9.16,279.3
+Ikorodu,Detached house,6,5,249.1,4,1,0,1.85,291.1
+Victoria Island,Flat/Apartment,1,1,58.4,0,1,0,1.5,137.2
+Surulere,Flat/Apartment,2,3,82.8,26,1,0,0.11,44.7
+Lekki Phase 1,Flat/Apartment,1,1,37.0,5,0,1,1.45,84.1
+Ikeja GRA,Flat/Apartment,2,2,77.0,14,1,1,4.16,90.9
+Maryland,Terraced duplex,4,4,136.6,25,0,1,1.92,121.7
+Ikeja GRA,Detached house,5,6,175.0,18,1,0,0.73,489.0
+Victoria Island,Flat/Apartment,3,3,109.8,4,0,1,0.68,218.2
+Lekki (Ajah),Terraced duplex,3,3,141.2,13,1,1,0.74,178.6
+Yaba,Detached house,5,4,162.9,3,1,0,1.43,367.1
+Victoria Island,Flat/Apartment,3,2,126.6,8,0,0,1.0,256.0
+Lekki Phase 1,Detached house,4,5,136.2,21,0,1,2.7,378.4
+Victoria Island,Terraced duplex,3,4,120.5,14,1,1,1.43,405.9
+Ikeja GRA,Terraced duplex,3,4,131.6,18,0,1,0.78,253.5
+Lekki (Ajah),Flat/Apartment,2,1,88.8,0,0,0,1.93,57.9
+Ikeja GRA,Flat/Apartment,2,1,60.0,28,1,1,0.05,85.8
+Lekki (Ajah),Flat/Apartment,2,1,80.8,4,1,0,0.7,64.4
+Yaba,Detached house,6,5,265.4,25,0,1,0.01,699.0
+Lekki Phase 1,Terraced duplex,3,4,139.6,16,1,1,0.93,295.9
+Ikorodu,Flat/Apartment,3,4,119.0,27,1,0,2.35,45.3
+Maryland,Flat/Apartment,1,1,30.0,16,1,1,0.83,52.6
+Ikeja GRA,Flat/Apartment,2,3,65.9,27,0,0,2.01,71.6
+Ikeja GRA,Terraced duplex,3,3,126.4,17,1,1,0.99,210.4
+Ikorodu,Terraced duplex,4,5,168.2,0,1,1,0.29,152.9
+Lekki Phase 1,Detached house,4,4,115.2,14,1,1,0.64,365.7
+Surulere,Terraced duplex,4,3,138.1,29,1,0,4.31,87.4
+Lekki Phase 1,Flat/Apartment,1,1,50.0,26,1,0,2.08,83.9
+Surulere,Flat/Apartment,1,2,42.2,8,0,0,0.19,40.2
+Lekki (Ajah),Terraced duplex,4,5,132.1,0,0,1,0.05,234.2
+Yaba,Detached house,4,4,162.5,2,0,1,1.27,425.2
+Maryland,Flat/Apartment,1,2,47.3,20,1,1,0.29,54.2
+Victoria Island,Flat/Apartment,1,1,30.0,27,0,1,1.72,89.1
+Surulere,Flat/Apartment,1,2,49.6,7,1,1,0.56,47.7
+Ikeja GRA,Flat/Apartment,3,4,74.2,9,1,1,7.96,72.0
+Lekki (Ajah),Flat/Apartment,1,2,44.2,21,0,1,0.07,53.5
+Lekki (Ajah),Flat/Apartment,2,1,81.5,4,0,1,0.11,81.1
+Victoria Island,Flat/Apartment,3,2,86.2,19,1,1,0.89,171.2
+Lekki Phase 1,Flat/Apartment,3,4,102.0,17,1,1,1.08,165.3
+Yaba,Detached house,4,5,162.0,12,0,1,0.86,298.5
+Victoria Island,Detached house,6,5,236.8,25,1,1,0.17,1092.0
+Yaba,Flat/Apartment,2,1,82.9,2,0,0,5.47,58.6
+Maryland,Terraced duplex,4,3,147.8,10,1,1,1.61,159.0
+Maryland,Terraced duplex,4,5,144.3,17,1,1,1.25,151.0
+Ikorodu,Flat/Apartment,1,2,53.8,26,1,0,0.82,23.2
+Surulere,Flat/Apartment,3,2,92.5,6,0,1,0.13,67.4
+Lekki Phase 1,Flat/Apartment,1,1,30.0,30,0,1,0.23,72.8
+Maryland,Flat/Apartment,2,3,77.7,6,1,1,3.62,66.8
+Lekki Phase 1,Flat/Apartment,2,3,76.0,16,1,1,0.85,129.4
+Ikorodu,Terraced duplex,3,2,111.4,22,1,1,2.31,48.3
+Ikorodu,Flat/Apartment,2,3,104.2,7,1,0,2.0,39.5
+Yaba,Flat/Apartment,2,3,64.0,25,1,1,1.02,66.1
+Ikeja GRA,Terraced duplex,4,5,127.1,9,0,1,0.11,340.8
+Lekki Phase 1,Flat/Apartment,1,1,30.0,2,1,0,0.52,88.5
+Ikeja GRA,Detached house,6,6,187.4,5,1,1,0.54,801.4
+Lekki (Ajah),Flat/Apartment,2,2,84.3,20,1,0,0.21,63.6
+Ikoyi,Flat/Apartment,1,1,30.0,13,0,1,0.35,94.8
+Ikoyi,Terraced duplex,3,3,116.3,19,1,0,0.3,285.4
+Surulere,Flat/Apartment,3,2,100.3,12,1,0,0.48,62.1
+Maryland,Terraced duplex,3,4,132.4,7,0,1,1.2,156.7
+Ikoyi,Flat/Apartment,1,1,30.0,9,1,1,0.92,112.7
+Victoria Island,Flat/Apartment,3,2,102.8,2,0,1,0.0,220.2
+Lekki Phase 1,Terraced duplex,3,2,108.2,12,0,1,0.19,259.2
+Ikoyi,Flat/Apartment,3,3,99.9,1,1,1,0.05,247.2
+Lekki Phase 1,Detached house,5,4,161.5,8,0,1,1.16,590.8
+Yaba,Flat/Apartment,3,4,101.2,12,1,1,0.13,107.8
+Lekki (Ajah),Flat/Apartment,3,4,118.8,26,0,1,3.1,95.2
+Lekki (Ajah),Detached house,6,6,257.3,16,1,1,0.57,809.6
+Lekki Phase 1,Flat/Apartment,3,3,131.4,28,1,1,1.96,185.4
+Yaba,Flat/Apartment,2,3,87.8,30,0,0,2.37,54.4
+Lekki Phase 1,Flat/Apartment,3,2,91.2,13,1,1,0.17,128.9
+Lekki (Ajah),Terraced duplex,3,4,118.0,3,1,1,0.15,167.8
+Ikeja GRA,Flat/Apartment,3,2,89.2,3,1,0,1.25,120.6
+Ikorodu,Terraced duplex,3,3,86.6,23,0,0,0.87,37.1
+Lekki Phase 1,Detached house,6,5,187.0,9,1,0,2.43,598.8
+Surulere,Terraced duplex,3,4,104.6,9,1,1,0.05,117.9
+Lekki (Ajah),Terraced duplex,3,2,112.8,21,1,0,1.1,115.8
+Ikorodu,Detached house,4,3,140.7,1,1,0,1.43,120.9
+Lekki (Ajah),Flat/Apartment,2,1,102.6,30,1,1,1.87,72.3
+Ikeja GRA,Detached house,5,6,204.8,27,0,0,1.56,675.3
+Ikorodu,Terraced duplex,4,4,155.2,23,0,0,1.62,63.2
+Yaba,Flat/Apartment,3,3,128.4,28,1,0,0.39,81.6
+Victoria Island,Flat/Apartment,1,2,32.9,2,1,0,0.6,105.8
+Ikoyi,Flat/Apartment,3,4,93.3,26,1,0,0.08,201.2
+Maryland,Flat/Apartment,2,3,93.4,10,1,1,0.19,97.0
+Victoria Island,Terraced duplex,4,4,160.6,20,1,1,1.15,369.7
+Lekki (Ajah),Terraced duplex,3,3,85.5,2,0,0,1.47,121.5
+Maryland,Flat/Apartment,3,3,109.1,6,1,1,0.74,86.1
+Victoria Island,Detached house,6,6,202.3,17,1,1,0.33,1089.2
+Lekki Phase 1,Terraced duplex,4,5,159.7,5,1,0,0.03,414.0
+Lekki Phase 1,Flat/Apartment,3,2,108.4,12,0,0,0.46,144.7
+Victoria Island,Flat/Apartment,2,1,74.7,27,1,1,0.07,107.5
+Ikeja GRA,Flat/Apartment,2,1,53.0,13,1,1,2.3,88.6
+Yaba,Detached house,4,4,177.1,18,1,0,0.28,323.3
+Lekki (Ajah),Terraced duplex,4,3,156.9,8,1,1,1.36,253.7
+Ikoyi,Flat/Apartment,1,1,35.9,2,1,1,3.02,131.5
+Ikorodu,Terraced duplex,3,3,128.8,2,0,1,4.03,71.1
+Surulere,Terraced duplex,4,4,167.0,13,1,0,1.13,146.9
+Yaba,Terraced duplex,4,4,97.9,24,0,0,0.97,105.2
+Ikoyi,Flat/Apartment,1,1,57.4,19,1,1,1.05,147.8
+Ikeja GRA,Flat/Apartment,1,1,30.0,10,1,1,0.73,87.9
+Yaba,Flat/Apartment,2,3,64.5,2,1,1,5.85,72.8
+Lekki (Ajah),Detached house,5,6,216.9,2,0,1,1.0,591.2
+Ikorodu,Flat/Apartment,3,3,107.3,5,0,1,2.26,37.8
+Lekki (Ajah),Flat/Apartment,2,1,65.6,6,0,1,0.68,69.4
+Ikeja GRA,Terraced duplex,4,4,119.5,13,1,0,1.35,262.2
+Ikoyi,Flat/Apartment,3,3,144.0,1,1,1,0.32,420.4
+Yaba,Detached house,6,7,200.9,27,0,0,0.59,336.2
+Surulere,Flat/Apartment,3,3,109.7,27,0,0,1.42,68.9
+Surulere,Flat/Apartment,1,1,37.2,1,1,0,1.53,48.8
+Lekki Phase 1,Flat/Apartment,2,1,92.0,5,0,1,0.61,159.7
+Maryland,Flat/Apartment,3,2,90.0,6,1,1,0.6,75.1
+Surulere,Flat/Apartment,3,2,85.8,29,0,1,0.34,52.6
+Lekki (Ajah),Flat/Apartment,2,3,101.3,19,1,1,3.54,90.9
+Lekki (Ajah),Terraced duplex,4,4,126.8,30,0,1,0.13,178.0
+Surulere,Flat/Apartment,2,3,60.0,12,1,1,0.06,53.3
+Lekki Phase 1,Terraced duplex,4,5,128.5,3,0,0,1.74,283.6
+Yaba,Flat/Apartment,1,1,32.4,23,0,0,1.91,41.2
+Surulere,Flat/Apartment,3,4,125.4,24,0,0,1.24,76.7
+Ikeja GRA,Detached house,6,5,259.3,20,1,1,1.3,1121.4
+Ikorodu,Detached house,5,5,177.5,6,0,0,2.17,149.4
+Ikeja GRA,Terraced duplex,3,3,106.5,22,1,1,0.09,185.6
+Ikeja GRA,Detached house,4,3,119.0,22,0,0,1.18,272.6
+Lekki Phase 1,Flat/Apartment,1,1,38.3,15,1,1,1.58,93.8
+Maryland,Flat/Apartment,2,1,73.3,29,1,0,0.03,55.3
+Lekki (Ajah),Flat/Apartment,1,2,32.1,11,1,1,0.9,51.9
+Surulere,Flat/Apartment,3,4,,14,1,1,4.12,63.4
+Lekki (Ajah),Terraced duplex,4,4,116.2,11,0,1,0.94,176.1
+Maryland,Flat/Apartment,2,1,76.8,6,0,0,0.84,60.1
+Maryland,Flat/Apartment,1,1,30.0,17,0,1,4.13,35.7
+Victoria Island,Terraced duplex,4,4,133.5,20,1,1,1.57,388.9
+Maryland,Flat/Apartment,2,3,66.8,20,1,0,0.87,47.7
+Yaba,Detached house,6,7,232.7,18,0,1,0.19,577.9
+Victoria Island,Flat/Apartment,1,2,30.0,15,0,1,1.33,98.0
+Ikeja GRA,Flat/Apartment,3,2,108.2,7,0,1,0.57,156.8
+Victoria Island,Flat/Apartment,2,2,101.7,1,0,0,2.5,177.5
+Ikeja GRA,Flat/Apartment,3,4,91.4,16,1,1,0.79,149.4
+Lekki Phase 1,Terraced duplex,4,5,165.4,30,1,1,0.38,301.2
+Lekki (Ajah),Flat/Apartment,3,3,88.3,15,1,1,3.42,74.2
+Lekki (Ajah),Flat/Apartment,1,1,30.0,7,1,1,1.98,48.0
+Yaba,Terraced duplex,3,3,99.1,12,1,1,0.3,151.8
+Ikorodu,Terraced duplex,3,2,115.4,27,1,0,2.05,55.7
+Maryland,Flat/Apartment,3,2,93.8,11,1,1,0.49,82.9
+Lekki (Ajah),Flat/Apartment,3,2,90.4,12,1,1,0.25,96.3
+Yaba,Flat/Apartment,3,3,142.0,28,1,1,1.65,99.4
+Victoria Island,Flat/Apartment,2,1,39.8,9,1,0,0.59,104.3
+Lekki (Ajah),Flat/Apartment,2,3,59.3,20,1,0,0.46,70.6
+Maryland,Flat/Apartment,2,1,78.3,22,1,1,0.27,60.8
+Ikoyi,Detached house,6,5,227.5,12,1,1,1.39,1571.5
+Ikorodu,Flat/Apartment,3,2,126.3,10,0,1,2.06,61.4
+Yaba,Terraced duplex,3,2,83.3,17,1,1,2.46,85.4
+Lekki (Ajah),Terraced duplex,3,4,106.9,17,0,0,0.76,131.4
+Surulere,Flat/Apartment,2,2,83.8,19,1,0,0.34,50.6
+Lekki Phase 1,Flat/Apartment,3,2,134.1,13,0,1,0.12,203.4
+Ikorodu,Flat/Apartment,1,2,35.6,26,1,1,0.78,16.8
+Victoria Island,Flat/Apartment,2,2,71.7,11,0,0,1.04,144.0
+Ikoyi,Flat/Apartment,3,3,92.4,13,1,1,0.51,193.0
+Surulere,Detached house,4,5,150.3,15,0,1,0.94,232.7
+Lekki (Ajah),Flat/Apartment,3,3,119.9,25,1,1,2.13,97.3
+Ikoyi,Flat/Apartment,3,2,82.0,3,1,1,1.34,225.6
+Ikeja GRA,Terraced duplex,4,5,121.1,4,0,1,0.45,282.3
+Lekki (Ajah),Flat/Apartment,1,2,30.0,30,0,1,0.74,43.2
+Ikeja GRA,Flat/Apartment,1,1,43.7,22,1,1,1.88,71.8
+Surulere,Flat/Apartment,2,3,81.8,21,1,1,3.3,43.8
+Ikorodu,Flat/Apartment,3,4,120.3,21,0,1,1.2,41.5
+Victoria Island,Terraced duplex,4,4,121.2,22,1,1,0.57,304.9
+Yaba,Flat/Apartment,2,3,79.1,0,0,0,0.65,75.3
+Maryland,Flat/Apartment,3,4,122.4,19,1,0,0.5,94.3
+Lekki (Ajah),Terraced duplex,3,3,103.5,19,1,0,0.67,123.0
+Surulere,Flat/Apartment,2,2,70.7,18,1,0,0.09,55.2
+Victoria Island,Detached house,5,5,224.2,2,1,0,1.22,1547.7
+Ikorodu,Flat/Apartment,3,2,81.4,26,1,1,0.01,28.3
+Yaba,Flat/Apartment,2,2,80.7,28,1,0,0.8,58.4
+Ikorodu,Flat/Apartment,1,2,47.5,6,1,1,0.29,32.7
+Surulere,Flat/Apartment,1,2,48.6,17,0,0,0.03,38.0
+Ikorodu,Terraced duplex,4,4,143.2,13,1,0,0.19,90.5
+Victoria Island,Flat/Apartment,2,1,80.6,4,0,0,1.33,113.0
+Surulere,Flat/Apartment,1,1,30.0,5,1,1,2.22,43.8
+Lekki Phase 1,Terraced duplex,4,3,164.5,22,1,1,0.19,341.2
+Lekki Phase 1,Flat/Apartment,3,3,130.0,30,0,1,0.93,125.6
+Lekki (Ajah),Flat/Apartment,3,2,79.3,8,1,1,0.41,82.7
+Yaba,Flat/Apartment,2,1,61.6,3,1,0,4.38,69.2
+Yaba,Flat/Apartment,1,2,,2,0,0,0.82,59.8
+Maryland,Flat/Apartment,2,3,,16,1,0,5.05,59.6
+Victoria Island,Terraced duplex,4,3,146.2,17,0,1,3.55,421.8
+Lekki Phase 1,Terraced duplex,3,2,114.4,4,1,0,0.91,258.1
+Lekki (Ajah),Detached house,6,6,213.4,24,1,0,2.57,399.0
+Ikorodu,Terraced duplex,4,3,128.1,1,1,1,0.34,97.8
+Ikeja GRA,Detached house,4,4,135.5,22,1,1,0.01,465.1
+Ikeja GRA,Terraced duplex,3,3,87.2,24,1,1,0.99,201.8
+Surulere,Flat/Apartment,1,2,32.0,24,0,0,0.36,32.7
+Yaba,Flat/Apartment,1,1,35.2,13,1,0,7.04,32.8
+Lekki Phase 1,Flat/Apartment,3,2,111.6,22,0,0,0.44,157.6
+Victoria Island,Flat/Apartment,2,3,84.2,27,1,0,0.42,114.0
+Ikeja GRA,Flat/Apartment,2,1,52.1,11,1,1,1.2,90.6
+Ikorodu,Terraced duplex,3,3,94.4,27,1,1,0.1,52.2
+Yaba,Terraced duplex,3,4,109.7,6,1,1,0.64,172.3
+Victoria Island,Terraced duplex,4,4,128.8,3,1,1,0.77,398.4
+Lekki (Ajah),Flat/Apartment,3,3,116.1,10,1,0,1.82,100.7
+Lekki (Ajah),Flat/Apartment,2,3,74.9,0,0,0,2.36,83.1
+Yaba,Flat/Apartment,2,2,,25,0,1,0.78,62.8
+Yaba,Detached house,4,5,154.7,22,1,1,1.91,254.0
+Maryland,Flat/Apartment,2,3,95.1,0,0,0,0.06,94.1
+Lekki (Ajah),Flat/Apartment,1,1,31.1,9,0,1,0.38,53.3
+Lekki (Ajah),Terraced duplex,4,3,191.6,2,1,0,0.43,256.7
+Yaba,Flat/Apartment,1,2,47.8,12,0,0,1.45,45.5
+Ikorodu,Detached house,4,3,145.2,28,1,0,2.39,115.1
+Surulere,Flat/Apartment,1,2,30.0,20,1,1,0.06,38.1
+Ikeja GRA,Flat/Apartment,1,2,41.6,0,1,0,0.4,102.7
+Ikorodu,Flat/Apartment,3,3,119.4,18,1,1,3.36,40.7
+Ikeja GRA,Flat/Apartment,1,2,30.0,17,1,1,2.11,73.0
+Maryland,Terraced duplex,3,3,120.8,10,1,1,5.46,124.4
+Lekki Phase 1,Flat/Apartment,2,2,57.0,27,1,1,2.79,84.0
+Ikoyi,Flat/Apartment,1,1,30.4,22,0,0,1.7,96.1
+Ikorodu,Terraced duplex,3,2,101.7,16,1,1,1.7,63.2
+Lekki (Ajah),Flat/Apartment,2,2,97.1,3,1,1,2.93,103.3
+Ikorodu,Detached house,5,6,202.9,23,1,0,0.11,183.6
+Yaba,Terraced duplex,4,5,145.9,6,1,1,0.0,213.5
+Ikeja GRA,Terraced duplex,4,3,155.5,0,0,1,0.91,269.7
+Victoria Island,Detached house,4,4,168.7,20,1,1,1.02,788.2
+Surulere,Terraced duplex,4,4,132.6,22,1,1,2.82,111.1
+Victoria Island,Flat/Apartment,3,3,89.0,4,1,0,0.2,168.6
+Maryland,Terraced duplex,3,2,122.1,19,1,0,0.41,104.4
+Ikorodu,Flat/Apartment,2,3,50.3,10,0,1,0.68,32.2
+Lekki (Ajah),Flat/Apartment,1,1,46.9,19,0,0,0.99,44.6
+Ikoyi,Flat/Apartment,3,3,81.6,10,0,1,2.94,189.2
+Ikorodu,Flat/Apartment,2,1,100.2,8,0,1,0.29,41.0
+Ikeja GRA,Flat/Apartment,3,2,107.5,28,1,0,3.19,112.7
+Ikoyi,Flat/Apartment,3,3,92.4,18,0,1,3.23,173.8
+Ikeja GRA,Terraced duplex,3,3,122.4,12,1,1,0.26,181.3
+Lekki Phase 1,Flat/Apartment,1,1,33.6,23,1,1,0.3,96.6
+Lekki (Ajah),Flat/Apartment,1,1,48.3,23,1,1,0.39,46.3
+Yaba,Flat/Apartment,3,4,128.2,26,0,1,0.07,117.9
+Maryland,Flat/Apartment,1,1,30.2,18,1,1,0.16,46.2
+Surulere,Terraced duplex,4,4,171.9,2,1,1,0.06,200.4
+Lekki Phase 1,Flat/Apartment,1,2,30.0,19,0,1,0.56,76.8
+Ikeja GRA,Terraced duplex,4,4,130.2,27,1,0,1.95,181.2
+Ikeja GRA,Flat/Apartment,1,2,36.0,1,0,0,2.27,82.5
+Maryland,Flat/Apartment,2,1,69.9,22,1,1,0.24,61.7
+Victoria Island,Detached house,4,4,145.7,2,1,1,0.84,624.7
+Ikeja GRA,Flat/Apartment,3,2,130.6,16,1,1,0.48,137.5
+Maryland,Flat/Apartment,1,1,30.0,12,0,1,1.3,50.4
+Lekki (Ajah),Flat/Apartment,2,1,91.0,22,1,1,1.13,76.3
+Lekki Phase 1,Flat/Apartment,2,3,46.0,5,1,1,1.21,102.3
+Yaba,Flat/Apartment,3,4,77.6,23,1,1,0.39,83.5
+Lekki (Ajah),Detached house,6,7,216.1,6,1,1,0.01,776.6
+Maryland,Flat/Apartment,2,1,73.1,17,1,0,2.62,55.0
+Victoria Island,Terraced duplex,4,4,150.3,2,0,1,0.47,509.6
+Lekki Phase 1,Flat/Apartment,2,2,88.5,26,1,1,0.51,117.4
+Victoria Island,Detached house,6,6,214.9,5,0,1,0.31,881.5
+Surulere,Flat/Apartment,2,3,72.4,27,1,1,0.16,56.1
+Lekki (Ajah),Flat/Apartment,3,2,98.5,8,1,0,0.22,81.9
+Ikorodu,Flat/Apartment,3,4,84.4,25,1,0,1.36,39.7
+Ikorodu,Terraced duplex,4,5,115.8,11,1,0,0.48,69.2
+Maryland,Flat/Apartment,3,4,122.9,6,1,0,1.83,110.4
+Lekki Phase 1,Flat/Apartment,3,2,94.6,7,0,0,0.34,127.5
+Victoria Island,Flat/Apartment,2,1,,11,1,1,1.17,132.6
+Lekki (Ajah),Terraced duplex,4,5,160.7,6,1,1,0.33,250.6
+Maryland,Flat/Apartment,2,3,50.7,28,1,0,2.63,54.6
+Surulere,Flat/Apartment,3,4,103.3,16,0,1,1.75,68.3
+Victoria Island,Terraced duplex,4,4,119.5,17,1,1,0.92,264.9
+Surulere,Terraced duplex,3,2,105.5,3,1,1,1.19,128.9
+Maryland,Flat/Apartment,2,2,80.7,5,1,1,0.78,91.4
+Maryland,Flat/Apartment,2,1,81.0,30,0,0,0.83,42.9
+Surulere,Flat/Apartment,1,2,40.7,24,1,0,1.62,34.6
+Ikorodu,Flat/Apartment,2,1,54.2,13,0,1,3.72,23.3
+Ikorodu,Flat/Apartment,2,1,84.1,5,1,1,0.6,35.6
+Lekki (Ajah),Detached house,6,5,222.9,1,1,1,2.25,629.9
+Victoria Island,Flat/Apartment,3,4,92.2,29,0,1,0.94,128.3
+Surulere,Detached house,5,6,170.9,10,1,1,0.23,337.9
+Ikoyi,Flat/Apartment,2,3,45.8,20,1,0,0.39,141.8
+Lekki (Ajah),Flat/Apartment,3,2,100.6,9,0,1,3.72,73.0
+Maryland,Flat/Apartment,1,2,30.0,29,0,0,0.59,37.4
+Yaba,Flat/Apartment,3,2,106.0,10,0,0,0.01,90.9
+Ikeja GRA,Detached house,6,5,215.8,9,0,0,0.21,788.2
+Maryland,Detached house,4,5,165.9,10,0,1,0.34,392.5
+Lekki Phase 1,Detached house,5,6,196.2,27,0,0,2.24,562.9
+Maryland,Flat/Apartment,3,3,106.3,11,0,1,0.92,79.6
+Maryland,Flat/Apartment,1,1,30.0,9,0,0,1.73,43.9
+Lekki (Ajah),Terraced duplex,3,4,101.6,28,1,1,1.05,129.1
+Lekki (Ajah),Detached house,5,4,132.7,2,1,1,0.86,243.3
+Ikoyi,Flat/Apartment,3,2,98.1,19,0,0,0.08,170.7
+Maryland,Detached house,4,5,119.4,23,1,0,0.5,175.5
+Lekki Phase 1,Flat/Apartment,1,1,35.7,10,1,0,1.17,81.5
+Victoria Island,Terraced duplex,4,5,133.0,28,0,1,0.15,331.0
+Ikorodu,Flat/Apartment,2,3,60.4,1,1,0,2.63,37.9
+Yaba,Detached house,5,4,201.4,28,0,1,0.58,362.5
+Yaba,Detached house,5,6,195.3,29,1,0,2.22,301.7
+Surulere,Flat/Apartment,3,3,108.8,4,1,1,0.14,83.1
+Victoria Island,Flat/Apartment,3,3,89.2,18,0,0,0.29,156.3
+Victoria Island,Flat/Apartment,2,3,52.4,17,0,0,3.17,109.5
+Ikeja GRA,Flat/Apartment,1,1,41.5,10,0,0,0.82,102.8
+Victoria Island,Flat/Apartment,3,3,74.3,20,1,0,2.24,117.8
+Ikeja GRA,Flat/Apartment,1,1,30.0,17,1,0,0.89,62.6
+Surulere,Flat/Apartment,3,2,106.4,9,1,1,0.11,88.0
+Yaba,Flat/Apartment,2,2,60.3,30,0,1,0.09,48.9
+Yaba,Flat/Apartment,1,1,,22,1,1,2.04,43.1
+Victoria Island,Detached house,4,3,143.1,13,1,0,1.62,430.2
+Lekki Phase 1,Flat/Apartment,3,3,101.1,11,0,1,1.21,128.6
+Ikorodu,Detached house,5,4,126.4,13,0,1,0.39,121.8
+Ikoyi,Flat/Apartment,1,2,47.1,26,1,1,1.11,106.9
+Ikeja GRA,Flat/Apartment,2,1,57.0,10,0,1,0.22,103.4
+Victoria Island,Detached house,6,5,272.0,17,1,1,4.89,1323.6
+Maryland,Flat/Apartment,1,2,30.0,6,1,0,0.62,50.6
+Lekki Phase 1,Flat/Apartment,1,1,30.0,13,0,1,0.65,95.5
+Lekki (Ajah),Flat/Apartment,1,2,33.9,14,1,1,2.86,46.5
+Ikeja GRA,Detached house,5,6,160.1,15,0,1,0.14,478.0
+Surulere,Flat/Apartment,3,2,88.1,20,1,1,0.59,67.3
+Maryland,Flat/Apartment,1,1,43.0,12,1,0,1.51,46.0
+Surulere,Flat/Apartment,1,1,38.2,13,1,0,0.15,37.8
+Lekki (Ajah),Flat/Apartment,2,1,81.6,15,0,0,1.49,68.2
+Victoria Island,Detached house,4,4,136.4,13,0,0,0.87,445.7
+Surulere,Flat/Apartment,2,1,95.3,21,1,0,0.71,52.2
+Maryland,Terraced duplex,3,2,102.4,18,1,1,2.25,91.7
+Victoria Island,Detached house,6,5,250.6,10,0,1,0.19,1246.3
+Surulere,Flat/Apartment,3,3,98.4,24,1,0,1.91,59.0
+Lekki Phase 1,Flat/Apartment,1,1,30.0,0,0,1,0.15,114.1
+Lekki (Ajah),Flat/Apartment,1,2,30.3,3,0,1,2.91,54.0
+Ikeja GRA,Flat/Apartment,3,3,124.6,21,1,0,0.1,124.2
+Yaba,Flat/Apartment,2,2,55.9,8,1,1,1.4,64.3
+Maryland,Flat/Apartment,3,2,108.7,13,1,0,0.46,84.5
+Surulere,Flat/Apartment,3,3,133.6,5,0,1,0.01,98.8
+Lekki (Ajah),Terraced duplex,4,4,157.9,26,1,1,1.08,217.1
+Surulere,Flat/Apartment,1,2,30.0,29,1,0,0.69,27.8
+Ikeja GRA,Detached house,4,3,176.0,0,0,1,1.08,609.0
+Lekki (Ajah),Flat/Apartment,1,1,30.0,18,1,0,1.94,40.5
+Lekki (Ajah),Flat/Apartment,1,1,43.3,23,1,0,0.78,45.6
+Ikeja GRA,Flat/Apartment,1,1,51.2,7,0,1,0.84,87.6
+Lekki Phase 1,Flat/Apartment,3,4,88.8,9,0,1,0.87,164.7
+Lekki Phase 1,Flat/Apartment,3,3,115.0,1,0,1,1.08,169.9
+Ikoyi,Terraced duplex,3,3,129.7,25,1,0,0.87,297.8
+Lekki (Ajah),Detached house,5,5,150.8,27,1,1,1.13,288.5
+Lekki (Ajah),Flat/Apartment,1,2,45.8,10,1,0,0.37,64.9
+Ikorodu,Terraced duplex,3,3,133.4,13,1,1,0.16,92.7
+Ikorodu,Flat/Apartment,3,2,79.4,3,1,0,1.28,36.4
+Lekki (Ajah),Flat/Apartment,3,4,89.1,30,0,1,0.94,81.3
+Yaba,Flat/Apartment,2,3,74.1,20,0,1,0.55,76.4
+Ikorodu,Detached house,6,5,197.7,22,0,1,0.01,180.7
+Lekki (Ajah),Flat/Apartment,1,1,32.3,6,1,0,0.22,67.2
+Yaba,Terraced duplex,3,4,109.3,25,0,1,0.15,146.5
+Lekki (Ajah),Flat/Apartment,3,4,119.2,24,1,1,1.59,96.5
+Yaba,Terraced duplex,3,3,101.4,25,1,1,2.67,104.6
+Maryland,Flat/Apartment,2,3,66.2,17,1,1,0.16,62.6
+Ikoyi,Flat/Apartment,1,1,33.2,15,1,1,2.07,111.8
+Maryland,Terraced duplex,3,4,118.0,26,1,1,0.49,134.5
+Yaba,Flat/Apartment,3,3,117.5,14,0,1,1.61,96.7
+Surulere,Flat/Apartment,1,1,55.6,20,1,1,0.87,41.2
+Yaba,Detached house,5,5,188.1,21,1,1,1.46,391.1
+Ikorodu,Flat/Apartment,3,4,113.6,14,0,1,0.93,53.7
+Lekki (Ajah),Flat/Apartment,3,3,103.4,29,0,1,0.85,85.0
+Surulere,Flat/Apartment,3,4,118.1,18,0,1,0.3,84.8
+Lekki Phase 1,Flat/Apartment,1,1,40.0,10,1,0,2.22,81.0
+Ikeja GRA,Flat/Apartment,2,2,72.7,1,1,1,0.04,129.4
+Surulere,Flat/Apartment,2,3,95.3,9,0,1,0.57,84.4
+Lekki Phase 1,Terraced duplex,4,5,145.7,3,1,1,1.82,396.2
+Victoria Island,Detached house,6,7,269.7,13,0,1,0.67,1609.8
+Surulere,Terraced duplex,3,2,74.6,7,1,0,1.82,84.3
+Surulere,Flat/Apartment,2,1,79.2,14,1,1,1.14,66.7
+Yaba,Flat/Apartment,3,4,115.9,15,0,1,1.59,80.5
+Lekki (Ajah),Terraced duplex,4,3,138.0,9,1,1,7.56,178.1
+Yaba,Detached house,5,4,170.5,27,1,1,1.65,252.9
+Victoria Island,Terraced duplex,3,3,96.2,28,0,1,2.11,229.8
+Yaba,Flat/Apartment,3,3,135.2,0,0,1,0.76,132.1
+Yaba,Flat/Apartment,3,2,102.2,29,1,0,0.75,62.0
+Yaba,Detached house,5,5,150.6,8,0,1,1.48,271.0
+Lekki (Ajah),Flat/Apartment,2,1,77.4,28,1,1,5.42,45.5
+Lekki Phase 1,Flat/Apartment,2,1,82.3,2,1,1,1.42,125.3
+Surulere,Detached house,5,4,165.1,12,1,0,0.32,235.4
+Ikeja GRA,Flat/Apartment,2,1,67.3,25,1,1,1.19,98.9
+Surulere,Detached house,6,6,241.6,18,1,1,1.57,458.0
+Lekki (Ajah),Flat/Apartment,3,4,124.2,27,0,0,0.09,112.7
+Victoria Island,Flat/Apartment,2,3,63.6,10,0,1,0.83,145.2
+Ikeja GRA,Flat/Apartment,2,1,42.3,17,0,1,0.95,69.4
+Yaba,Terraced duplex,4,3,116.4,8,1,1,1.22,154.1
+Maryland,Flat/Apartment,2,2,77.9,6,0,1,0.01,89.5
+Ikorodu,Detached house,4,3,147.3,18,1,0,2.95,94.3
+Victoria Island,Flat/Apartment,3,3,101.8,25,1,1,0.95,177.3
+Surulere,Terraced duplex,3,4,96.6,22,0,0,1.1,89.1
+Lekki Phase 1,Flat/Apartment,2,1,85.8,10,1,1,0.78,131.0
+Surulere,Flat/Apartment,1,1,40.3,30,1,1,1.06,36.0
+Lekki (Ajah),Flat/Apartment,2,1,53.2,19,0,0,0.83,47.4
+Lekki (Ajah),Terraced duplex,4,4,159.8,13,0,1,0.15,211.4
+Ikeja GRA,Flat/Apartment,1,1,30.0,24,1,0,2.03,57.8
+Ikeja GRA,Terraced duplex,4,4,180.8,24,0,1,0.92,313.6
+Surulere,Flat/Apartment,3,3,84.2,10,1,1,0.36,74.4
+Yaba,Terraced duplex,4,4,184.8,18,0,1,0.17,193.8
+Yaba,Detached house,5,4,173.3,6,0,1,0.86,308.3
+Lekki (Ajah),Flat/Apartment,2,3,62.0,26,1,0,2.7,49.4
+Yaba,Flat/Apartment,3,2,108.0,2,0,0,3.92,65.8
+Lekki (Ajah),Detached house,5,4,184.7,23,0,0,0.6,273.8
+Yaba,Detached house,4,3,115.2,28,0,1,3.51,131.9
+Lekki (Ajah),Detached house,4,4,170.6,22,1,1,0.46,327.4
+Yaba,Flat/Apartment,3,3,103.9,1,0,1,1.65,80.5
+Victoria Island,Terraced duplex,3,4,106.5,21,1,1,0.18,285.6
+Ikeja GRA,Flat/Apartment,2,3,74.0,25,1,1,0.13,98.1
+Lekki Phase 1,Flat/Apartment,1,1,,20,1,1,1.18,108.9
+Lekki (Ajah),Terraced duplex,4,3,140.1,29,0,1,0.02,121.4
+Victoria Island,Flat/Apartment,3,4,84.8,4,0,1,0.62,163.4
+Yaba,Flat/Apartment,2,2,89.0,12,1,1,6.32,54.0
+Ikorodu,Flat/Apartment,3,2,110.3,23,0,1,2.44,30.2
+Lekki (Ajah),Flat/Apartment,3,4,,4,1,1,2.37,89.9
+Ikoyi,Flat/Apartment,1,1,49.3,15,0,0,0.28,123.5
+Yaba,Terraced duplex,3,2,76.7,21,1,1,0.83,85.3
+Ikoyi,Flat/Apartment,3,4,92.8,20,1,1,4.96,167.1
+Ikorodu,Detached house,6,5,188.3,6,1,1,0.04,216.3
+Ikoyi,Detached house,6,6,219.9,1,1,1,0.22,1683.3
+Lekki (Ajah),Detached house,4,4,103.5,13,0,0,0.06,161.4
+Ikeja GRA,Terraced duplex,3,4,132.1,18,0,1,1.25,213.7
+Ikoyi,Flat/Apartment,1,1,33.8,10,1,1,11.62,81.5
+Lekki (Ajah),Flat/Apartment,1,1,30.0,7,1,1,0.22,66.3
+Lekki Phase 1,Flat/Apartment,2,1,86.2,22,1,1,1.72,106.2
+Surulere,Flat/Apartment,1,2,30.0,23,0,1,1.12,30.3
+Maryland,Flat/Apartment,3,2,104.3,23,1,1,0.25,83.7
+Lekki (Ajah),Detached house,6,6,182.3,5,1,1,0.45,492.8
+Surulere,Detached house,4,5,143.6,19,1,1,0.67,218.2
+Ikoyi,Terraced duplex,4,5,146.0,22,0,1,1.09,500.5
+Yaba,Flat/Apartment,2,1,73.5,15,1,1,0.5,61.2
+Lekki (Ajah),Detached house,6,5,187.2,6,1,1,0.06,528.3
+Lekki Phase 1,Terraced duplex,3,4,110.7,22,1,1,4.84,251.9
+Ikorodu,Flat/Apartment,3,4,104.7,19,0,0,2.95,32.1
+Surulere,Flat/Apartment,2,2,85.9,5,1,0,1.61,77.7
+Ikoyi,Flat/Apartment,3,4,70.5,17,1,1,0.46,196.0
+Lekki (Ajah),Flat/Apartment,1,2,30.0,6,0,1,0.33,58.1
+Ikorodu,Detached house,5,6,171.4,29,1,1,2.54,166.3
+Maryland,Flat/Apartment,2,2,97.3,5,1,1,1.94,87.2
+Yaba,Flat/Apartment,1,2,30.0,12,1,1,0.97,38.5
+Ikorodu,Flat/Apartment,2,3,44.3,5,0,1,1.26,29.7
+Maryland,Detached house,4,3,131.5,28,0,0,0.86,160.2
+Surulere,Flat/Apartment,3,4,112.7,14,1,1,0.28,71.0
+Yaba,Terraced duplex,3,2,109.3,9,1,1,1.41,147.5
+Lekki Phase 1,Flat/Apartment,2,1,87.3,4,0,0,1.1,117.3
+Lekki (Ajah),Terraced duplex,4,5,170.7,29,1,0,0.46,175.2
+Yaba,Detached house,6,5,196.4,28,1,1,1.36,466.9
+Maryland,Detached house,4,3,141.4,25,1,1,2.89,228.6
+Lekki (Ajah),Detached house,4,4,174.8,2,0,1,0.57,484.2
+Lekki (Ajah),Flat/Apartment,2,2,72.8,25,0,0,2.49,63.0
+Victoria Island,Flat/Apartment,3,3,91.7,28,0,0,0.19,118.1
+Surulere,Flat/Apartment,1,1,48.0,17,1,0,2.49,44.5
+Lekki (Ajah),Flat/Apartment,3,3,71.8,24,1,1,0.14,62.2
+Surulere,Flat/Apartment,3,3,140.3,27,0,1,1.67,66.0
+Lekki Phase 1,Terraced duplex,4,4,142.6,17,0,0,0.52,285.5
+Yaba,Flat/Apartment,1,1,38.0,0,0,1,0.49,55.2
+Yaba,Flat/Apartment,2,3,62.9,16,1,0,2.07,70.5
+Ikeja GRA,Terraced duplex,3,4,102.2,10,1,0,0.24,202.0
+Lekki Phase 1,Terraced duplex,4,4,149.0,24,0,1,0.46,316.3
+Lekki (Ajah),Detached house,5,4,221.2,29,1,0,0.42,403.8
+Surulere,Flat/Apartment,2,2,69.6,10,0,1,1.26,47.7
+Lekki Phase 1,Flat/Apartment,1,2,45.7,26,0,1,1.43,78.3
+Victoria Island,Terraced duplex,3,2,121.2,25,0,0,5.72,183.1
+Ikeja GRA,Flat/Apartment,2,2,64.0,10,1,0,0.52,101.8
+Lekki Phase 1,Terraced duplex,4,3,151.1,13,0,1,0.8,313.5
+Surulere,Flat/Apartment,3,4,115.9,25,1,0,0.27,75.9
+Ikorodu,Flat/Apartment,2,1,73.9,24,1,1,0.68,27.6
+Maryland,Terraced duplex,4,4,129.7,20,0,1,2.85,132.4
+Ikorodu,Terraced duplex,4,5,133.9,16,1,1,4.28,89.5
+Yaba,Terraced duplex,4,3,173.0,5,0,1,0.93,243.7
+Lekki Phase 1,Flat/Apartment,1,1,47.4,30,0,1,3.62,94.5
+Ikorodu,Terraced duplex,4,3,170.7,16,0,1,1.25,94.0
+Surulere,Flat/Apartment,3,3,75.5,19,0,1,0.15,55.8
+Surulere,Flat/Apartment,2,1,67.1,15,0,0,2.67,42.1
+Surulere,Flat/Apartment,2,3,82.3,19,1,0,2.27,57.9
+Ikorodu,Flat/Apartment,3,2,75.9,22,0,1,1.41,30.9
+Lekki (Ajah),Flat/Apartment,2,2,85.7,7,1,0,1.43,78.1
+Yaba,Flat/Apartment,1,1,56.2,2,1,1,3.98,58.8
+Ikeja GRA,Flat/Apartment,3,4,134.3,30,0,1,2.04,136.4
+Lekki (Ajah),Flat/Apartment,3,3,114.0,2,0,1,2.22,108.1
+Lekki (Ajah),Flat/Apartment,3,3,92.9,1,1,0,2.49,74.9
+Ikoyi,Detached house,5,6,139.9,4,1,1,0.54,719.8
+Ikeja GRA,Detached house,6,5,257.8,0,1,1,0.08,1165.1
+Lekki (Ajah),Flat/Apartment,2,2,66.8,1,1,0,2.03,84.4
+Lekki (Ajah),Flat/Apartment,1,1,49.1,11,1,1,0.15,64.8
+Ikorodu,Flat/Apartment,1,1,39.2,8,0,0,1.95,24.1
+Surulere,Flat/Apartment,3,3,121.2,30,0,0,0.01,58.8
+Surulere,Flat/Apartment,1,2,35.6,18,1,0,2.08,35.8
+Maryland,Flat/Apartment,2,2,91.0,8,1,1,0.01,77.0
+Lekki Phase 1,Flat/Apartment,1,1,33.5,16,1,1,0.6,69.9
+Ikeja GRA,Flat/Apartment,1,1,34.1,2,1,0,0.69,80.6
+Victoria Island,Terraced duplex,3,4,90.3,28,1,1,1.21,218.1
+Lekki (Ajah),Flat/Apartment,1,2,30.0,9,1,1,4.27,46.2
+Maryland,Detached house,4,4,175.5,13,1,1,1.66,279.8
+Victoria Island,Terraced duplex,4,4,144.2,23,0,1,1.17,368.4
+Surulere,Flat/Apartment,3,2,140.9,6,0,1,1.67,100.6
+Ikorodu,Terraced duplex,3,2,134.7,24,1,1,1.74,68.5
+Ikeja GRA,Detached house,4,4,123.7,3,1,1,0.41,501.2
+Surulere,Flat/Apartment,3,3,84.9,2,1,1,0.05,69.1
+Lekki (Ajah),Terraced duplex,4,4,119.5,3,1,0,0.91,181.8
+Lekki (Ajah),Flat/Apartment,1,1,42.3,12,0,1,0.94,52.8
+Ikeja GRA,Flat/Apartment,2,2,74.5,2,0,1,0.79,114.5
+Lekki Phase 1,Flat/Apartment,3,4,125.7,13,1,0,0.48,192.4
+Lekki (Ajah),Flat/Apartment,1,2,43.6,6,1,1,0.58,59.1
+Lekki (Ajah),Terraced duplex,4,4,91.1,5,0,1,2.27,125.5
+Maryland,Flat/Apartment,2,3,77.1,20,1,1,0.9,66.9
+Lekki (Ajah),Flat/Apartment,2,1,57.9,4,1,1,0.47,58.5
+Lekki Phase 1,Detached house,4,5,130.4,22,0,0,3.69,388.6
+Maryland,Flat/Apartment,3,3,89.3,9,1,1,0.02,97.4
+Ikoyi,Flat/Apartment,3,3,82.3,25,1,1,0.24,189.3
+Maryland,Detached house,6,5,217.7,11,1,1,0.56,622.7
+Ikorodu,Terraced duplex,3,4,103.3,19,1,1,0.02,69.1
+Yaba,Terraced duplex,3,2,109.7,18,1,1,0.58,135.9
+Lekki (Ajah),Flat/Apartment,2,2,61.8,6,1,1,0.62,91.8
+Lekki Phase 1,Terraced duplex,3,4,112.2,20,0,1,0.74,218.2
+Ikoyi,Flat/Apartment,2,3,57.9,3,1,1,0.31,159.4
+Ikoyi,Flat/Apartment,1,2,30.0,19,1,0,1.28,115.4
+Lekki (Ajah),Flat/Apartment,2,2,72.3,1,0,0,3.32,64.0
+Lekki (Ajah),Flat/Apartment,1,2,30.0,13,0,0,0.12,53.2
+Maryland,Detached house,4,3,149.8,10,0,0,0.61,254.8
+Ikeja GRA,Terraced duplex,4,3,138.2,5,1,1,0.42,282.3
+Maryland,Detached house,6,7,189.4,24,0,0,0.48,327.1
+Surulere,Flat/Apartment,3,3,128.2,3,1,0,0.46,81.4
+Ikoyi,Flat/Apartment,1,1,30.0,18,0,1,0.58,106.0
+Yaba,Flat/Apartment,3,4,126.5,4,0,1,1.21,118.0
+Ikoyi,Flat/Apartment,1,1,49.9,10,0,0,1.51,129.2
+Victoria Island,Flat/Apartment,1,2,42.9,22,0,1,0.49,133.1
+Maryland,Flat/Apartment,2,2,70.0,6,1,0,3.96,59.2
+Lekki (Ajah),Flat/Apartment,2,1,87.0,5,1,1,0.02,87.3
+Lekki Phase 1,Flat/Apartment,1,1,37.7,17,0,0,2.14,72.1
+Ikoyi,Detached house,5,4,203.8,14,0,0,0.05,917.2
+Yaba,Flat/Apartment,3,4,105.5,20,0,1,0.35,83.3
+Ikeja GRA,Terraced duplex,4,4,170.7,7,0,1,0.68,381.1
+Victoria Island,Flat/Apartment,2,3,84.9,6,1,1,1.55,167.9
+Surulere,Flat/Apartment,2,1,87.6,8,1,0,2.44,48.8
+Lekki Phase 1,Detached house,4,3,165.6,3,0,0,1.5,542.2
+Surulere,Flat/Apartment,3,2,111.8,23,1,1,1.59,72.4
+Ikeja GRA,Flat/Apartment,3,3,106.3,0,1,1,2.2,178.7
+Ikeja GRA,Flat/Apartment,1,1,48.7,24,0,1,0.87,70.5
+Lekki (Ajah),Flat/Apartment,3,4,111.9,25,1,1,0.63,110.6
+Yaba,Flat/Apartment,2,2,72.4,16,0,1,1.13,65.5
+Maryland,Terraced duplex,4,4,160.9,21,0,0,0.66,193.7
+Surulere,Terraced duplex,3,4,107.3,19,0,0,0.04,98.2
+Victoria Island,Flat/Apartment,1,2,48.2,17,0,1,1.11,115.0
+Ikeja GRA,Flat/Apartment,2,3,51.9,19,1,0,2.02,70.5
+Lekki Phase 1,Flat/Apartment,2,2,49.0,24,1,1,0.37,110.5
+Ikoyi,Detached house,5,5,210.5,24,1,0,0.06,1094.0
+Lekki Phase 1,Flat/Apartment,1,1,46.4,12,0,0,0.58,100.8
+Lekki Phase 1,Flat/Apartment,2,2,85.4,0,1,0,2.9,127.9
+Maryland,Terraced duplex,4,5,174.2,21,0,1,1.98,169.7
+Surulere,Flat/Apartment,3,3,106.9,8,1,1,2.45,89.3
+Ikorodu,Detached house,4,3,130.3,24,1,1,1.21,99.7
+Surulere,Detached house,4,5,171.0,24,0,1,1.11,175.2
+Lekki (Ajah),Flat/Apartment,1,1,37.2,23,0,0,1.51,42.9
+Lekki (Ajah),Terraced duplex,3,3,119.7,30,1,1,0.27,114.2
+Lekki (Ajah),Flat/Apartment,1,1,30.0,23,0,1,3.18,45.9
+Lekki (Ajah),Detached house,6,7,239.4,21,0,1,0.3,699.2
+Lekki (Ajah),Flat/Apartment,3,2,91.2,26,1,1,0.64,58.8
+Surulere,Flat/Apartment,2,3,70.2,25,0,1,1.0,48.4
+Victoria Island,Flat/Apartment,2,2,94.2,27,0,1,2.17,137.9
+Lekki Phase 1,Flat/Apartment,1,1,30.0,5,0,1,0.67,97.6
+Ikeja GRA,Flat/Apartment,1,1,30.0,17,0,1,0.34,61.0
+Yaba,Detached house,5,4,167.3,1,1,1,0.1,340.3
+Yaba,Terraced duplex,4,5,139.5,17,0,0,0.39,176.1
+Surulere,Terraced duplex,3,3,94.9,29,1,0,0.29,59.9
+Ikoyi,Terraced duplex,3,2,126.0,29,1,1,0.15,305.5
+Lekki Phase 1,Flat/Apartment,2,2,84.4,7,1,0,2.06,135.4
+Lekki (Ajah),Detached house,5,4,158.1,26,1,0,0.56,283.7
+Lekki Phase 1,Terraced duplex,3,4,123.7,8,0,0,0.16,280.5
+Surulere,Flat/Apartment,3,2,115.3,21,1,1,0.96,91.5
+Maryland,Flat/Apartment,1,1,33.5,19,0,1,0.55,48.3
+Surulere,Flat/Apartment,1,2,35.4,15,1,0,0.51,37.3
+Victoria Island,Flat/Apartment,1,2,30.0,15,0,1,1.74,98.6
+Lekki (Ajah),Flat/Apartment,1,1,55.1,1,0,1,0.2,63.2
+Surulere,Flat/Apartment,3,4,125.9,26,1,0,0.88,73.1
+Maryland,Detached house,5,5,218.1,19,1,0,2.33,502.0
+Yaba,Flat/Apartment,3,2,117.2,7,1,1,4.43,100.5
+Lekki (Ajah),Flat/Apartment,3,2,122.4,11,1,1,0.89,109.9
+Lekki (Ajah),Flat/Apartment,2,1,95.9,5,1,0,2.21,69.4
+Yaba,Terraced duplex,4,3,157.9,0,0,0,1.04,146.6
+Ikorodu,Terraced duplex,3,3,120.5,2,1,1,1.52,79.1
+Lekki (Ajah),Flat/Apartment,3,4,109.8,6,1,1,4.51,93.7
+Lekki Phase 1,Detached house,5,4,148.3,24,1,0,0.11,447.8
+Victoria Island,Flat/Apartment,2,2,50.1,27,0,0,0.48,84.1
+Ikoyi,Flat/Apartment,2,1,75.8,20,0,0,1.93,135.9
+Ikorodu,Terraced duplex,3,2,129.4,4,0,0,0.82,66.9
+Yaba,Flat/Apartment,2,2,80.5,21,1,1,0.08,65.6
+Maryland,Detached house,5,4,201.0,9,0,1,1.23,411.9
+Victoria Island,Flat/Apartment,2,1,62.0,8,1,1,0.15,142.4
+Lekki (Ajah),Flat/Apartment,1,1,40.2,3,1,0,0.33,57.8
+Surulere,Terraced duplex,3,3,110.9,6,0,0,6.29,75.4
+Yaba,Detached house,4,3,117.9,9,0,1,2.41,215.5
+Victoria Island,Detached house,6,6,251.0,22,0,1,0.11,1092.6
+Lekki (Ajah),Flat/Apartment,2,1,65.5,9,0,1,1.29,64.0
+Yaba,Flat/Apartment,2,2,75.7,24,1,1,0.26,69.7
+Surulere,Flat/Apartment,2,1,89.5,0,0,0,2.59,61.7
+Lekki (Ajah),Terraced duplex,4,4,154.9,8,1,0,0.04,229.9
+Lekki Phase 1,Flat/Apartment,2,3,95.3,17,1,1,2.69,163.4
+Maryland,Detached house,6,5,227.0,9,1,1,0.84,569.1
+Ikeja GRA,Terraced duplex,3,3,88.6,0,1,0,0.31,276.2
+Surulere,Flat/Apartment,1,1,35.5,24,0,0,0.09,28.9
+Ikeja GRA,Flat/Apartment,1,1,46.1,13,1,0,0.42,63.4
+Victoria Island,Flat/Apartment,3,4,113.0,24,0,1,0.91,147.9
+Lekki Phase 1,Detached house,5,4,197.6,29,0,0,0.49,428.6
+Victoria Island,Flat/Apartment,1,2,34.8,5,1,1,0.21,132.9
+Lekki Phase 1,Terraced duplex,4,4,153.2,21,0,1,1.12,249.4
+Lekki Phase 1,Detached house,4,3,146.7,8,0,1,1.53,398.6
+Lekki (Ajah),Flat/Apartment,3,4,109.3,2,1,0,0.55,123.1
+Lekki (Ajah),Detached house,4,3,159.0,23,1,1,0.2,233.8
+Lekki (Ajah),Flat/Apartment,1,1,30.0,7,0,1,0.14,53.5
+Ikorodu,Flat/Apartment,1,2,30.0,21,1,1,0.61,24.8
+Victoria Island,Flat/Apartment,1,1,35.2,30,1,0,0.66,96.1
+Ikoyi,Terraced duplex,3,3,132.9,11,1,1,0.64,427.1
+Surulere,Flat/Apartment,2,1,69.2,27,1,1,0.44,37.8
+Ikeja GRA,Detached house,5,5,207.5,24,0,1,0.95,547.7
+Lekki (Ajah),Flat/Apartment,2,1,,6,1,1,0.14,89.5
+Lekki Phase 1,Terraced duplex,4,5,183.1,21,0,1,0.54,495.3
+Ikeja GRA,Flat/Apartment,3,3,109.5,28,0,1,2.13,109.1
+Lekki Phase 1,Terraced duplex,3,4,140.8,13,1,0,1.66,322.0
+Ikorodu,Terraced duplex,4,3,,2,0,1,0.15,82.6
+Ikorodu,Flat/Apartment,3,3,137.4,15,1,0,1.91,46.6
+Lekki (Ajah),Flat/Apartment,2,1,72.7,28,1,1,2.79,62.1
+Victoria Island,Detached house,6,5,256.4,6,0,1,0.39,1420.9
+Ikorodu,Detached house,5,6,188.2,0,0,1,0.27,246.9
+Lekki (Ajah),Flat/Apartment,2,3,60.3,12,1,1,0.01,80.4
+Yaba,Flat/Apartment,1,2,30.0,2,0,1,5.57,44.5
+Ikorodu,Detached house,6,6,181.5,3,1,1,0.17,212.9
+Surulere,Flat/Apartment,3,4,83.1,25,0,1,1.55,63.1
+Ikorodu,Detached house,4,4,144.7,15,1,1,0.53,121.4
+Ikeja GRA,Terraced duplex,3,4,108.3,23,1,1,1.15,180.9
+Ikorodu,Flat/Apartment,1,1,32.2,2,1,0,1.32,20.2
+Ikeja GRA,Detached house,4,3,114.8,7,0,1,8.22,248.3
+Lekki Phase 1,Flat/Apartment,3,4,96.6,0,1,1,0.18,197.0
+Ikeja GRA,Terraced duplex,4,5,129.8,10,1,0,1.83,232.1
+Lekki (Ajah),Detached house,5,6,212.4,29,1,1,1.38,508.1
+Surulere,Terraced duplex,3,2,124.4,2,1,1,2.05,129.3
+Ikorodu,Detached house,5,4,178.9,4,1,1,2.23,197.1
+Ikoyi,Flat/Apartment,1,1,37.3,23,1,1,0.58,95.3
+Lekki Phase 1,Flat/Apartment,1,1,31.1,9,1,1,1.45,87.2
+Lekki (Ajah),Terraced duplex,3,4,93.9,2,1,1,0.27,193.3
+Ikeja GRA,Flat/Apartment,3,4,115.5,27,0,1,1.64,147.9
+Maryland,Terraced duplex,3,4,86.1,10,1,1,2.3,120.7
+Maryland,Flat/Apartment,2,1,68.9,2,0,0,0.04,71.0
+Maryland,Terraced duplex,3,4,88.8,29,0,0,2.01,86.5
+Surulere,Detached house,6,7,242.1,17,0,1,0.86,501.3
+Yaba,Terraced duplex,4,4,172.4,10,1,0,1.16,229.2
+Lekki Phase 1,Detached house,5,5,202.2,15,0,1,1.94,763.9
+Lekki (Ajah),Terraced duplex,3,2,101.1,13,1,1,0.12,129.2
+Victoria Island,Detached house,4,4,119.5,18,1,0,0.72,552.6
+Ikorodu,Flat/Apartment,3,2,,21,0,1,0.09,54.3
+Lekki Phase 1,Flat/Apartment,3,4,128.8,20,0,1,0.22,192.7
+Victoria Island,Terraced duplex,4,5,128.0,11,1,1,0.77,403.2
+Lekki (Ajah),Flat/Apartment,3,3,99.3,15,0,1,1.0,115.5
+Lekki (Ajah),Detached house,4,5,178.0,25,1,1,0.29,380.7
+Surulere,Flat/Apartment,2,2,75.7,27,1,1,2.12,49.7
+Victoria Island,Terraced duplex,3,3,102.5,9,0,0,1.27,271.4
+Lekki Phase 1,Flat/Apartment,2,3,73.3,19,1,0,2.31,108.6
+Ikorodu,Terraced duplex,3,2,86.5,17,1,0,0.94,44.0
+Ikorodu,Detached house,4,4,146.9,4,1,0,1.5,149.4
+Yaba,Detached house,6,7,212.4,19,1,0,1.51,382.1
+Yaba,Flat/Apartment,3,3,94.5,17,1,1,0.63,96.7
+Lekki Phase 1,Flat/Apartment,1,1,53.5,6,1,0,0.04,128.4
+Ikorodu,Flat/Apartment,2,2,100.9,1,0,0,0.4,40.5
+Surulere,Flat/Apartment,2,1,67.6,22,1,0,0.32,41.1
+Ikeja GRA,Flat/Apartment,1,1,30.3,8,0,1,2.9,90.3
+Lekki Phase 1,Detached house,6,7,228.0,21,0,1,0.35,946.2
+Lekki Phase 1,Detached house,6,6,194.0,27,1,1,0.66,656.9
+Lekki (Ajah),Flat/Apartment,2,3,58.0,22,1,1,0.75,71.6
+Lekki (Ajah),Terraced duplex,3,4,127.0,1,1,1,2.66,167.6
+Victoria Island,Detached house,4,5,126.0,13,1,1,0.13,467.0
+Lekki (Ajah),Flat/Apartment,3,3,94.3,10,1,1,0.73,97.2
+Lekki (Ajah),Detached house,4,4,112.8,14,1,0,0.42,203.9
+Lekki Phase 1,Terraced duplex,3,2,131.8,2,0,0,0.24,254.9
+Lekki (Ajah),Detached house,5,5,213.7,8,1,1,0.8,520.5
+Lekki (Ajah),Flat/Apartment,2,3,65.6,27,1,0,0.62,53.9
+Lekki (Ajah),Detached house,5,6,161.6,22,1,1,0.37,335.4
+Yaba,Detached house,4,4,176.7,1,0,0,0.2,278.7
+Ikeja GRA,Flat/Apartment,3,4,106.4,20,0,0,0.42,139.4
+Lekki Phase 1,Terraced duplex,3,2,75.4,17,0,0,0.14,147.5
+Surulere,Flat/Apartment,1,1,32.6,0,1,0,0.41,41.0
+Ikeja GRA,Terraced duplex,4,3,166.7,14,1,1,0.67,327.4
+Lekki (Ajah),Terraced duplex,4,5,135.2,9,1,1,1.83,220.9
+Surulere,Terraced duplex,4,5,139.4,27,0,1,1.06,124.5
+Surulere,Detached house,6,5,196.3,10,0,1,3.28,401.4
+Ikorodu,Flat/Apartment,3,4,105.5,1,1,0,0.29,39.6
+Ikorodu,Flat/Apartment,3,3,116.4,30,0,1,0.01,42.9
+Yaba,Terraced duplex,3,2,87.7,0,1,1,1.62,144.7
+Surulere,Flat/Apartment,3,3,100.9,22,1,1,1.68,45.1
+Ikoyi,Flat/Apartment,2,1,82.8,25,0,1,0.23,157.4
+Surulere,Flat/Apartment,1,2,47.5,27,1,0,0.63,35.6
+Lekki Phase 1,Terraced duplex,3,4,131.3,5,1,0,0.37,311.1
+Lekki Phase 1,Flat/Apartment,1,1,36.3,7,1,1,2.11,94.5
+Ikoyi,Detached house,4,3,170.6,13,0,1,1.39,767.8
+Lekki (Ajah),Terraced duplex,3,2,131.8,16,1,1,1.38,150.0
+Victoria Island,Detached house,4,4,149.3,28,1,1,0.18,516.5
+Yaba,Terraced duplex,4,4,150.6,27,0,1,0.02,183.8
+Surulere,Detached house,4,5,134.4,9,0,1,0.28,220.5
+Surulere,Flat/Apartment,2,2,78.8,26,0,0,0.35,48.1
+Ikoyi,Flat/Apartment,3,4,121.1,6,1,1,2.66,382.5
+Yaba,Terraced duplex,3,3,90.4,8,1,0,0.28,101.7
+Ikorodu,Terraced duplex,4,5,109.2,25,0,1,1.99,50.8
+Victoria Island,Terraced duplex,3,3,126.7,27,1,1,0.49,278.0
+Lekki Phase 1,Terraced duplex,3,2,122.2,24,1,1,0.26,232.9
+Lekki Phase 1,Flat/Apartment,2,1,71.4,29,0,1,0.16,116.3
+Ikeja GRA,Flat/Apartment,2,2,64.2,30,1,1,1.31,89.3
+Lekki Phase 1,Terraced duplex,3,2,112.0,28,0,1,3.66,193.1
+Ikeja GRA,Terraced duplex,4,5,121.4,24,1,1,0.89,293.9
+Lekki (Ajah),Flat/Apartment,2,1,80.3,17,0,1,1.7,51.2
+Yaba,Flat/Apartment,1,1,30.0,18,1,1,0.77,44.6
+Ikeja GRA,Flat/Apartment,3,3,112.9,7,0,1,1.3,145.2
+Surulere,Flat/Apartment,1,1,30.0,6,1,1,0.31,45.5
+Lekki Phase 1,Flat/Apartment,2,2,100.0,12,0,0,0.92,117.9
+Surulere,Flat/Apartment,3,2,110.6,23,1,1,0.14,83.0
+Surulere,Flat/Apartment,2,2,81.0,21,0,1,0.85,47.8
+Surulere,Flat/Apartment,3,4,99.0,17,0,0,1.48,54.2
+Victoria Island,Flat/Apartment,3,4,99.3,17,1,1,2.52,167.2
+Maryland,Flat/Apartment,3,4,108.1,13,0,1,0.15,79.8
+Yaba,Flat/Apartment,2,3,66.0,8,0,1,0.22,72.0
+Lekki Phase 1,Flat/Apartment,3,3,85.4,18,1,1,1.93,123.9
+Lekki (Ajah),Detached house,5,4,187.5,22,1,1,0.18,397.5
+Ikeja GRA,Detached house,5,4,,4,0,1,0.6,556.1
+Ikeja GRA,Flat/Apartment,2,2,57.1,18,1,1,0.59,100.6
+Lekki Phase 1,Flat/Apartment,2,2,55.1,28,1,1,1.1,94.8
+Lekki Phase 1,Flat/Apartment,1,1,42.4,0,0,1,1.91,115.0
+Lekki (Ajah),Terraced duplex,4,3,139.5,11,0,0,0.86,174.1
+Surulere,Flat/Apartment,3,2,,10,0,0,1.58,75.0
+Lekki (Ajah),Terraced duplex,4,4,123.0,28,1,1,0.34,169.6
+Victoria Island,Terraced duplex,4,4,155.3,26,0,1,4.26,298.3
+Lekki (Ajah),Terraced duplex,3,3,106.2,24,0,0,0.13,98.2
+Lekki Phase 1,Detached house,5,5,146.9,27,0,1,0.09,493.8
+Victoria Island,Flat/Apartment,1,1,43.3,20,1,1,1.55,92.4
+Maryland,Flat/Apartment,3,2,147.2,3,0,0,2.52,96.7
+Lekki (Ajah),Flat/Apartment,3,2,126.4,8,0,1,0.07,95.4
+Ikeja GRA,Flat/Apartment,2,3,72.3,27,1,0,4.86,64.1
+Lekki (Ajah),Terraced duplex,4,5,165.9,21,0,1,0.25,223.2
+Victoria Island,Flat/Apartment,3,3,132.8,30,1,1,3.99,167.0
+Ikorodu,Flat/Apartment,3,3,135.6,11,0,0,1.18,59.2
+Maryland,Flat/Apartment,2,3,40.8,23,0,1,0.32,56.0
+Lekki Phase 1,Flat/Apartment,2,2,74.6,28,1,1,0.2,115.4
+Lekki (Ajah),Flat/Apartment,1,2,46.2,7,0,0,4.15,45.0
+Lekki (Ajah),Flat/Apartment,2,3,66.9,11,0,1,0.1,73.9
+Lekki Phase 1,Detached house,6,7,263.3,0,0,1,2.07,1453.8
+Yaba,Flat/Apartment,1,1,39.8,26,1,0,1.58,45.5
+Surulere,Terraced duplex,4,5,141.6,10,0,1,0.03,123.4
+Surulere,Flat/Apartment,1,1,30.0,1,0,0,0.3,37.8
+Yaba,Flat/Apartment,1,2,51.5,15,0,1,0.08,57.4
+Victoria Island,Flat/Apartment,1,1,52.1,25,1,1,0.45,118.2
+Lekki Phase 1,Flat/Apartment,3,3,113.3,5,1,1,1.26,213.3
+Ikeja GRA,Terraced duplex,3,3,127.0,15,1,1,0.38,238.7
+Surulere,Flat/Apartment,3,3,87.6,27,0,1,1.57,54.4
+Lekki (Ajah),Flat/Apartment,3,4,123.1,18,0,0,0.83,83.3
+Lekki (Ajah),Detached house,4,3,122.4,15,1,1,0.1,278.0
+Ikorodu,Detached house,4,3,190.8,19,1,1,0.62,178.4
+Victoria Island,Flat/Apartment,3,2,109.9,0,1,0,2.14,205.4
+Lekki Phase 1,Flat/Apartment,1,1,37.6,30,0,1,0.93,80.5
+Lekki Phase 1,Terraced duplex,3,2,103.6,17,1,1,0.21,204.1
+Maryland,Flat/Apartment,3,3,96.2,19,1,1,1.18,63.3
+Lekki Phase 1,Flat/Apartment,3,4,103.2,5,1,0,1.0,185.6
+Victoria Island,Flat/Apartment,1,1,47.8,29,1,1,2.33,97.4
+Lekki (Ajah),Terraced duplex,4,4,146.2,1,1,1,0.69,227.0
+Yaba,Flat/Apartment,1,2,30.0,21,0,0,0.15,37.4
+Ikoyi,Detached house,5,4,192.5,18,0,1,1.77,883.5
+Ikorodu,Flat/Apartment,3,4,128.3,13,0,1,1.03,58.0
+Lekki Phase 1,Flat/Apartment,3,4,97.9,21,0,0,0.91,116.3
+Surulere,Flat/Apartment,1,1,49.3,28,1,1,5.6,26.1
+Lekki Phase 1,Detached house,4,3,152.2,19,0,1,1.19,476.6
+Ikorodu,Detached house,5,4,196.7,23,1,0,6.67,111.4
+Lekki Phase 1,Flat/Apartment,1,1,47.2,19,1,1,0.07,111.6
+Surulere,Flat/Apartment,3,3,135.0,21,1,1,0.41,103.0
+Ikorodu,Flat/Apartment,1,2,50.3,16,1,1,0.18,26.3
+Lekki Phase 1,Terraced duplex,3,3,110.5,28,1,0,1.2,247.5
+Victoria Island,Flat/Apartment,1,1,48.0,5,1,1,0.88,132.3
+Yaba,Detached house,6,5,260.1,5,0,0,0.78,656.6
+Ikeja GRA,Flat/Apartment,3,2,101.6,3,1,1,1.02,154.1
+Ikeja GRA,Detached house,4,5,188.4,5,1,1,0.19,783.1
+Surulere,Flat/Apartment,3,2,126.5,19,1,1,0.47,87.6
+Ikeja GRA,Terraced duplex,3,4,106.9,18,1,1,0.37,227.6
+Ikeja GRA,Flat/Apartment,1,1,32.4,0,1,0,0.47,77.9
+Ikeja GRA,Flat/Apartment,1,1,30.0,10,1,0,0.33,71.4
+Lekki (Ajah),Flat/Apartment,2,3,87.1,21,0,1,0.45,62.7
+Lekki (Ajah),Terraced duplex,3,2,113.5,4,0,0,0.09,123.6
+Lekki Phase 1,Flat/Apartment,2,1,81.7,21,1,0,4.01,95.7
+Lekki (Ajah),Flat/Apartment,2,2,85.7,8,0,1,0.68,82.2
+Lekki Phase 1,Detached house,5,6,174.4,17,1,1,1.26,617.6
+Lekki Phase 1,Flat/Apartment,1,1,62.9,1,1,0,2.75,111.8
+Surulere,Flat/Apartment,1,1,38.0,16,1,0,4.08,28.9
+Ikoyi,Flat/Apartment,1,1,60.5,25,1,0,0.79,116.7
+Lekki Phase 1,Terraced duplex,4,3,139.3,4,1,0,1.3,311.5
+Ikeja GRA,Detached house,6,5,173.5,3,0,1,0.09,716.6
+Lekki (Ajah),Flat/Apartment,3,3,102.5,20,0,0,2.1,81.9
+Lekki Phase 1,Flat/Apartment,1,1,40.1,0,1,1,0.81,98.3
+Lekki (Ajah),Flat/Apartment,2,1,62.4,24,0,0,0.75,46.6
+Ikeja GRA,Flat/Apartment,2,2,89.0,17,1,1,1.07,97.0
+Yaba,Flat/Apartment,2,1,91.7,4,1,0,0.79,99.9
+Maryland,Flat/Apartment,2,3,88.2,8,1,1,0.41,66.6
+Ikorodu,Flat/Apartment,1,1,30.0,30,0,1,0.02,18.1
+Lekki (Ajah),Detached house,4,4,151.7,4,0,0,1.26,242.7
+Lekki (Ajah),Flat/Apartment,2,3,81.5,5,1,0,2.51,78.6
+Lekki (Ajah),Flat/Apartment,2,3,69.8,16,0,1,0.37,72.3
+Lekki Phase 1,Flat/Apartment,2,2,57.5,26,1,1,0.67,105.0
+Maryland,Flat/Apartment,3,2,97.8,12,1,0,2.26,65.2
+Victoria Island,Detached house,4,5,113.1,30,1,1,0.46,470.4
+Lekki Phase 1,Flat/Apartment,2,2,76.8,11,0,0,1.12,103.0
+Yaba,Flat/Apartment,2,2,56.4,23,1,0,0.45,45.7
+Yaba,Terraced duplex,4,3,123.1,20,0,1,2.24,113.8
+Lekki Phase 1,Flat/Apartment,1,1,36.9,24,1,1,2.99,67.7
+Maryland,Flat/Apartment,3,4,124.6,5,1,0,3.0,122.4
+Lekki (Ajah),Detached house,5,5,175.3,20,0,1,2.84,349.0
+Yaba,Flat/Apartment,2,3,73.3,15,1,1,1.09,78.1
+Victoria Island,Detached house,4,5,171.1,30,0,0,1.74,420.8
+Ikorodu,Flat/Apartment,3,2,126.6,28,0,0,1.91,33.6
+Ikoyi,Terraced duplex,3,3,109.2,5,1,1,1.37,391.8
+Lekki (Ajah),Flat/Apartment,1,1,42.5,11,1,0,0.36,43.3
+Ikorodu,Flat/Apartment,1,2,32.7,29,1,1,0.92,23.0
+Maryland,Detached house,4,3,127.1,22,1,0,1.57,155.8
+Ikorodu,Detached house,4,3,169.2,1,0,1,2.28,156.4
+Ikorodu,Flat/Apartment,2,2,60.3,11,1,0,3.83,25.9
+Lekki Phase 1,Terraced duplex,4,5,109.7,28,1,0,0.2,211.2
+Victoria Island,Flat/Apartment,2,3,65.6,7,1,1,0.49,169.9
+Lekki (Ajah),Flat/Apartment,3,4,132.9,18,0,1,1.18,118.7
+Victoria Island,Flat/Apartment,1,1,38.7,12,0,1,0.59,126.6
+Maryland,Terraced duplex,4,3,164.0,5,1,1,0.29,268.5
+Victoria Island,Terraced duplex,4,5,189.4,2,0,0,0.26,719.7
+Lekki (Ajah),Terraced duplex,4,5,174.4,20,1,0,1.48,217.7
+Lekki Phase 1,Terraced duplex,4,4,153.7,8,1,0,2.3,260.7
+Victoria Island,Flat/Apartment,2,2,67.8,29,0,0,0.89,92.0
+Ikeja GRA,Flat/Apartment,1,2,44.0,9,0,1,0.13,85.8
+Victoria Island,Flat/Apartment,3,3,101.8,0,0,1,4.81,205.7
+Ikorodu,Flat/Apartment,1,1,35.6,25,1,0,0.52,22.1
+Surulere,Detached house,6,7,248.5,16,1,0,1.78,457.2
+Lekki (Ajah),Flat/Apartment,2,3,70.4,26,0,1,0.24,58.2
+Ikorodu,Terraced duplex,3,4,107.9,20,0,0,0.11,55.5
+Surulere,Detached house,5,5,198.9,23,1,1,0.45,327.8
+Lekki (Ajah),Detached house,4,4,177.1,10,0,1,1.05,398.2
+Ikorodu,Terraced duplex,3,4,88.1,15,1,1,1.19,62.5
+Maryland,Terraced duplex,4,3,173.1,15,1,1,2.09,192.9
+Yaba,Flat/Apartment,1,2,30.0,2,1,1,1.62,42.4
+Lekki (Ajah),Terraced duplex,4,5,151.5,19,0,1,0.08,189.2
+Ikorodu,Flat/Apartment,1,1,30.0,21,1,0,0.45,13.6
+Maryland,Terraced duplex,4,5,186.3,1,1,1,1.1,291.1
+Lekki (Ajah),Flat/Apartment,1,1,51.4,15,0,1,1.14,75.2
+Victoria Island,Detached house,6,6,183.5,3,0,1,0.63,1144.6
+Ikorodu,Flat/Apartment,1,1,30.0,25,0,1,1.29,19.2
+Yaba,Terraced duplex,4,3,161.8,25,0,0,0.24,201.9
+Lekki Phase 1,Detached house,5,6,212.6,14,0,1,1.44,744.4
+Yaba,Flat/Apartment,2,3,75.5,23,1,0,0.26,65.7
+Lekki (Ajah),Detached house,5,6,196.3,1,1,1,1.68,581.6
+Maryland,Terraced duplex,4,5,135.4,18,1,1,0.07,158.7
+Lekki (Ajah),Terraced duplex,3,3,115.4,16,1,0,0.23,128.3
+Lekki Phase 1,Flat/Apartment,2,2,92.4,4,1,0,0.29,165.0
+Victoria Island,Flat/Apartment,3,3,90.1,3,1,0,0.6,199.7
+Lekki (Ajah),Flat/Apartment,1,1,33.4,3,0,0,0.68,47.4
+Maryland,Flat/Apartment,2,1,62.5,27,0,1,0.04,47.5
+Lekki Phase 1,Terraced duplex,4,5,129.7,13,0,1,0.09,334.5
+Lekki (Ajah),Terraced duplex,4,3,,1,1,1,1.34,208.6
+Maryland,Terraced duplex,4,4,153.5,7,0,0,0.38,163.6
+Victoria Island,Flat/Apartment,1,1,39.7,13,1,0,3.94,97.7
+Lekki (Ajah),Flat/Apartment,3,3,88.4,26,0,1,0.29,71.0
+Ikorodu,Terraced duplex,3,3,130.1,4,1,1,1.08,86.5
+Victoria Island,Detached house,4,5,143.4,24,1,1,0.44,507.8
+Maryland,Flat/Apartment,3,4,74.6,17,1,1,1.04,70.9
+Ikorodu,Flat/Apartment,2,2,91.0,19,0,1,0.53,32.4
+Ikoyi,Flat/Apartment,3,3,95.1,1,1,1,2.04,198.0
+Yaba,Detached house,4,4,122.4,21,0,1,0.48,249.4
+Yaba,Flat/Apartment,3,3,114.2,30,1,0,2.02,73.0
+Surulere,Detached house,5,4,140.6,24,0,1,5.03,155.5
+Lekki (Ajah),Terraced duplex,3,2,127.5,20,0,1,0.38,155.2
+Lekki (Ajah),Flat/Apartment,1,1,33.5,4,1,1,0.71,70.2
+Lekki Phase 1,Terraced duplex,4,5,145.9,25,1,1,0.3,363.1
+Lekki (Ajah),Flat/Apartment,1,2,32.3,22,1,1,0.24,46.8
+Lekki Phase 1,Terraced duplex,4,3,182.6,11,1,1,0.16,467.9
+Ikorodu,Flat/Apartment,2,3,82.8,8,0,0,0.35,32.5
+Ikorodu,Detached house,6,6,258.0,10,0,0,1.97,284.3
+Lekki (Ajah),Flat/Apartment,2,3,65.1,2,0,0,2.88,69.1
+Surulere,Terraced duplex,4,3,141.2,12,1,1,1.39,159.9
+Ikeja GRA,Terraced duplex,4,3,153.8,10,1,1,0.83,280.8
+Lekki Phase 1,Flat/Apartment,2,3,65.0,0,1,1,0.15,166.4
+Lekki (Ajah),Detached house,5,6,197.7,2,0,1,0.68,554.2
+Maryland,Flat/Apartment,2,1,101.6,21,0,1,0.71,59.9
+Lekki (Ajah),Detached house,4,4,122.4,23,1,1,0.26,327.1
+Yaba,Detached house,4,4,123.2,16,0,1,0.14,221.9
+Maryland,Detached house,5,4,228.3,3,1,1,0.4,671.3
+Lekki (Ajah),Terraced duplex,3,4,107.7,19,1,1,0.04,145.8
+Surulere,Terraced duplex,3,2,88.4,27,1,1,3.22,72.1
+Ikoyi,Detached house,5,4,147.7,9,1,1,0.72,830.0
+Surulere,Flat/Apartment,2,2,82.3,0,0,1,0.81,66.3
+Surulere,Detached house,4,4,154.9,1,1,1,0.44,286.2
+Ikorodu,Terraced duplex,4,3,175.3,21,1,1,4.69,98.3
+Maryland,Detached house,4,4,111.7,20,1,1,2.04,211.6
+Surulere,Flat/Apartment,2,2,67.8,16,1,1,0.99,69.9
+Maryland,Terraced duplex,3,4,117.0,25,0,0,1.87,107.3
+Lekki Phase 1,Flat/Apartment,3,3,126.5,7,1,1,1.19,171.7
+Ikeja GRA,Flat/Apartment,2,1,67.6,12,0,1,0.74,82.1
+Lekki Phase 1,Flat/Apartment,2,1,70.0,10,1,0,0.47,120.5
+Victoria Island,Terraced duplex,3,2,,12,1,0,0.05,211.4
+Lekki (Ajah),Flat/Apartment,1,1,30.0,19,0,1,1.51,36.8
+Surulere,Detached house,6,6,172.3,8,1,1,2.01,357.0
+Surulere,Flat/Apartment,1,1,,6,0,1,1.69,34.1
+Victoria Island,Flat/Apartment,2,3,81.2,7,1,1,0.79,156.1
+Maryland,Detached house,5,6,186.1,12,1,1,0.37,429.8
+Lekki Phase 1,Flat/Apartment,1,1,41.2,23,1,1,0.85,98.0
+Lekki (Ajah),Flat/Apartment,1,1,30.0,3,1,0,1.62,56.4
+Ikorodu,Terraced duplex,3,2,119.3,16,0,1,0.95,53.0
+Ikorodu,Flat/Apartment,3,4,74.9,1,1,1,0.39,48.8
+Surulere,Detached house,6,6,211.6,30,1,0,1.88,258.1
+Lekki (Ajah),Flat/Apartment,1,1,30.0,18,1,1,0.22,51.8
+Ikeja GRA,Detached house,4,3,131.8,18,1,1,1.86,243.4
+Ikorodu,Flat/Apartment,2,3,80.7,8,1,1,1.81,33.0
+Lekki (Ajah),Detached house,5,6,209.8,5,1,1,2.57,581.2
+Surulere,Flat/Apartment,1,1,35.7,26,0,1,0.48,32.1
+Surulere,Detached house,6,5,250.0,8,0,1,0.19,556.7
+Ikeja GRA,Flat/Apartment,1,1,33.1,16,1,0,0.27,44.4
+Ikorodu,Flat/Apartment,2,3,98.9,20,1,0,2.74,39.3
+Lekki (Ajah),Terraced duplex,3,4,97.9,3,1,0,0.85,160.7
+Surulere,Terraced duplex,4,4,102.6,11,0,0,2.56,114.4
+Yaba,Terraced duplex,4,5,181.2,0,0,0,3.22,221.9
+Lekki (Ajah),Terraced duplex,3,2,107.5,21,0,1,3.42,118.0
+Ikeja GRA,Flat/Apartment,2,2,85.3,27,1,1,1.24,110.6
+Yaba,Flat/Apartment,1,1,35.9,20,1,1,0.73,46.3
+Ikeja GRA,Terraced duplex,3,4,124.1,20,0,1,0.44,240.2
+Ikoyi,Terraced duplex,4,3,105.3,24,1,0,0.36,268.5
+Maryland,Terraced duplex,4,5,125.6,19,1,0,1.07,149.9
+Maryland,Flat/Apartment,3,2,119.1,18,1,1,0.4,89.6
+Victoria Island,Detached house,4,3,174.7,2,1,1,0.05,895.7
+Maryland,Flat/Apartment,1,2,30.4,15,1,1,0.03,45.2
+Ikeja GRA,Detached house,4,4,173.8,22,1,1,2.64,446.1
+Ikoyi,Flat/Apartment,1,2,49.3,15,0,1,0.29,138.1
+Ikorodu,Terraced duplex,3,3,104.3,1,0,1,0.02,73.7
+Lekki (Ajah),Detached house,4,4,131.5,8,0,1,0.05,291.9
+Surulere,Flat/Apartment,1,1,35.2,3,1,0,3.14,41.9
+Ikorodu,Terraced duplex,4,3,145.2,6,0,1,0.11,82.8
+Ikeja GRA,Flat/Apartment,3,2,92.1,3,0,1,4.32,108.5
+Victoria Island,Flat/Apartment,2,1,81.4,25,0,1,0.98,104.9
+Ikorodu,Flat/Apartment,1,1,31.4,14,1,1,0.91,27.1
+Surulere,Terraced duplex,4,3,151.0,21,0,1,0.05,166.8
+Maryland,Flat/Apartment,1,1,30.0,12,0,1,0.38,46.9
+Lekki Phase 1,Detached house,6,7,185.3,17,0,0,5.4,583.7
+Surulere,Flat/Apartment,2,3,90.1,6,1,0,0.85,60.4
+Ikorodu,Flat/Apartment,2,1,89.9,24,0,1,0.33,31.0
+Lekki (Ajah),Flat/Apartment,2,3,45.6,2,1,0,3.22,71.7
+Lekki (Ajah),Flat/Apartment,2,3,76.0,2,1,1,0.95,95.5
+Lekki (Ajah),Flat/Apartment,3,4,78.5,26,0,1,0.89,58.1
+Victoria Island,Flat/Apartment,2,2,70.9,18,0,1,1.88,135.8
+Lekki Phase 1,Flat/Apartment,1,2,30.0,27,0,0,0.07,68.2
+Lekki (Ajah),Flat/Apartment,3,4,130.9,26,1,0,0.27,113.1
+Ikoyi,Terraced duplex,3,4,105.7,5,1,0,0.1,434.7
+Surulere,Flat/Apartment,2,2,65.3,17,0,1,0.91,47.5
+Lekki (Ajah),Terraced duplex,3,3,131.3,14,0,1,0.52,172.5
+Yaba,Flat/Apartment,2,1,78.3,27,1,1,0.1,69.5
+Lekki Phase 1,Flat/Apartment,3,3,133.9,0,1,1,0.32,228.4
+Lekki (Ajah),Flat/Apartment,2,3,79.0,3,1,0,0.53,83.3
+Surulere,Flat/Apartment,3,4,124.9,3,1,0,1.12,76.1
+Ikeja GRA,Detached house,6,7,158.1,29,1,1,0.99,492.1
+Yaba,Flat/Apartment,1,1,44.8,22,0,1,0.95,50.1
+Lekki (Ajah),Flat/Apartment,1,1,44.9,9,1,1,0.09,65.5
+Yaba,Flat/Apartment,3,2,82.9,21,0,1,1.0,68.6
+Ikorodu,Detached house,4,5,169.3,21,1,1,0.24,145.9
+Lekki Phase 1,Terraced duplex,3,2,100.8,11,0,0,1.77,168.6
+Ikeja GRA,Terraced duplex,4,5,166.2,29,1,1,0.98,359.6
+Surulere,Terraced duplex,3,4,111.7,1,1,1,0.03,153.2
+Victoria Island,Flat/Apartment,3,3,79.0,17,0,1,2.57,138.3
+Maryland,Terraced duplex,4,4,154.1,17,1,1,0.16,206.0
+Ikeja GRA,Flat/Apartment,2,3,77.3,8,1,1,1.46,116.0
+Lekki Phase 1,Terraced duplex,3,3,126.1,0,0,0,0.81,249.5
+Surulere,Flat/Apartment,3,2,126.2,30,1,1,0.79,71.8
+Ikorodu,Terraced duplex,4,4,141.5,19,1,1,2.43,76.8
+Yaba,Flat/Apartment,2,1,46.7,8,0,1,2.15,54.5
+Maryland,Flat/Apartment,3,4,97.9,26,1,1,0.42,104.8
+Victoria Island,Terraced duplex,3,4,111.2,22,1,1,0.39,318.0
+Ikeja GRA,Detached house,4,5,129.8,28,1,1,1.13,359.2
+Surulere,Flat/Apartment,2,3,83.8,18,1,1,0.27,79.7
+Maryland,Flat/Apartment,1,2,46.1,5,1,0,3.74,44.7
+Yaba,Flat/Apartment,1,1,40.5,15,1,0,1.57,45.0
+Yaba,Terraced duplex,3,3,98.1,30,1,0,2.94,82.6
+Lekki (Ajah),Detached house,5,5,129.8,24,1,0,1.48,217.3
+Yaba,Flat/Apartment,3,4,84.9,27,1,0,0.6,88.2
+Yaba,Flat/Apartment,3,3,101.3,28,0,0,0.23,53.2
+Ikorodu,Flat/Apartment,1,1,34.6,11,0,0,0.29,24.9
+Ikorodu,Detached house,4,3,144.7,29,1,1,1.3,89.3
+Surulere,Flat/Apartment,2,1,77.6,27,0,0,0.13,33.7
+Maryland,Flat/Apartment,3,4,114.7,24,1,0,0.02,82.5
+Victoria Island,Terraced duplex,4,4,172.9,20,0,1,0.38,453.6
+Surulere,Detached house,4,5,152.6,25,1,1,1.82,202.8
+Ikeja GRA,Terraced duplex,3,4,93.1,14,0,1,2.02,158.4
+Surulere,Flat/Apartment,3,2,126.0,0,0,1,2.15,94.4
+Lekki (Ajah),Flat/Apartment,2,2,54.5,18,0,1,0.32,50.3
+Ikeja GRA,Flat/Apartment,1,2,,11,0,0,0.04,78.9
+Ikorodu,Detached house,4,4,135.2,15,1,1,3.25,158.2
+Victoria Island,Terraced duplex,3,2,95.8,17,1,1,0.13,223.2
+Lekki (Ajah),Flat/Apartment,2,2,49.8,14,1,1,0.32,66.1
+Ikeja GRA,Flat/Apartment,3,2,90.9,14,1,1,0.49,131.7
+Ikorodu,Terraced duplex,3,2,92.2,16,1,0,0.37,41.1
+Lekki Phase 1,Flat/Apartment,3,3,137.7,28,1,0,0.6,167.5
+Ikorodu,Terraced duplex,3,3,114.5,18,0,1,1.69,66.2
+Lekki Phase 1,Detached house,4,3,156.6,28,0,0,1.37,413.7
+Lekki (Ajah),Detached house,4,5,132.5,0,1,1,1.85,354.2
+Yaba,Detached house,6,6,173.9,14,1,0,2.17,312.6
+Yaba,Terraced duplex,4,3,134.2,17,0,1,1.05,147.2
+Ikorodu,Flat/Apartment,3,4,138.3,28,0,1,0.61,43.3
+Ikorodu,Flat/Apartment,2,3,56.9,11,1,0,0.81,33.9
+Lekki Phase 1,Flat/Apartment,3,2,94.2,10,1,1,0.03,147.4
+Surulere,Terraced duplex,4,4,175.1,29,1,0,0.65,126.2
+Yaba,Terraced duplex,4,5,108.9,24,1,1,3.01,116.0
+Lekki (Ajah),Detached house,4,5,173.4,0,0,0,0.85,478.3
+Surulere,Detached house,6,5,210.7,4,0,0,2.44,284.1
+Ikorodu,Flat/Apartment,2,2,73.4,30,1,1,0.01,32.0
+Ikeja GRA,Flat/Apartment,3,2,87.2,30,1,1,0.02,116.7
+Maryland,Flat/Apartment,2,1,66.9,6,1,1,0.72,63.2
+Ikoyi,Flat/Apartment,3,3,101.7,14,1,1,1.16,226.9
+Lekki Phase 1,Detached house,6,6,206.8,0,1,0,0.18,821.4
+Surulere,Terraced duplex,4,3,138.4,30,0,0,1.27,97.9
+Lekki (Ajah),Flat/Apartment,3,3,113.2,0,0,0,2.89,103.4
+Yaba,Flat/Apartment,1,2,47.7,7,1,0,0.58,53.2
+Ikeja GRA,Detached house,4,4,134.4,2,0,0,0.31,423.0
+Ikoyi,Detached house,5,6,205.5,8,1,1,1.14,1279.9
+Surulere,Terraced duplex,4,5,159.9,18,1,0,0.36,167.2
+Surulere,Flat/Apartment,1,1,30.0,8,0,1,1.61,40.9
+Ikoyi,Flat/Apartment,2,1,59.4,19,1,1,0.33,161.9
+Lekki Phase 1,Terraced duplex,3,4,132.1,9,1,1,1.39,318.5
+Surulere,Detached house,4,4,145.5,5,1,1,6.25,217.9
+Maryland,Flat/Apartment,3,3,84.6,2,0,1,0.44,94.2
+Ikorodu,Flat/Apartment,2,1,78.4,8,1,1,0.31,44.8
+Ikeja GRA,Flat/Apartment,1,2,42.2,24,0,1,0.08,77.0
+Lekki (Ajah),Flat/Apartment,3,4,121.0,5,1,0,0.45,114.7
+Lekki (Ajah),Flat/Apartment,1,2,34.2,15,1,1,2.0,48.7
+Lekki Phase 1,Terraced duplex,4,4,154.6,9,0,0,1.01,323.5
+Ikeja GRA,Terraced duplex,4,5,172.4,15,1,1,0.39,318.2
+Lekki Phase 1,Flat/Apartment,1,2,49.7,6,0,0,0.96,86.7
+Lekki Phase 1,Flat/Apartment,1,2,32.2,8,0,1,8.24,75.8
+Lekki (Ajah),Flat/Apartment,2,3,94.8,1,1,1,1.51,134.9
+Victoria Island,Terraced duplex,4,5,107.9,14,1,1,1.63,385.8
+Ikeja GRA,Flat/Apartment,2,3,64.2,30,0,1,0.68,79.5
+Surulere,Flat/Apartment,3,4,118.6,14,1,0,0.59,92.7
+Yaba,Terraced duplex,4,4,173.8,20,1,0,0.67,210.3
+Maryland,Detached house,4,5,114.8,0,1,1,1.25,248.0
+Ikorodu,Flat/Apartment,3,4,128.7,28,1,0,0.18,52.3
+Yaba,Detached house,6,5,175.1,9,1,1,1.91,428.3
+Ikorodu,Flat/Apartment,2,3,93.3,19,1,1,1.71,41.9
+Lekki (Ajah),Flat/Apartment,3,4,99.7,5,1,0,0.26,112.1
+Surulere,Detached house,6,5,219.6,1,0,0,1.26,453.9
+Lekki Phase 1,Detached house,4,5,186.0,9,1,1,2.11,712.9
+Ikeja GRA,Flat/Apartment,3,3,,5,1,1,0.12,173.3
+Maryland,Terraced duplex,4,4,145.2,13,1,0,0.24,158.9
+Yaba,Terraced duplex,4,5,120.3,22,1,1,1.63,164.6
+Ikeja GRA,Flat/Apartment,3,3,89.4,30,1,1,0.32,119.5
+Surulere,Terraced duplex,3,3,110.1,9,0,0,0.67,112.7
+Lekki (Ajah),Terraced duplex,3,2,128.4,11,1,1,1.15,158.8
+Ikorodu,Flat/Apartment,3,3,114.9,5,0,1,0.59,49.3
+Victoria Island,Flat/Apartment,2,1,62.0,27,1,1,3.2,107.3
+Lekki Phase 1,Terraced duplex,4,3,142.2,5,1,1,0.88,356.6
+Lekki Phase 1,Terraced duplex,3,4,124.6,22,0,0,0.16,225.7
+Lekki Phase 1,Flat/Apartment,1,2,30.0,12,1,1,0.36,114.8
+Maryland,Terraced duplex,3,3,94.4,30,0,0,1.89,80.9
+Victoria Island,Flat/Apartment,1,2,30.0,3,1,1,0.06,97.9
+Lekki (Ajah),Flat/Apartment,1,2,30.0,25,0,1,1.24,40.6
+Yaba,Flat/Apartment,3,3,95.1,24,0,0,0.83,68.3
+Surulere,Terraced duplex,4,3,116.5,29,0,1,0.57,93.4
+Surulere,Flat/Apartment,3,4,127.9,4,1,0,0.01,99.8
+Lekki (Ajah),Detached house,6,5,227.5,4,1,1,1.32,634.4
+Lekki Phase 1,Detached house,6,5,229.1,6,0,1,0.36,1275.0
+Ikorodu,Flat/Apartment,1,2,40.3,24,0,1,0.19,20.4
+Ikoyi,Flat/Apartment,1,2,30.3,17,1,1,1.5,129.3
+Victoria Island,Flat/Apartment,1,2,30.6,10,1,0,1.46,119.2
+Lekki Phase 1,Flat/Apartment,1,1,37.2,0,1,0,2.34,105.5
+Ikeja GRA,Detached house,5,5,175.5,12,1,0,0.49,734.4
+Maryland,Terraced duplex,3,3,104.4,23,0,0,0.22,89.2
+Surulere,Flat/Apartment,1,1,63.6,3,1,0,0.4,48.6
+Yaba,Terraced duplex,3,2,100.8,3,1,0,0.54,136.8
+Ikeja GRA,Flat/Apartment,2,1,76.4,4,0,1,0.71,124.2
+Surulere,Terraced duplex,4,4,171.0,0,1,1,0.79,234.7
+Yaba,Flat/Apartment,3,2,78.2,21,0,1,0.0,60.8
+Lekki (Ajah),Terraced duplex,4,4,164.7,12,1,1,0.01,237.5
+Victoria Island,Flat/Apartment,3,4,115.7,6,0,1,1.18,294.9
+Lekki Phase 1,Terraced duplex,4,3,139.0,18,0,0,0.07,282.1
+Surulere,Terraced duplex,3,4,116.9,20,1,0,3.2,102.4
+Yaba,Terraced duplex,3,4,,11,1,1,0.69,141.3
+Surulere,Terraced duplex,4,4,158.9,11,1,1,1.54,211.8
+Victoria Island,Flat/Apartment,3,2,,21,0,0,1.3,164.7
+Ikorodu,Terraced duplex,4,5,146.6,19,0,0,0.1,82.6
+Lekki (Ajah),Terraced duplex,3,4,107.2,21,1,0,2.88,96.7
+Maryland,Terraced duplex,4,3,154.5,19,1,1,0.04,174.0
+Yaba,Flat/Apartment,3,3,124.1,6,0,0,3.25,96.8
+Ikeja GRA,Flat/Apartment,2,2,80.0,6,1,1,1.08,140.4
+Ikorodu,Detached house,5,6,178.9,30,1,0,0.1,136.8
+Yaba,Detached house,6,7,245.9,28,0,1,0.31,486.1
+Yaba,Detached house,5,6,203.7,14,1,1,1.73,429.8
+Ikoyi,Flat/Apartment,3,3,138.7,22,0,0,3.1,161.8
+Yaba,Detached house,6,6,264.0,6,1,0,4.6,583.3
+Lekki (Ajah),Detached house,4,4,,17,1,1,2.21,211.6
+Victoria Island,Flat/Apartment,1,1,60.1,8,1,1,0.23,159.0
+Ikoyi,Detached house,6,7,,19,1,1,1.77,2014.6
+Ikeja GRA,Terraced duplex,3,3,119.7,0,0,0,1.07,241.0
+Lekki Phase 1,Flat/Apartment,1,1,42.7,20,0,1,2.34,72.1
+Surulere,Flat/Apartment,3,4,135.3,14,0,1,1.0,94.5
+Ikoyi,Flat/Apartment,1,1,39.8,10,1,1,2.22,121.7
+Victoria Island,Flat/Apartment,1,2,31.1,10,0,0,1.93,110.9
+Maryland,Terraced duplex,3,3,100.2,18,0,0,0.8,113.4
+Lekki (Ajah),Terraced duplex,4,4,145.2,5,0,0,0.3,159.1
+Ikeja GRA,Detached house,5,4,216.1,4,0,1,1.08,776.7
+Lekki Phase 1,Terraced duplex,4,5,141.3,8,1,1,0.09,500.1
+Lekki Phase 1,Flat/Apartment,2,1,76.6,30,0,0,0.34,102.7
+Lekki (Ajah),Flat/Apartment,1,1,41.4,27,1,1,1.11,46.5
+Surulere,Detached house,5,4,180.8,21,1,0,3.83,150.3
+Victoria Island,Terraced duplex,3,4,,3,1,0,1.78,393.6
+Ikorodu,Flat/Apartment,2,3,94.5,23,0,1,0.28,37.4
+Maryland,Terraced duplex,3,4,93.8,2,0,0,2.2,112.2
+Yaba,Flat/Apartment,1,1,30.0,23,0,0,1.62,39.8
+Lekki (Ajah),Flat/Apartment,2,1,86.4,2,1,1,0.02,97.4
+Lekki Phase 1,Detached house,6,6,167.1,26,0,1,2.56,539.9
+Lekki Phase 1,Flat/Apartment,2,3,86.7,28,1,1,1.25,119.9
+Lekki (Ajah),Detached house,5,5,133.8,14,1,0,1.94,246.8
+Ikorodu,Flat/Apartment,1,1,30.0,15,1,1,1.9,23.1
+Victoria Island,Detached house,5,4,169.5,7,1,1,2.07,755.6
+Surulere,Detached house,5,5,226.7,3,0,0,0.31,372.6
+Yaba,Flat/Apartment,2,2,75.6,0,0,1,4.5,59.4
+Victoria Island,Terraced duplex,4,3,180.1,17,1,1,3.04,478.3
+Victoria Island,Detached house,5,5,169.5,15,1,1,0.53,720.5
+Surulere,Flat/Apartment,2,3,100.9,6,0,0,2.55,56.7
+Yaba,Terraced duplex,3,2,112.2,4,1,0,0.12,130.7
+Lekki (Ajah),Flat/Apartment,2,2,68.7,21,0,1,0.39,68.6
+Ikorodu,Flat/Apartment,3,3,125.2,14,0,0,3.13,31.2
+Lekki Phase 1,Flat/Apartment,3,2,77.5,0,0,1,0.88,107.1
+Lekki (Ajah),Flat/Apartment,2,2,80.4,1,1,1,0.36,96.2
+Ikoyi,Detached house,6,5,249.3,19,1,1,0.25,1487.5
+Yaba,Flat/Apartment,2,3,84.0,24,1,1,1.0,85.3
+Victoria Island,Flat/Apartment,3,2,104.8,0,1,1,1.52,220.4
+Lekki Phase 1,Flat/Apartment,2,3,91.1,11,0,1,0.45,125.3
+Surulere,Terraced duplex,3,4,129.3,30,1,1,0.89,113.8
+Ikeja GRA,Detached house,5,4,167.6,9,1,1,3.87,519.0
+Yaba,Terraced duplex,4,4,158.5,1,0,1,0.7,240.7
+Surulere,Detached house,6,6,233.9,24,0,0,0.76,378.1
+Yaba,Flat/Apartment,3,4,97.0,16,0,1,3.39,99.9
+Lekki Phase 1,Terraced duplex,4,5,195.6,12,1,1,2.08,488.5
+Surulere,Flat/Apartment,1,1,30.0,10,1,0,0.5,38.8
+Ikoyi,Detached house,5,5,165.6,14,1,0,1.21,747.0
+Lekki Phase 1,Terraced duplex,4,4,,16,0,1,0.32,278.8
+Lekki (Ajah),Flat/Apartment,3,3,103.0,20,1,1,0.77,78.9
+Ikoyi,Detached house,5,4,156.1,8,1,1,0.98,713.5
+Ikoyi,Flat/Apartment,2,3,55.5,1,0,1,0.86,165.0
+Yaba,Flat/Apartment,2,2,73.8,29,1,0,2.2,43.8
+Surulere,Flat/Apartment,2,2,79.5,9,0,1,1.33,67.3
+Lekki (Ajah),Detached house,6,6,216.9,16,1,1,2.26,514.5
+Lekki (Ajah),Flat/Apartment,2,2,71.5,30,1,1,2.29,50.8
+Lekki Phase 1,Detached house,5,6,,4,1,1,1.88,1086.4
+Ikeja GRA,Flat/Apartment,3,3,129.2,21,1,0,0.02,154.1
+Yaba,Terraced duplex,4,3,103.7,1,0,1,3.83,118.5
+Maryland,Flat/Apartment,1,1,30.0,4,1,1,2.65,42.3
+Victoria Island,Flat/Apartment,3,3,95.0,3,1,1,0.74,190.3
+Ikorodu,Terraced duplex,3,2,125.0,29,1,0,0.66,53.0
+Maryland,Detached house,4,4,140.4,12,1,1,1.55,317.4
+Lekki (Ajah),Detached house,4,4,174.4,28,0,1,0.8,209.3
+Surulere,Flat/Apartment,2,3,95.7,30,1,1,1.07,54.0
+Ikorodu,Detached house,4,5,107.8,20,1,0,0.28,91.8
+Yaba,Flat/Apartment,1,1,37.4,2,1,1,0.28,54.7
+Lekki Phase 1,Flat/Apartment,3,2,105.2,0,1,1,1.78,238.1
+Yaba,Flat/Apartment,3,4,108.4,30,1,0,0.1,79.4
+Ikorodu,Flat/Apartment,1,1,59.3,12,1,0,1.53,20.9
+Ikoyi,Terraced duplex,4,3,127.6,5,0,1,0.65,412.0
+Ikeja GRA,Terraced duplex,4,4,129.3,11,1,1,1.14,235.1
+Victoria Island,Flat/Apartment,1,1,43.5,12,1,1,1.39,130.3
+Ikorodu,Terraced duplex,4,3,156.2,5,0,1,0.33,98.2
+Surulere,Detached house,4,5,171.1,14,0,1,0.04,315.6
+Victoria Island,Terraced duplex,4,3,184.2,18,1,1,0.41,459.7
+Surulere,Terraced duplex,3,3,134.8,7,1,1,0.68,150.4
+Surulere,Detached house,5,4,195.6,8,0,1,0.16,407.0
+Ikoyi,Flat/Apartment,2,2,70.8,7,0,1,2.08,156.2
+Ikeja GRA,Detached house,6,6,,20,1,0,1.14,504.2
+Surulere,Flat/Apartment,3,2,122.8,26,1,1,0.27,68.2
+Lekki (Ajah),Flat/Apartment,1,1,53.5,7,0,1,0.3,64.5
+Ikeja GRA,Detached house,4,3,151.4,16,0,1,3.1,352.5
+Maryland,Flat/Apartment,2,3,76.1,28,0,1,0.23,60.9
+Yaba,Flat/Apartment,1,1,49.3,15,1,1,0.07,65.2
+Ikeja GRA,Flat/Apartment,3,4,112.8,8,1,0,3.15,132.1
+Victoria Island,Flat/Apartment,3,4,98.9,5,0,0,3.04,148.3
+Ikoyi,Flat/Apartment,1,2,30.0,0,0,1,0.05,125.4
+Ikorodu,Flat/Apartment,2,2,64.2,24,0,0,0.19,19.6
+Surulere,Flat/Apartment,1,1,35.8,26,1,0,0.47,28.8
+Ikorodu,Terraced duplex,4,3,129.5,2,1,0,0.11,78.7
+Yaba,Flat/Apartment,2,2,57.5,6,1,0,0.87,50.4
+Yaba,Flat/Apartment,2,1,57.9,14,1,0,1.28,53.0
+Ikeja GRA,Terraced duplex,3,4,94.2,1,1,1,0.62,237.1
+Surulere,Flat/Apartment,1,1,56.2,1,1,0,2.13,38.2
+Lekki (Ajah),Flat/Apartment,3,3,118.9,29,1,1,0.3,88.1
+Ikeja GRA,Detached house,5,4,235.8,20,0,0,1.14,554.3
+Ikeja GRA,Flat/Apartment,1,1,42.7,10,0,0,0.19,81.1
+Yaba,Flat/Apartment,1,1,30.0,25,1,0,6.89,28.7
+Lekki Phase 1,Flat/Apartment,1,1,32.4,21,1,1,0.18,86.9
+Victoria Island,Flat/Apartment,3,4,146.0,20,0,0,1.35,266.0
+Victoria Island,Flat/Apartment,1,2,,3,1,1,3.01,142.4
+Lekki Phase 1,Flat/Apartment,2,2,66.2,23,1,0,1.01,94.8
+Ikorodu,Flat/Apartment,1,1,63.7,25,1,1,0.63,26.6
+Surulere,Flat/Apartment,3,4,109.8,23,0,1,0.62,63.4
+Surulere,Terraced duplex,4,5,107.9,26,1,1,2.4,94.6
+Lekki (Ajah),Flat/Apartment,3,3,103.4,14,0,1,0.46,112.0
+Ikoyi,Flat/Apartment,3,4,125.5,8,1,0,3.81,220.7
+Ikeja GRA,Flat/Apartment,3,3,115.6,24,0,1,0.33,131.4
+Ikorodu,Flat/Apartment,3,4,98.9,7,1,1,1.3,48.2
+Ikeja GRA,Flat/Apartment,1,2,30.0,4,1,1,0.84,92.9
+Yaba,Terraced duplex,3,3,109.4,4,1,1,0.85,166.5
+Lekki (Ajah),Detached house,6,6,235.9,8,1,1,0.13,613.7
+Ikoyi,Detached house,4,3,171.2,18,1,0,0.21,646.3
+Yaba,Flat/Apartment,3,2,92.7,14,1,1,1.93,75.7
+Ikeja GRA,Terraced duplex,3,3,97.3,12,1,1,0.2,211.9
+Lekki (Ajah),Terraced duplex,3,3,109.1,27,0,0,3.68,98.6
+Lekki Phase 1,Terraced duplex,3,4,117.3,27,0,1,2.14,214.5
+Surulere,Terraced duplex,4,5,157.0,18,1,0,1.88,140.5
+Lekki (Ajah),Flat/Apartment,1,2,55.6,11,0,0,2.22,47.3
+Yaba,Terraced duplex,4,4,133.6,0,0,1,2.1,155.8
+Lekki Phase 1,Flat/Apartment,1,1,35.9,15,1,0,2.02,65.8
+Surulere,Terraced duplex,4,4,128.3,12,1,1,0.64,147.2
+Lekki (Ajah),Terraced duplex,4,5,130.1,12,1,1,0.25,231.8
+Ikeja GRA,Flat/Apartment,3,4,125.3,3,1,0,0.18,170.7
+Maryland,Detached house,4,3,104.6,8,1,1,1.18,165.5
+Surulere,Flat/Apartment,1,1,36.4,5,0,1,4.54,33.7
+Surulere,Flat/Apartment,3,2,126.1,1,0,1,0.66,91.2
+Lekki (Ajah),Terraced duplex,3,4,132.7,13,0,1,0.72,158.1
+Ikorodu,Detached house,6,6,,18,1,1,0.44,300.4
+Lekki (Ajah),Flat/Apartment,2,2,90.4,12,1,0,2.62,77.1
+Maryland,Terraced duplex,3,2,106.9,9,1,0,1.0,118.9
+Ikorodu,Flat/Apartment,2,1,52.6,3,1,1,0.82,28.8
+Yaba,Flat/Apartment,2,2,63.0,28,1,1,0.42,47.1
+Ikorodu,Flat/Apartment,3,2,85.6,24,1,1,1.46,30.4
+Ikeja GRA,Terraced duplex,3,3,104.4,20,0,0,2.64,170.2
+Surulere,Flat/Apartment,3,2,125.7,6,0,1,0.18,69.6
+Ikoyi,Detached house,4,4,169.0,19,0,1,1.85,809.4
+Maryland,Flat/Apartment,3,4,90.9,4,0,0,2.28,75.5
+Surulere,Flat/Apartment,2,3,70.1,26,0,0,3.13,44.5
+Ikoyi,Flat/Apartment,2,3,93.8,16,0,1,0.61,174.0
+Lekki Phase 1,Flat/Apartment,1,1,30.0,5,0,1,0.98,79.8
+Yaba,Detached house,5,5,180.3,21,1,1,0.38,302.4
+Surulere,Detached house,6,5,261.0,27,1,1,0.71,483.8
+Ikoyi,Detached house,5,4,218.1,21,0,0,0.08,939.8
+Maryland,Flat/Apartment,3,2,95.7,25,1,0,0.48,60.7
+Lekki (Ajah),Detached house,4,5,166.3,21,1,1,0.74,334.6
+Maryland,Flat/Apartment,1,1,30.0,5,1,1,0.12,54.3
+Surulere,Flat/Apartment,3,3,92.1,29,1,1,0.37,51.1
+Ikeja GRA,Terraced duplex,3,4,100.7,6,1,1,0.08,265.7
+Lekki (Ajah),Flat/Apartment,1,1,52.3,13,1,1,0.92,49.4
+Victoria Island,Flat/Apartment,2,2,,1,0,1,2.17,151.6
+Victoria Island,Detached house,4,3,120.3,30,1,1,0.17,426.3
+Yaba,Flat/Apartment,2,2,81.9,13,1,0,0.21,67.0
+Surulere,Terraced duplex,3,2,102.2,16,0,1,1.36,87.3
+Ikorodu,Flat/Apartment,3,4,124.8,3,1,0,0.86,45.5
+Lekki (Ajah),Flat/Apartment,3,4,79.7,3,1,1,0.54,93.7
+Maryland,Flat/Apartment,1,1,45.4,25,0,1,2.23,38.7
+Lekki (Ajah),Flat/Apartment,2,3,91.6,30,0,1,0.15,58.5
+Maryland,Flat/Apartment,2,1,89.9,8,1,1,0.01,83.6
+Maryland,Flat/Apartment,1,1,39.1,21,1,1,2.01,36.4
+Ikoyi,Flat/Apartment,2,1,85.1,7,1,1,1.18,168.5
+Ikorodu,Flat/Apartment,1,2,45.4,11,0,1,0.48,22.3
+Surulere,Flat/Apartment,3,2,100.2,28,1,1,1.23,56.6
+Surulere,Detached house,6,6,250.7,28,1,0,0.48,376.2
+Ikorodu,Detached house,5,5,209.9,9,0,1,1.04,235.3
+Ikeja GRA,Terraced duplex,3,2,118.4,9,1,1,0.82,253.7
+Ikeja GRA,Flat/Apartment,2,1,89.5,10,0,1,0.81,109.7
+Lekki (Ajah),Terraced duplex,4,5,152.6,27,1,0,1.46,174.3
+Ikorodu,Terraced duplex,4,4,144.2,17,0,0,4.15,76.4
+Ikorodu,Flat/Apartment,3,2,125.5,2,1,0,0.28,42.3
+Lekki Phase 1,Flat/Apartment,2,1,96.7,16,1,0,0.46,102.2
+Surulere,Flat/Apartment,1,1,49.7,9,1,0,2.73,47.5
+Lekki Phase 1,Flat/Apartment,3,2,99.4,9,1,0,1.89,124.3
+Lekki Phase 1,Flat/Apartment,3,4,105.8,13,1,0,0.61,225.6
+Lekki Phase 1,Detached house,4,5,121.0,19,0,0,2.03,363.9
+Yaba,Flat/Apartment,1,1,44.9,10,1,0,1.35,37.5
+Lekki Phase 1,Terraced duplex,3,3,116.0,6,1,0,0.21,287.2
+Lekki Phase 1,Detached house,4,4,165.0,4,1,1,1.54,619.7
+Victoria Island,Terraced duplex,4,5,161.4,20,1,1,1.33,449.5
+Lekki (Ajah),Flat/Apartment,2,2,101.1,29,1,1,1.24,81.2
+Surulere,Flat/Apartment,2,3,85.5,9,1,1,0.79,62.2
+Victoria Island,Detached house,6,5,235.2,19,1,1,3.89,1014.5
+Ikeja GRA,Flat/Apartment,2,2,79.4,7,0,1,1.46,114.8
+Yaba,Flat/Apartment,2,1,,11,1,1,2.54,53.8
+Victoria Island,Terraced duplex,3,3,139.0,10,0,1,3.07,322.3
+Lekki (Ajah),Detached house,5,5,236.8,15,1,1,1.82,597.1
+Ikorodu,Detached house,5,6,219.8,8,1,0,1.23,243.9
+Maryland,Terraced duplex,3,4,121.8,27,1,1,2.39,120.7
+Ikorodu,Terraced duplex,4,3,150.3,24,1,1,0.9,77.0
+Lekki Phase 1,Flat/Apartment,2,1,83.9,11,0,1,1.8,94.0
+Surulere,Flat/Apartment,2,3,87.4,23,1,0,2.11,44.3
+Lekki (Ajah),Terraced duplex,3,2,114.7,5,0,1,0.96,115.6
+Lekki Phase 1,Flat/Apartment,3,3,72.9,3,0,0,0.49,131.5
+Ikeja GRA,Terraced duplex,3,3,109.1,29,1,0,1.03,179.2
+Maryland,Flat/Apartment,2,1,63.9,27,1,1,0.11,52.1
+Ikorodu,Flat/Apartment,3,2,91.8,16,1,1,2.52,27.0
+Lekki (Ajah),Detached house,6,6,197.7,25,0,1,0.0,387.0
+Victoria Island,Flat/Apartment,2,1,55.0,24,1,0,1.05,111.0
+Ikorodu,Terraced duplex,3,3,111.7,2,1,1,0.23,81.7
+Maryland,Flat/Apartment,3,4,123.8,20,0,1,0.2,103.2
+Ikeja GRA,Detached house,5,6,184.2,15,0,0,2.09,568.2
+Lekki Phase 1,Flat/Apartment,1,1,36.2,12,1,0,0.14,75.0
+Ikeja GRA,Terraced duplex,3,4,133.5,16,1,1,0.24,277.5
+Surulere,Detached house,6,7,276.9,29,0,1,1.06,548.8
+Ikeja GRA,Flat/Apartment,1,1,,15,1,1,0.17,72.8
+Lekki (Ajah),Flat/Apartment,3,2,97.7,26,1,1,0.02,73.2
+Lekki Phase 1,Flat/Apartment,2,1,97.3,0,1,0,0.16,153.3
+Lekki (Ajah),Flat/Apartment,1,2,32.3,22,0,1,0.97,57.0
+Victoria Island,Terraced duplex,4,4,176.3,28,0,1,1.76,448.4
+Lekki Phase 1,Flat/Apartment,1,1,37.9,21,0,1,1.54,75.8
+Maryland,Detached house,6,5,194.2,13,1,0,0.11,380.6
+Victoria Island,Terraced duplex,4,5,193.9,15,1,1,1.46,499.2
+Surulere,Terraced duplex,4,4,161.2,22,1,1,0.13,156.2
+Surulere,Flat/Apartment,1,2,33.8,23,1,0,1.3,36.7
+Lekki (Ajah),Flat/Apartment,2,2,55.9,17,0,1,2.29,52.0
+Yaba,Detached house,6,7,225.2,14,1,0,0.58,575.5
+Lekki Phase 1,Detached house,4,4,166.9,28,1,0,0.21,542.9
+Yaba,Flat/Apartment,1,2,33.4,26,1,0,3.46,35.1
+Surulere,Terraced duplex,4,4,148.3,9,1,0,0.06,124.9
+Surulere,Terraced duplex,3,2,90.9,26,0,1,2.62,66.1
+Ikeja GRA,Flat/Apartment,2,1,88.9,21,1,1,0.32,108.3
+Maryland,Flat/Apartment,1,2,32.4,17,1,1,3.65,57.6
+Ikorodu,Terraced duplex,3,3,101.3,9,0,1,1.9,57.0
+Yaba,Detached house,5,5,180.9,24,1,0,1.98,290.3
+Surulere,Detached house,6,5,261.7,28,1,0,0.13,492.6
+Lekki Phase 1,Flat/Apartment,3,4,116.6,20,1,1,0.18,166.6
+Maryland,Flat/Apartment,2,1,62.9,9,1,1,1.06,58.7
+Yaba,Flat/Apartment,2,1,67.5,5,0,1,3.13,59.0
+Ikorodu,Flat/Apartment,2,3,84.0,1,1,1,1.91,41.1
+Lekki Phase 1,Detached house,6,7,252.6,10,0,0,1.24,1182.8
+Maryland,Flat/Apartment,2,1,67.0,15,1,0,1.54,53.0
+Ikoyi,Detached house,6,7,231.4,28,0,1,0.31,914.1
+Ikeja GRA,Flat/Apartment,3,2,113.2,21,0,0,2.38,123.4
+Ikoyi,Detached house,4,5,140.2,28,0,0,0.91,461.0
+Lekki Phase 1,Flat/Apartment,2,1,97.8,12,1,0,1.37,140.2
+Surulere,Detached house,4,3,160.3,15,0,1,2.74,202.5
+Victoria Island,Terraced duplex,4,4,169.5,23,0,1,0.09,459.9
+Lekki (Ajah),Terraced duplex,4,3,129.7,9,1,1,0.15,213.0
+Lekki Phase 1,Flat/Apartment,3,2,104.9,23,0,1,2.09,122.9
+Ikorodu,Flat/Apartment,2,1,50.5,23,0,1,0.33,21.4
+Victoria Island,Flat/Apartment,1,1,38.1,6,0,1,0.46,122.7
+Lekki (Ajah),Detached house,5,5,176.5,15,1,1,0.82,382.1
+Ikorodu,Detached house,5,5,190.6,12,0,0,4.04,183.8
+Surulere,Terraced duplex,4,4,130.7,13,0,1,1.61,118.2
+Surulere,Terraced duplex,3,3,84.2,30,1,0,1.73,59.9
+Maryland,Flat/Apartment,3,4,112.0,8,0,0,1.68,108.3
+Victoria Island,Detached house,6,7,191.9,16,1,1,1.21,904.5
+Yaba,Terraced duplex,3,3,104.8,29,1,1,0.0,124.9
+Surulere,Terraced duplex,3,4,133.0,27,0,0,0.84,90.9
+Surulere,Detached house,5,5,204.9,24,1,0,0.78,316.4
+Surulere,Flat/Apartment,1,1,48.7,12,1,1,0.07,55.6
+Victoria Island,Terraced duplex,3,4,101.6,28,0,1,9.44,197.2
+Victoria Island,Terraced duplex,3,2,144.2,6,1,0,2.19,335.7
+Surulere,Terraced duplex,4,3,166.4,14,1,1,0.79,177.3
+Yaba,Flat/Apartment,1,1,35.7,27,0,1,0.09,47.6
+Lekki Phase 1,Terraced duplex,4,5,159.5,12,0,1,1.37,374.0
+Victoria Island,Detached house,4,5,130.7,14,0,1,1.85,653.9
+Ikeja GRA,Terraced duplex,4,5,133.9,30,0,0,0.37,245.4
+Victoria Island,Flat/Apartment,2,1,67.0,0,1,0,1.26,181.3
+Surulere,Detached house,6,7,179.6,9,1,1,1.55,345.7
+Lekki (Ajah),Flat/Apartment,1,1,52.2,21,1,0,2.16,49.6
+Surulere,Flat/Apartment,3,2,104.2,5,0,1,0.06,64.8
+Victoria Island,Detached house,5,4,175.2,16,1,1,1.23,673.7
+Ikeja GRA,Terraced duplex,3,4,105.8,17,1,0,2.93,190.7
+Victoria Island,Flat/Apartment,3,4,127.7,25,1,0,0.48,190.3
+Surulere,Terraced duplex,4,3,115.9,6,1,0,1.49,110.9
+Yaba,Terraced duplex,4,5,168.3,29,1,1,0.58,175.3
+Lekki Phase 1,Flat/Apartment,3,4,127.3,19,0,1,0.91,167.6
+Maryland,Flat/Apartment,3,3,108.8,21,1,0,0.09,67.6
+Surulere,Terraced duplex,4,5,160.4,12,0,1,0.25,178.0
+Lekki (Ajah),Terraced duplex,4,5,176.2,4,0,0,4.89,195.4
+Ikorodu,Flat/Apartment,2,1,101.5,11,1,1,1.02,40.9
+Lekki (Ajah),Flat/Apartment,2,2,93.6,3,1,0,8.0,71.6
+Maryland,Terraced duplex,4,4,184.6,19,0,0,0.23,187.5
+Lekki (Ajah),Flat/Apartment,3,2,145.0,26,1,0,1.63,96.3
+Maryland,Flat/Apartment,2,3,52.0,16,1,1,0.17,78.6
+Victoria Island,Flat/Apartment,3,2,100.4,22,0,0,2.13,147.9
+Surulere,Detached house,5,6,195.3,1,0,1,0.67,474.8
+Lekki (Ajah),Terraced duplex,3,3,103.1,25,0,0,0.65,122.9
+Lekki (Ajah),Flat/Apartment,3,2,87.2,1,0,1,1.75,95.7
+Yaba,Detached house,4,5,122.6,16,1,1,0.6,262.6
+Victoria Island,Terraced duplex,4,5,164.4,3,1,0,0.73,433.5
+Lekki Phase 1,Flat/Apartment,2,1,58.6,18,1,1,1.62,104.9
+Ikoyi,Flat/Apartment,2,3,82.6,8,1,1,0.67,184.3
+Surulere,Flat/Apartment,2,1,94.2,2,1,0,0.14,56.5
+Lekki Phase 1,Flat/Apartment,3,2,119.5,26,1,1,2.32,143.9
+Ikeja GRA,Flat/Apartment,3,3,86.8,13,0,1,0.98,138.8
+Lekki (Ajah),Flat/Apartment,2,1,65.7,1,0,1,4.25,67.8
+Lekki Phase 1,Detached house,4,3,168.6,17,1,1,1.47,586.9
+Maryland,Terraced duplex,3,3,92.6,7,1,1,0.29,140.1
+Ikeja GRA,Flat/Apartment,2,1,85.0,8,1,0,4.3,107.1
+Yaba,Detached house,5,4,242.8,5,0,1,0.86,536.7
+Surulere,Terraced duplex,4,5,134.9,2,0,1,7.04,107.1
+Ikorodu,Detached house,4,3,173.8,30,0,0,0.27,113.3
+Lekki Phase 1,Detached house,5,4,144.8,27,1,0,0.41,448.8
+Victoria Island,Terraced duplex,3,3,120.8,14,1,1,0.84,329.5
+Ikeja GRA,Terraced duplex,4,3,173.2,4,1,1,0.95,359.5
+Lekki Phase 1,Terraced duplex,4,4,106.4,12,0,0,4.62,176.1
+Victoria Island,Terraced duplex,3,2,98.6,15,0,1,0.45,235.6
+Maryland,Detached house,6,5,221.5,11,1,1,0.41,485.5
+Yaba,Flat/Apartment,1,1,41.5,20,0,0,0.72,36.5
+Lekki (Ajah),Flat/Apartment,3,2,114.2,15,0,0,1.5,98.9
+Ikoyi,Flat/Apartment,1,2,38.1,15,0,1,1.84,118.2
+Surulere,Detached house,5,4,227.6,24,1,1,1.93,287.9
+Ikeja GRA,Detached house,4,5,128.5,27,1,1,2.87,333.0
+Lekki Phase 1,Flat/Apartment,2,3,67.7,18,0,1,0.06,123.8
+Maryland,Flat/Apartment,1,1,30.0,7,1,1,0.12,56.7
+Maryland,Flat/Apartment,3,4,93.1,20,1,1,0.11,72.4
+Maryland,Detached house,6,5,228.0,27,0,1,0.55,337.5
+Ikorodu,Terraced duplex,4,3,172.4,9,0,0,0.73,123.6
+Ikeja GRA,Detached house,6,5,237.8,26,1,1,0.22,712.4
+Lekki (Ajah),Terraced duplex,3,2,90.3,13,0,1,1.02,94.3
+Yaba,Flat/Apartment,3,4,95.7,16,1,0,0.63,83.6
+Ikoyi,Terraced duplex,4,3,146.1,18,1,1,1.42,465.9
+Yaba,Detached house,5,6,132.7,12,1,1,0.61,330.4
+Victoria Island,Detached house,4,5,161.9,3,1,1,8.06,575.0
+Victoria Island,Flat/Apartment,3,4,120.6,26,1,1,3.34,192.3
+Surulere,Flat/Apartment,2,1,80.3,28,1,1,0.94,42.8
+Lekki (Ajah),Detached house,5,4,221.7,15,0,0,3.3,397.6
+Surulere,Flat/Apartment,3,4,101.5,2,0,1,0.31,76.8
+Surulere,Terraced duplex,3,2,84.9,29,1,1,6.46,77.3
+Ikorodu,Flat/Apartment,1,2,42.3,4,1,0,0.41,31.6
+Yaba,Detached house,4,4,152.6,4,0,1,1.14,302.4
+Ikorodu,Flat/Apartment,1,1,30.0,23,1,0,1.74,17.6
+Yaba,Flat/Apartment,3,3,115.2,3,1,0,0.47,125.1
+Maryland,Flat/Apartment,3,4,124.1,20,0,0,1.6,75.4
+Ikorodu,Flat/Apartment,3,4,,5,1,1,0.05,49.3
+Victoria Island,Flat/Apartment,2,1,84.4,25,1,1,0.99,132.2
+Lekki Phase 1,Detached house,6,5,239.5,26,0,1,0.17,894.3
+Lekki (Ajah),Detached house,6,7,241.5,19,1,1,0.41,834.0
+Lekki Phase 1,Flat/Apartment,2,1,68.1,13,1,1,0.42,109.5
+Lekki Phase 1,Detached house,5,5,142.5,24,0,1,1.98,353.4
+Ikorodu,Flat/Apartment,1,1,30.0,14,1,0,0.22,18.5
+Victoria Island,Detached house,4,3,128.3,4,1,0,2.93,454.3
+Lekki Phase 1,Flat/Apartment,1,2,30.0,20,1,0,0.33,66.0
+Surulere,Terraced duplex,4,5,129.9,20,0,1,1.28,102.6
+Lekki Phase 1,Flat/Apartment,3,4,100.7,6,1,0,1.49,149.5
+Lekki Phase 1,Flat/Apartment,3,4,69.8,12,1,0,0.27,136.1
+Maryland,Flat/Apartment,1,2,30.0,13,1,1,0.5,50.8
+Surulere,Flat/Apartment,2,2,60.5,5,1,0,0.31,49.6
+Lekki (Ajah),Flat/Apartment,1,1,30.0,18,1,1,0.92,50.5
+Ikoyi,Flat/Apartment,1,1,31.6,27,1,0,0.49,93.3
+Lekki Phase 1,Flat/Apartment,1,1,55.1,0,0,0,0.07,105.8
+Maryland,Flat/Apartment,1,2,35.4,22,1,0,0.3,37.8
+Surulere,Terraced duplex,4,5,108.5,13,0,1,0.31,126.2
+Victoria Island,Detached house,6,5,181.8,0,1,1,0.72,1019.3
+Surulere,Detached house,5,4,197.4,18,1,1,1.28,300.2
+Lekki (Ajah),Terraced duplex,3,2,104.2,7,0,0,0.85,116.0
+Surulere,Flat/Apartment,1,2,32.1,12,1,0,0.0,39.7
+Lekki (Ajah),Terraced duplex,3,4,100.6,21,1,0,0.47,118.7
+Ikoyi,Flat/Apartment,2,3,85.3,6,0,0,2.17,148.4
+Victoria Island,Flat/Apartment,2,3,83.0,14,1,0,3.15,134.6
+Lekki (Ajah),Flat/Apartment,3,3,118.2,1,0,0,0.25,95.1
+Ikorodu,Flat/Apartment,3,4,87.4,3,0,1,1.06,30.3
+Ikorodu,Flat/Apartment,1,2,37.8,29,1,1,2.21,17.2
+Surulere,Flat/Apartment,1,1,30.0,23,1,1,0.44,47.3
+Surulere,Flat/Apartment,1,2,42.0,24,1,0,1.1,28.1
+Lekki Phase 1,Flat/Apartment,2,3,,12,0,1,0.08,144.6
+Lekki (Ajah),Flat/Apartment,2,1,72.8,17,0,0,0.68,62.7
+Ikorodu,Flat/Apartment,3,4,113.5,12,0,0,0.62,42.4
+Maryland,Detached house,5,6,208.2,22,0,0,0.11,367.9
+Lekki (Ajah),Terraced duplex,3,2,108.7,27,0,0,0.55,88.2
+Surulere,Flat/Apartment,2,3,101.9,0,1,0,2.21,67.0
+Maryland,Terraced duplex,3,3,104.1,14,0,1,3.14,97.4
+Maryland,Terraced duplex,4,3,173.2,30,1,1,1.78,144.7
+Lekki (Ajah),Flat/Apartment,1,2,30.0,2,0,1,0.9,56.3
+Yaba,Flat/Apartment,1,2,30.0,10,0,1,0.73,53.7
+Lekki (Ajah),Flat/Apartment,3,3,110.5,1,0,0,0.51,114.3
+Ikeja GRA,Flat/Apartment,2,2,78.0,13,0,1,0.1,137.1
+Ikeja GRA,Detached house,6,5,173.9,22,0,1,2.52,493.0
+Lekki Phase 1,Flat/Apartment,3,3,97.7,2,1,1,0.92,270.8
+Victoria Island,Flat/Apartment,3,2,131.9,10,0,1,0.98,239.5
+Surulere,Flat/Apartment,1,2,30.0,9,1,0,1.14,33.3
+Surulere,Terraced duplex,3,2,97.6,21,1,1,0.47,74.1
+Ikorodu,Flat/Apartment,1,2,36.7,3,1,1,1.4,29.1
+Ikoyi,Flat/Apartment,1,1,37.9,26,1,0,0.55,109.1
+Lekki Phase 1,Terraced duplex,3,2,92.4,10,1,1,0.32,247.4
+Yaba,Terraced duplex,3,3,91.4,22,1,1,2.22,103.9
+Maryland,Terraced duplex,4,3,122.7,12,1,1,0.6,175.1
+Ikeja GRA,Flat/Apartment,3,3,124.2,9,1,1,0.16,188.3
+Lekki Phase 1,Flat/Apartment,1,2,30.0,18,1,1,0.5,84.0
+Yaba,Flat/Apartment,1,1,31.3,13,0,1,0.05,46.8
+Maryland,Flat/Apartment,2,2,63.0,4,0,1,1.69,63.5
+Ikorodu,Flat/Apartment,3,4,90.2,23,1,1,0.36,41.3
+Ikorodu,Flat/Apartment,1,1,46.5,26,1,1,0.65,19.6
+Lekki (Ajah),Detached house,5,5,196.6,5,1,1,1.27,443.7
+Lekki Phase 1,Detached house,6,6,233.6,29,1,1,0.95,1039.9
+Ikorodu,Flat/Apartment,3,2,97.9,17,0,0,1.53,30.4
+Surulere,Detached house,4,5,128.5,4,1,1,3.83,238.9
+Ikorodu,Flat/Apartment,2,3,70.3,21,1,1,1.97,32.6
+Lekki (Ajah),Flat/Apartment,1,1,39.1,4,1,1,0.18,65.7
+Lekki Phase 1,Detached house,4,4,114.6,2,0,1,0.65,505.5
+Lekki Phase 1,Detached house,6,7,189.3,24,0,1,3.24,604.4
+Ikorodu,Flat/Apartment,2,3,69.8,12,1,1,0.36,38.7
+Maryland,Terraced duplex,3,4,90.4,10,0,1,0.54,130.3
+Lekki (Ajah),Flat/Apartment,2,1,73.5,15,0,0,0.31,68.5
+Ikorodu,Detached house,4,3,141.3,8,1,0,0.16,110.4
+Lekki (Ajah),Flat/Apartment,2,3,66.1,22,0,1,1.27,61.4
+Lekki (Ajah),Flat/Apartment,1,1,42.6,8,1,1,0.91,72.3
+Yaba,Flat/Apartment,3,2,92.7,13,1,1,0.54,91.3
+Lekki Phase 1,Terraced duplex,3,3,118.4,5,1,0,0.13,323.6
+Lekki Phase 1,Terraced duplex,4,3,123.0,26,1,1,0.91,285.1
+Lekki Phase 1,Detached house,6,5,180.8,28,0,1,0.29,522.9
+Lekki Phase 1,Flat/Apartment,2,3,68.2,18,1,1,0.12,125.3
+Ikeja GRA,Terraced duplex,3,2,102.5,20,1,1,1.58,212.4
+Ikoyi,Detached house,4,5,144.8,21,0,0,1.28,585.7
+Surulere,Terraced duplex,3,2,123.3,6,0,1,0.32,108.6
+Lekki Phase 1,Flat/Apartment,2,2,82.5,5,1,1,0.89,159.3
+Lekki (Ajah),Flat/Apartment,3,3,133.5,30,1,1,0.28,109.0
+Yaba,Flat/Apartment,2,2,88.5,3,0,0,0.23,73.4
+Ikoyi,Flat/Apartment,3,4,139.5,10,0,0,0.67,264.5
+Lekki (Ajah),Terraced duplex,4,4,170.9,29,0,1,0.84,211.3
+Yaba,Flat/Apartment,2,1,76.0,23,1,1,0.22,68.8
+Yaba,Flat/Apartment,2,3,73.3,20,1,1,1.59,58.8
+Ikorodu,Flat/Apartment,3,4,98.0,22,0,1,0.03,34.9
+Surulere,Terraced duplex,4,5,164.7,14,0,1,1.05,162.7
+Ikoyi,Flat/Apartment,1,1,36.2,13,1,0,0.66,113.9
+Ikorodu,Terraced duplex,3,2,100.9,22,1,1,1.27,51.7
+Ikeja GRA,Terraced duplex,4,4,159.4,20,1,1,1.79,270.3
+Yaba,Flat/Apartment,2,1,65.4,17,0,1,3.55,53.1
+Ikoyi,Terraced duplex,3,2,99.0,8,0,1,4.56,198.9
+Ikeja GRA,Flat/Apartment,3,4,139.9,22,1,1,1.26,163.7
+Surulere,Flat/Apartment,2,3,58.7,22,1,1,1.21,47.1
+Surulere,Terraced duplex,4,5,110.0,23,1,1,1.08,107.5
+Surulere,Flat/Apartment,2,1,62.6,6,0,0,1.66,43.4
+Lekki Phase 1,Flat/Apartment,1,1,49.6,20,1,1,0.65,98.4
+Ikorodu,Terraced duplex,3,4,90.8,3,1,1,0.12,71.7
+Yaba,Detached house,4,5,174.2,7,0,1,1.31,354.2
+Yaba,Detached house,4,4,129.8,11,1,1,2.15,300.8
+Ikorodu,Terraced duplex,4,3,,16,0,0,0.89,48.4
+Lekki (Ajah),Detached house,4,3,182.5,21,1,1,0.75,474.6
+Maryland,Flat/Apartment,3,4,100.2,13,0,0,1.37,61.7
+Ikorodu,Detached house,5,5,222.4,22,1,1,0.25,260.5
+Surulere,Flat/Apartment,2,1,50.7,16,1,1,0.47,38.0
+Lekki (Ajah),Detached house,5,4,168.8,8,0,0,2.35,246.9
+Ikeja GRA,Terraced duplex,3,3,123.6,15,1,1,2.11,202.1
+Lekki Phase 1,Flat/Apartment,3,3,110.5,1,1,1,1.06,142.8
+Surulere,Terraced duplex,3,4,122.7,8,1,1,0.24,130.7
+Ikorodu,Detached house,6,7,251.1,17,1,1,1.28,322.6
+Lekki Phase 1,Flat/Apartment,2,3,68.1,24,0,1,0.43,94.8
+Surulere,Terraced duplex,4,4,124.9,23,0,1,1.8,97.8
+Surulere,Flat/Apartment,1,2,42.1,27,1,1,2.74,36.9
+Victoria Island,Terraced duplex,3,4,96.7,1,1,1,0.11,324.5
+Maryland,Flat/Apartment,3,4,93.7,1,1,1,2.2,106.6
+Ikeja GRA,Terraced duplex,3,4,104.3,4,1,1,0.5,230.2
+Lekki Phase 1,Flat/Apartment,2,3,81.6,12,1,1,1.44,176.7
+Victoria Island,Flat/Apartment,3,4,105.0,14,1,1,1.08,215.6
+Surulere,Detached house,6,7,225.8,27,1,0,2.01,298.1
+Lekki (Ajah),Flat/Apartment,3,4,128.0,6,1,0,0.6,135.5
+Ikeja GRA,Detached house,6,6,193.8,25,1,0,0.24,593.9
+Lekki Phase 1,Flat/Apartment,1,1,30.0,11,1,1,0.63,75.6
+Yaba,Flat/Apartment,1,1,30.0,13,1,1,0.27,63.6
+Lekki (Ajah),Detached house,4,3,176.4,5,0,1,2.05,335.8
+Surulere,Flat/Apartment,3,2,118.6,4,1,0,0.81,85.6
+Yaba,Terraced duplex,3,3,97.2,21,0,1,0.13,154.0
+Surulere,Detached house,4,5,135.9,15,1,1,0.72,200.1
+Lekki Phase 1,Detached house,5,5,198.9,24,0,0,2.45,511.8
+Victoria Island,Terraced duplex,4,4,127.8,0,1,1,1.11,455.4
+Ikorodu,Flat/Apartment,2,1,72.4,29,0,1,1.85,17.7
+Maryland,Flat/Apartment,2,2,80.0,6,0,1,1.14,81.4
+Yaba,Flat/Apartment,1,2,34.5,0,0,1,0.77,52.5
+Maryland,Flat/Apartment,2,2,82.4,11,0,0,0.27,76.2
+Surulere,Flat/Apartment,1,1,48.6,4,1,1,4.46,49.9
+Yaba,Flat/Apartment,3,4,100.7,24,1,0,0.43,68.2
+Lekki (Ajah),Flat/Apartment,1,2,35.9,27,0,1,0.06,39.3
+Lekki (Ajah),Terraced duplex,3,3,122.0,24,1,1,0.59,166.7
+Ikeja GRA,Flat/Apartment,2,1,87.7,21,0,1,0.05,90.0
+Lekki Phase 1,Terraced duplex,4,5,170.1,6,1,1,0.56,480.7
+Lekki (Ajah),Flat/Apartment,2,1,58.2,21,1,1,1.94,58.8
+Ikeja GRA,Terraced duplex,3,3,123.0,26,1,1,0.47,235.9
+Victoria Island,Terraced duplex,3,2,123.6,0,0,1,1.55,348.3
+Lekki (Ajah),Flat/Apartment,3,2,93.9,3,1,1,1.03,89.1
+Lekki Phase 1,Terraced duplex,3,4,119.3,30,1,1,0.82,256.0
+Yaba,Terraced duplex,3,2,104.7,3,0,1,0.84,142.9
+Ikorodu,Detached house,6,7,180.0,9,0,1,1.91,219.6
+Yaba,Terraced duplex,3,4,113.3,29,1,1,3.82,97.7
+Yaba,Detached house,5,4,210.3,1,1,1,0.72,655.8
+Yaba,Detached house,5,5,200.5,27,1,1,3.24,373.9
+Lekki Phase 1,Terraced duplex,3,2,118.5,3,0,1,2.22,243.9
+Lekki (Ajah),Flat/Apartment,1,1,39.1,5,1,1,3.36,59.4
+Ikorodu,Flat/Apartment,2,2,86.2,4,1,0,1.64,36.0
+Maryland,Flat/Apartment,1,1,32.2,19,0,1,1.04,32.5
+Lekki Phase 1,Terraced duplex,3,4,134.7,20,1,1,1.64,261.4
+Victoria Island,Terraced duplex,3,3,108.6,1,0,0,0.8,312.6
+Maryland,Terraced duplex,4,5,130.2,12,1,1,0.54,181.3
+Ikorodu,Flat/Apartment,1,1,41.3,15,1,1,0.89,25.4
+Yaba,Flat/Apartment,1,1,46.7,9,1,0,1.41,47.1
+Ikorodu,Terraced duplex,3,2,,8,1,1,3.98,51.4
+Yaba,Terraced duplex,3,4,111.7,5,1,1,0.06,160.9
+Ikorodu,Flat/Apartment,3,3,103.5,9,1,0,0.08,44.6
+Lekki Phase 1,Flat/Apartment,2,1,73.5,8,1,1,3.09,116.5
+Lekki (Ajah),Flat/Apartment,2,3,,4,1,1,2.21,89.2
+Yaba,Flat/Apartment,1,1,36.3,25,1,1,0.96,40.8
+Lekki Phase 1,Flat/Apartment,2,2,64.6,7,0,0,2.66,93.9
+Surulere,Flat/Apartment,3,2,128.0,11,1,0,1.79,70.3
+Lekki Phase 1,Flat/Apartment,1,1,51.0,3,0,1,1.15,103.0
+Surulere,Flat/Apartment,3,2,97.1,0,0,1,0.14,70.1
+Surulere,Flat/Apartment,2,1,82.6,23,1,1,5.01,42.8
+Lekki (Ajah),Flat/Apartment,2,1,69.8,30,1,1,2.04,51.1
+Maryland,Flat/Apartment,3,4,105.2,24,0,1,2.2,86.4
+Yaba,Terraced duplex,4,5,172.2,29,1,1,2.78,172.8
+Surulere,Terraced duplex,3,4,129.8,20,1,0,0.38,101.9
+Victoria Island,Terraced duplex,4,4,149.6,11,0,1,0.1,453.8
+Ikoyi,Flat/Apartment,3,2,109.0,3,1,0,1.17,278.0
+Surulere,Flat/Apartment,1,2,47.8,20,1,0,0.68,38.2
+Maryland,Flat/Apartment,3,4,120.3,2,0,1,2.3,92.0
+Yaba,Flat/Apartment,2,1,67.8,2,0,0,1.28,67.6
+Maryland,Detached house,4,4,107.3,3,0,1,0.87,188.4
+Victoria Island,Terraced duplex,4,5,162.9,17,1,0,0.65,438.9
+Ikorodu,Terraced duplex,4,5,175.3,16,0,1,0.02,107.6
+Ikorodu,Terraced duplex,3,2,83.7,1,1,1,1.06,51.4
+Yaba,Terraced duplex,4,5,169.8,21,0,0,0.67,206.5
+Lekki (Ajah),Detached house,5,4,197.9,7,0,0,2.84,389.8
+Surulere,Flat/Apartment,3,3,97.2,10,0,1,0.32,68.5
+Lekki Phase 1,Terraced duplex,3,4,120.2,29,1,0,6.37,176.1
+Yaba,Terraced duplex,3,3,124.8,15,0,1,0.05,127.3
+Surulere,Flat/Apartment,1,2,37.7,4,0,1,4.06,37.9
+Ikeja GRA,Flat/Apartment,2,3,54.6,10,1,0,1.99,95.8
+Lekki Phase 1,Flat/Apartment,3,4,97.1,16,1,1,1.72,170.9
+Victoria Island,Flat/Apartment,3,4,106.9,2,0,0,0.59,173.9
+Lekki Phase 1,Detached house,4,4,136.5,18,1,1,0.06,492.3
+Ikorodu,Terraced duplex,4,4,154.2,4,1,1,0.45,96.6
+Lekki Phase 1,Flat/Apartment,2,2,72.1,6,1,1,0.64,107.0
+Victoria Island,Flat/Apartment,2,3,77.5,18,1,1,0.19,182.1
+Lekki Phase 1,Flat/Apartment,2,2,60.9,29,1,1,0.07,113.0
+Ikeja GRA,Flat/Apartment,1,1,39.6,17,1,1,1.95,66.8
+Yaba,Flat/Apartment,3,3,102.0,15,1,0,0.62,91.3
+Ikorodu,Terraced duplex,3,4,86.4,15,1,1,1.08,56.9
+Ikorodu,Flat/Apartment,2,3,79.7,2,1,0,2.83,39.1
+Maryland,Terraced duplex,3,4,102.0,17,0,0,0.67,133.8
+Ikorodu,Flat/Apartment,2,3,95.9,23,1,1,1.47,42.3
+Lekki (Ajah),Detached house,5,6,213.9,17,1,1,1.74,522.5
+Ikoyi,Terraced duplex,4,5,163.0,14,1,0,0.15,445.3
+Maryland,Flat/Apartment,3,2,123.3,26,0,0,0.82,65.0
+Lekki Phase 1,Terraced duplex,3,4,91.6,5,1,0,0.09,226.5
+Yaba,Flat/Apartment,3,2,119.2,17,1,1,0.22,91.1
+Lekki Phase 1,Flat/Apartment,3,4,129.0,11,1,0,4.73,177.5
+Ikorodu,Flat/Apartment,1,1,47.1,8,1,0,0.21,28.0
+Lekki Phase 1,Flat/Apartment,1,1,30.0,17,0,0,1.98,84.4
+Lekki (Ajah),Flat/Apartment,3,3,123.4,12,1,1,0.83,134.0
+Lekki Phase 1,Flat/Apartment,3,2,96.8,15,1,1,2.65,118.2
+Ikorodu,Flat/Apartment,2,3,84.9,29,1,1,2.32,40.8
+Yaba,Detached house,6,6,205.0,13,0,1,0.05,476.1
+Yaba,Flat/Apartment,3,3,129.6,0,1,0,0.8,115.1
+Lekki (Ajah),Flat/Apartment,3,4,104.1,0,1,0,0.31,91.0
+Lekki Phase 1,Flat/Apartment,3,2,125.6,27,0,1,0.16,155.7
+Ikorodu,Flat/Apartment,3,3,100.2,3,1,0,0.31,60.0
+Surulere,Flat/Apartment,1,1,31.3,22,0,0,0.85,29.6
+Surulere,Flat/Apartment,2,2,50.0,12,0,1,2.14,45.4
+Maryland,Terraced duplex,4,4,119.7,7,1,1,0.25,174.3
+Yaba,Flat/Apartment,1,2,48.1,30,1,1,0.66,55.2
+Lekki Phase 1,Flat/Apartment,1,1,49.4,19,0,0,1.21,71.9
+Yaba,Terraced duplex,4,4,160.3,5,1,0,1.07,192.5
+Lekki Phase 1,Terraced duplex,4,5,147.4,6,0,0,0.76,366.5
+Ikeja GRA,Flat/Apartment,3,2,120.9,7,1,1,0.04,201.5
+Lekki (Ajah),Flat/Apartment,1,2,30.0,0,1,1,0.8,58.7
+Yaba,Terraced duplex,3,3,120.3,14,1,1,0.32,160.9
+Maryland,Flat/Apartment,1,1,45.4,23,1,1,0.39,53.4
+Ikorodu,Detached house,4,5,166.2,9,1,1,3.66,164.1
+Lekki (Ajah),Flat/Apartment,2,2,104.7,9,0,1,1.31,86.9
+Ikorodu,Flat/Apartment,1,2,31.6,27,1,1,1.86,26.1
+Ikorodu,Flat/Apartment,1,1,30.0,14,0,1,2.46,24.1
+Surulere,Flat/Apartment,2,1,64.3,23,0,1,3.92,39.7
+Yaba,Detached house,5,6,222.1,17,0,1,1.06,488.8
+Ikorodu,Flat/Apartment,1,2,40.5,21,1,1,1.07,20.4
+Ikeja GRA,Terraced duplex,4,4,125.2,22,1,1,0.57,224.7
+Ikoyi,Detached house,6,6,196.4,4,0,0,0.24,1091.1
+Lekki Phase 1,Detached house,4,5,141.9,19,0,1,0.98,403.6
+Yaba,Flat/Apartment,3,2,116.0,11,1,0,0.21,106.4
+Lekki (Ajah),Flat/Apartment,3,2,85.3,9,1,1,2.76,68.7
+Lekki (Ajah),Flat/Apartment,3,3,131.9,24,1,1,0.92,131.3
+Lekki (Ajah),Flat/Apartment,1,1,34.3,2,1,0,0.14,54.1
+Lekki Phase 1,Detached house,4,5,,17,0,0,0.74,434.9
+Victoria Island,Terraced duplex,4,3,149.3,14,1,1,0.69,400.5
+Victoria Island,Flat/Apartment,3,4,127.5,4,1,1,0.09,320.5
+Yaba,Flat/Apartment,3,4,106.6,6,0,0,3.88,93.8
+Lekki (Ajah),Terraced duplex,3,3,90.3,26,0,1,4.63,76.4
+Lekki (Ajah),Terraced duplex,4,5,170.3,25,1,0,1.33,213.9
+Maryland,Flat/Apartment,3,3,104.7,28,1,1,0.93,71.0
+Yaba,Terraced duplex,4,5,133.7,21,1,1,0.07,147.3
+Ikorodu,Flat/Apartment,3,2,79.3,23,1,1,0.33,27.8
+Surulere,Flat/Apartment,1,1,40.3,9,0,1,1.34,46.6
+Maryland,Flat/Apartment,1,2,46.5,18,1,1,0.09,45.4
+Victoria Island,Detached house,4,5,145.8,0,1,1,3.5,650.3
+Lekki (Ajah),Flat/Apartment,3,2,97.1,5,1,0,0.92,89.6
+Maryland,Terraced duplex,3,3,101.5,19,0,0,3.0,108.0
+Ikeja GRA,Flat/Apartment,2,3,68.1,10,0,0,1.75,73.9
+Maryland,Flat/Apartment,1,2,40.7,1,0,0,0.64,53.0
+Lekki Phase 1,Terraced duplex,4,3,149.5,13,1,1,0.2,353.2
+Victoria Island,Terraced duplex,4,4,153.3,0,1,1,0.73,430.8
+Ikorodu,Detached house,4,3,172.6,17,0,1,1.62,129.1
+Lekki (Ajah),Flat/Apartment,2,1,76.1,16,1,0,0.02,63.1
+Ikeja GRA,Flat/Apartment,1,1,38.2,16,0,1,4.77,67.8
+Maryland,Flat/Apartment,2,1,83.8,15,1,1,0.96,64.9
+Lekki Phase 1,Flat/Apartment,3,4,120.7,4,1,0,3.46,170.8
+Maryland,Terraced duplex,3,3,93.4,16,1,0,2.2,99.3
+Lekki (Ajah),Flat/Apartment,3,2,117.6,18,0,1,3.33,95.0
+Lekki Phase 1,Flat/Apartment,3,4,128.2,15,0,1,0.27,168.4
+Lekki Phase 1,Flat/Apartment,1,1,33.6,25,1,0,0.13,73.0
+Ikeja GRA,Terraced duplex,3,2,130.3,0,1,1,0.79,278.7
+Ikeja GRA,Flat/Apartment,1,1,37.4,6,1,1,0.38,89.9
+Ikorodu,Flat/Apartment,1,2,,14,1,0,0.36,25.6
+Victoria Island,Terraced duplex,3,3,122.6,2,0,1,1.85,322.3
+Victoria Island,Flat/Apartment,2,3,59.4,16,0,1,3.57,100.0
+Ikoyi,Detached house,6,7,174.5,12,0,0,0.9,829.8
+Yaba,Flat/Apartment,1,1,57.0,5,0,0,1.68,45.9
+Surulere,Flat/Apartment,1,1,60.6,12,0,1,0.04,57.9
+Ikeja GRA,Flat/Apartment,2,2,73.6,24,1,1,1.67,113.3
+Yaba,Detached house,4,5,133.4,28,1,1,0.02,207.7
+Yaba,Flat/Apartment,1,1,43.1,10,0,0,0.35,48.1
+Victoria Island,Flat/Apartment,3,3,116.0,8,0,0,2.82,154.2
+Lekki Phase 1,Flat/Apartment,1,1,30.0,3,1,0,1.2,86.1
+Maryland,Flat/Apartment,1,1,43.8,24,1,1,0.43,43.2
+Lekki (Ajah),Flat/Apartment,3,4,136.8,16,1,1,2.5,152.1
+Maryland,Detached house,6,7,225.4,25,1,1,0.52,534.3
+Ikeja GRA,Detached house,4,5,107.8,12,0,1,0.79,348.5
+Lekki Phase 1,Flat/Apartment,1,1,,4,1,1,2.8,103.6
+Victoria Island,Detached house,6,5,182.1,4,1,1,1.31,911.2
+Lekki Phase 1,Flat/Apartment,1,1,30.0,28,1,1,1.26,78.3
+Lekki (Ajah),Terraced duplex,3,3,126.3,20,0,1,0.04,135.4
+Lekki (Ajah),Flat/Apartment,2,3,58.2,17,0,0,2.53,49.1
+Lekki (Ajah),Flat/Apartment,2,3,54.5,28,0,1,0.13,69.7
+Ikeja GRA,Flat/Apartment,1,2,37.7,26,1,1,0.21,53.3
+Ikeja GRA,Flat/Apartment,1,1,30.0,11,1,1,0.74,85.7
+Victoria Island,Detached house,5,4,223.2,24,1,0,1.74,790.5
+Lekki Phase 1,Flat/Apartment,3,2,118.3,2,1,0,2.63,192.8
+Maryland,Flat/Apartment,1,1,36.5,15,1,0,0.17,40.2
+Victoria Island,Flat/Apartment,3,3,,1,0,1,1.37,284.0
+Surulere,Terraced duplex,4,5,134.4,26,1,1,1.14,104.9
+Ikeja GRA,Flat/Apartment,2,2,72.6,20,0,1,1.35,107.7
+Surulere,Flat/Apartment,1,1,32.3,10,1,1,2.05,35.4
+Lekki (Ajah),Flat/Apartment,2,3,60.9,8,1,0,1.83,55.4
+Lekki (Ajah),Detached house,5,6,173.8,9,1,1,0.98,288.2
+Ikeja GRA,Flat/Apartment,1,1,30.0,14,1,0,1.6,53.4
+Ikorodu,Flat/Apartment,3,2,85.3,18,0,0,0.21,32.8
+Lekki (Ajah),Terraced duplex,4,5,116.0,28,1,0,0.52,111.2
+Victoria Island,Flat/Apartment,1,1,37.0,11,1,0,0.17,92.0
+Victoria Island,Terraced duplex,4,3,146.1,1,1,1,0.63,472.4
+Ikorodu,Detached house,5,5,184.3,6,1,1,1.43,198.1
+Lekki (Ajah),Terraced duplex,3,4,101.8,30,0,1,0.11,115.5
+Ikoyi,Flat/Apartment,1,1,49.4,25,1,1,1.29,112.1
+Yaba,Detached house,5,5,152.6,4,0,1,0.1,425.9
+Ikorodu,Flat/Apartment,3,2,106.3,25,0,0,0.22,28.0
+Yaba,Flat/Apartment,3,3,137.6,6,0,0,1.32,100.1
+Ikoyi,Detached house,5,5,163.0,2,0,1,0.28,873.6
+Lekki (Ajah),Detached house,6,5,234.8,17,1,1,0.09,649.4
+Lekki Phase 1,Terraced duplex,3,2,113.8,21,1,1,0.07,275.6
+Victoria Island,Flat/Apartment,2,1,61.2,25,1,1,2.04,113.1
+Maryland,Flat/Apartment,2,3,89.7,28,1,1,0.81,74.0
+Lekki (Ajah),Flat/Apartment,2,1,81.1,30,1,1,0.09,66.8
+Ikoyi,Flat/Apartment,2,2,89.5,25,0,0,1.44,200.9
+Ikorodu,Terraced duplex,4,5,153.4,28,1,0,1.16,69.7
+Maryland,Flat/Apartment,2,2,71.0,4,1,1,3.43,79.1
+Ikorodu,Detached house,4,5,153.8,8,1,1,1.42,156.8
+Lekki Phase 1,Terraced duplex,3,2,104.6,2,0,1,0.12,258.1
+Lekki Phase 1,Terraced duplex,3,2,118.9,26,1,1,0.46,240.8
+Ikeja GRA,Terraced duplex,4,5,140.9,13,0,0,0.08,312.9
+Yaba,Flat/Apartment,2,3,87.5,6,1,1,0.89,83.1
+Ikorodu,Terraced duplex,4,3,172.3,27,1,1,2.09,83.5
+Maryland,Flat/Apartment,3,3,83.0,22,1,0,2.79,50.9
+Maryland,Flat/Apartment,3,3,122.7,28,1,1,2.05,58.4
+Lekki (Ajah),Terraced duplex,4,3,112.6,7,1,1,0.62,211.9
+Yaba,Flat/Apartment,1,2,57.2,0,1,1,0.23,77.0
+Ikoyi,Detached house,6,7,206.5,20,1,1,1.24,1142.2
+Ikeja GRA,Detached house,4,4,174.3,27,1,0,1.2,381.7
+Victoria Island,Detached house,5,6,203.0,12,1,1,0.99,1050.1
+Ikoyi,Flat/Apartment,3,2,131.2,19,1,1,2.2,245.4
+Ikoyi,Flat/Apartment,3,4,91.6,21,1,0,0.37,213.0
+Lekki (Ajah),Flat/Apartment,3,3,93.7,20,0,1,0.05,84.2
+Lekki (Ajah),Flat/Apartment,3,2,87.5,7,1,0,0.95,82.1
+Surulere,Flat/Apartment,3,4,106.2,7,0,1,0.02,71.9
+Victoria Island,Terraced duplex,4,3,138.9,3,0,0,0.08,348.3
+Ikoyi,Detached house,4,3,141.5,19,0,1,1.78,534.9
+Yaba,Flat/Apartment,1,1,46.1,7,1,1,1.04,46.6
+Yaba,Detached house,6,5,237.4,29,1,0,1.0,416.8
+Surulere,Flat/Apartment,2,1,94.2,19,1,0,0.72,53.1
+Surulere,Detached house,4,3,179.1,18,1,1,0.55,321.4
+Yaba,Detached house,4,4,138.0,22,1,0,0.7,178.0
+Yaba,Terraced duplex,4,3,146.3,28,0,1,0.01,124.6
+Surulere,Detached house,4,3,178.6,12,1,1,0.69,309.3
+Victoria Island,Terraced duplex,4,4,147.5,21,0,0,0.95,241.9
+Lekki Phase 1,Terraced duplex,3,2,131.1,5,1,1,1.29,397.7
+Surulere,Flat/Apartment,3,4,103.5,7,1,1,0.5,87.0
+Lekki Phase 1,Flat/Apartment,1,1,30.0,17,1,1,1.51,90.9
+Ikeja GRA,Flat/Apartment,1,1,61.3,10,0,0,0.17,94.4
+Lekki Phase 1,Detached house,6,6,220.0,17,1,1,0.07,788.2
+Lekki (Ajah),Flat/Apartment,2,3,82.9,8,0,1,1.78,86.9
+Ikorodu,Terraced duplex,4,3,163.8,23,0,1,1.23,71.6
+Yaba,Flat/Apartment,3,3,134.2,9,1,0,1.3,107.1
+Lekki (Ajah),Terraced duplex,3,3,98.5,12,0,1,2.43,119.6
+Lekki Phase 1,Detached house,5,6,173.4,20,1,1,0.66,663.4
+Surulere,Terraced duplex,4,5,143.0,21,1,1,2.58,146.0
+Yaba,Flat/Apartment,2,1,95.9,15,0,1,1.32,71.9
+Lekki (Ajah),Terraced duplex,3,2,90.0,23,0,1,1.03,113.8
+Ikorodu,Flat/Apartment,2,1,58.4,27,0,0,0.06,21.9
+Surulere,Detached house,4,5,113.2,2,1,1,0.57,200.7
+Maryland,Flat/Apartment,3,4,100.7,6,1,1,0.52,106.6
+Yaba,Flat/Apartment,3,3,111.9,30,0,1,0.14,74.0
+Ikorodu,Detached house,5,6,121.6,4,1,1,0.17,158.4
+Yaba,Detached house,4,4,159.7,3,0,0,0.15,296.9
+Surulere,Detached house,4,5,145.4,2,1,1,0.52,262.8
+Ikorodu,Flat/Apartment,2,3,58.1,13,0,0,1.31,29.6
+Victoria Island,Terraced duplex,4,5,135.4,7,0,1,1.7,319.0
+Ikeja GRA,Detached house,4,5,178.1,20,1,0,0.36,544.6
+Yaba,Terraced duplex,3,2,119.5,22,1,0,0.08,112.3
+Victoria Island,Flat/Apartment,3,4,103.8,19,0,1,0.55,209.2
+Surulere,Flat/Apartment,1,2,30.0,5,1,0,0.59,44.1
+Surulere,Flat/Apartment,3,4,84.9,24,1,1,0.55,53.4
+Maryland,Flat/Apartment,2,2,74.1,19,1,1,0.13,68.8
+Lekki (Ajah),Flat/Apartment,1,1,30.0,4,0,1,0.06,67.4
+Ikeja GRA,Flat/Apartment,1,2,40.8,28,1,1,0.6,70.7
+Maryland,Terraced duplex,4,4,144.0,8,0,1,3.94,172.7
+Lekki (Ajah),Detached house,6,6,217.4,19,1,1,1.4,700.5
+Ikorodu,Flat/Apartment,2,3,50.8,20,1,1,2.78,20.1
+Lekki (Ajah),Flat/Apartment,2,3,96.9,6,1,1,0.82,99.5
+Lekki (Ajah),Detached house,5,5,166.8,10,0,1,0.58,456.5
+Lekki Phase 1,Detached house,5,5,149.6,23,0,0,0.23,417.2
+Lekki Phase 1,Detached house,5,4,223.1,29,0,1,1.72,668.9
+Lekki (Ajah),Flat/Apartment,3,4,112.2,26,1,1,2.19,78.9
+Lekki Phase 1,Terraced duplex,4,5,143.9,22,1,1,2.63,211.9
+Ikorodu,Terraced duplex,3,2,100.6,16,0,1,0.19,59.5
+Maryland,Flat/Apartment,3,2,133.1,15,0,0,0.35,96.0
+Victoria Island,Flat/Apartment,2,2,87.8,11,1,1,0.64,212.3
+Victoria Island,Detached house,4,3,177.0,5,1,1,2.97,827.0
+Victoria Island,Flat/Apartment,2,1,86.7,18,1,1,1.8,132.2
+Maryland,Flat/Apartment,3,3,98.9,5,1,1,0.26,76.2
+Victoria Island,Flat/Apartment,1,1,40.1,3,1,1,2.21,128.4
+Surulere,Terraced duplex,4,3,171.2,26,0,0,1.69,145.9
+Lekki (Ajah),Flat/Apartment,2,2,61.9,20,1,1,0.17,68.3
+Lekki Phase 1,Terraced duplex,3,3,111.1,27,0,1,2.21,201.1
+Lekki Phase 1,Flat/Apartment,3,2,122.4,7,1,1,0.87,245.2
+Surulere,Flat/Apartment,2,1,91.2,17,1,1,2.38,51.4
+Victoria Island,Flat/Apartment,1,1,30.0,19,1,0,1.43,86.9
+Ikorodu,Flat/Apartment,2,2,71.9,27,0,0,0.1,27.5
+Yaba,Detached house,5,5,226.0,9,1,1,0.35,558.1
+Lekki Phase 1,Flat/Apartment,3,4,101.7,12,0,1,2.84,138.3
+Lekki Phase 1,Terraced duplex,4,5,122.6,11,1,1,1.52,287.1
+Yaba,Detached house,6,7,211.3,4,0,1,1.66,593.7
+Yaba,Flat/Apartment,2,2,80.9,28,1,1,0.51,57.9
+Lekki (Ajah),Flat/Apartment,3,4,90.8,11,1,1,0.59,93.5
+Lekki (Ajah),Flat/Apartment,2,3,69.8,10,0,1,0.64,77.4
+Ikeja GRA,Flat/Apartment,1,2,30.0,12,1,0,0.03,68.9
+Maryland,Detached house,6,6,187.2,24,1,1,0.81,335.0
+Ikeja GRA,Flat/Apartment,3,4,90.4,5,1,1,0.93,158.5
+Ikorodu,Terraced duplex,4,4,116.8,3,1,0,0.96,76.5
+Yaba,Flat/Apartment,3,3,88.0,3,0,0,0.12,74.2
+Yaba,Flat/Apartment,2,1,58.8,21,0,0,0.34,44.2
+Ikeja GRA,Flat/Apartment,1,2,50.2,0,1,1,2.35,116.2
+Surulere,Detached house,6,5,240.1,2,0,1,0.22,496.1
+Ikeja GRA,Terraced duplex,4,4,142.8,15,1,0,0.35,266.0
+Surulere,Terraced duplex,3,4,121.3,15,1,0,0.6,110.6
+Lekki Phase 1,Flat/Apartment,2,3,53.4,20,0,0,2.7,76.4
+Lekki (Ajah),Flat/Apartment,3,3,119.3,27,1,1,2.2,97.0
+Ikorodu,Detached house,5,4,139.5,0,0,0,3.53,110.5
+Lekki (Ajah),Terraced duplex,3,4,97.4,8,1,0,0.54,110.2
+Ikorodu,Terraced duplex,3,4,94.5,8,1,1,2.74,74.5
+Maryland,Flat/Apartment,2,3,97.7,8,0,1,0.91,81.3
+Yaba,Flat/Apartment,3,4,104.0,15,1,1,0.07,101.2
+Ikoyi,Detached house,6,7,268.2,28,1,0,1.09,1566.1
+Surulere,Flat/Apartment,3,4,98.0,12,0,0,2.51,56.4
+Yaba,Flat/Apartment,3,3,100.9,13,1,0,0.08,74.8
+Lekki (Ajah),Terraced duplex,4,3,154.0,6,1,1,0.66,199.1
+Ikorodu,Flat/Apartment,1,1,59.7,19,0,1,0.17,23.9
+Ikeja GRA,Terraced duplex,4,3,132.5,6,1,1,0.01,318.4
+Victoria Island,Terraced duplex,4,3,140.8,22,0,1,2.86,287.8
+Victoria Island,Flat/Apartment,1,1,51.9,17,0,1,3.44,107.9
+Lekki Phase 1,Flat/Apartment,1,1,31.9,22,0,0,0.8,50.3
+Yaba,Flat/Apartment,3,2,67.7,4,1,1,0.9,66.8
+Ikorodu,Flat/Apartment,1,1,37.6,29,0,1,0.1,19.6
+Victoria Island,Flat/Apartment,2,1,77.8,20,1,1,1.86,118.4
+Victoria Island,Flat/Apartment,2,3,50.1,29,1,1,0.58,126.3
+Yaba,Flat/Apartment,2,1,72.4,29,1,1,0.19,55.2
+Lekki (Ajah),Flat/Apartment,2,3,69.6,2,1,1,1.26,82.5
+Lekki (Ajah),Flat/Apartment,2,1,78.4,12,1,1,0.65,66.4
+Ikorodu,Terraced duplex,3,4,113.7,1,0,1,1.16,74.0
+Maryland,Flat/Apartment,2,2,57.3,5,1,1,0.7,54.8
+Maryland,Flat/Apartment,1,1,43.9,23,1,1,0.4,51.7
+Surulere,Terraced duplex,4,4,169.4,10,1,0,2.34,165.4
+Victoria Island,Terraced duplex,4,3,186.1,6,1,1,1.31,559.0
+Ikoyi,Terraced duplex,4,4,128.8,11,1,0,1.48,322.1
+Yaba,Terraced duplex,3,3,145.2,21,0,1,4.73,138.5
+Maryland,Flat/Apartment,1,2,36.6,27,1,0,0.95,34.9
+Victoria Island,Detached house,6,5,221.3,3,0,0,0.4,1282.0
+Ikeja GRA,Terraced duplex,3,2,116.9,20,0,1,0.81,205.2
+Lekki (Ajah),Flat/Apartment,3,4,116.0,14,1,1,0.29,104.9
+Lekki (Ajah),Terraced duplex,3,3,123.5,1,1,0,1.15,162.9
+Lekki Phase 1,Terraced duplex,4,3,138.9,13,1,1,0.88,383.5
+Lekki Phase 1,Terraced duplex,4,4,115.9,9,0,0,1.11,258.6
+Lekki Phase 1,Flat/Apartment,3,3,129.4,13,1,0,3.5,186.1
+Ikoyi,Terraced duplex,3,3,121.8,2,1,0,0.63,359.0
+Yaba,Terraced duplex,4,3,167.9,17,0,1,2.85,193.4
+Lekki (Ajah),Terraced duplex,3,4,81.0,7,1,0,2.99,94.2
+Surulere,Flat/Apartment,1,1,51.8,3,0,0,1.89,44.7
+Yaba,Flat/Apartment,1,1,51.1,12,0,1,0.68,60.9
+Maryland,Detached house,4,5,155.2,13,0,0,0.54,253.2
+Lekki (Ajah),Flat/Apartment,3,2,129.0,14,1,1,1.64,114.3
+Ikorodu,Terraced duplex,3,2,142.6,30,1,1,5.16,52.4
+Lekki (Ajah),Flat/Apartment,1,1,30.0,22,1,1,8.71,32.4
+Yaba,Terraced duplex,4,3,137.1,1,1,0,2.48,171.9
+Surulere,Terraced duplex,3,4,114.4,3,0,1,0.33,135.1
+Lekki (Ajah),Terraced duplex,3,2,124.1,24,0,1,0.13,132.6
+Lekki (Ajah),Detached house,5,5,166.9,10,0,0,0.75,343.8
+Yaba,Flat/Apartment,2,3,93.0,17,1,1,0.08,74.9
+Ikoyi,Flat/Apartment,3,2,95.7,23,1,1,2.2,142.4
+Ikeja GRA,Flat/Apartment,1,2,52.3,5,1,0,0.59,101.5
+Victoria Island,Flat/Apartment,3,3,74.5,17,0,1,2.47,103.0
+Lekki Phase 1,Flat/Apartment,3,3,125.0,20,0,0,0.57,125.7
+Yaba,Detached house,5,6,178.7,27,1,0,1.32,256.8
+Maryland,Flat/Apartment,3,4,109.7,10,0,1,1.37,100.9
+Maryland,Terraced duplex,3,3,95.0,2,1,1,0.68,146.5
+Lekki Phase 1,Terraced duplex,4,3,177.0,14,1,1,0.2,606.6
+Ikoyi,Flat/Apartment,3,3,105.7,20,1,0,0.54,186.5
+Ikeja GRA,Flat/Apartment,2,1,94.1,6,1,0,2.05,111.8
+Lekki (Ajah),Flat/Apartment,3,3,100.1,30,0,1,0.59,72.4
+Lekki (Ajah),Flat/Apartment,1,1,35.0,30,1,0,1.33,32.5
+Surulere,Flat/Apartment,3,4,78.5,0,1,0,0.15,78.9
+Surulere,Terraced duplex,3,2,114.0,28,0,1,0.43,76.2
+Yaba,Terraced duplex,3,4,113.0,30,0,1,1.12,102.0
+Yaba,Flat/Apartment,1,2,55.2,15,1,1,1.69,59.7
+Yaba,Flat/Apartment,2,3,63.7,16,0,1,1.2,57.6
+Yaba,Detached house,6,7,199.4,14,1,1,0.52,526.8
+Maryland,Flat/Apartment,2,1,76.4,17,1,1,0.88,68.0
+Maryland,Flat/Apartment,2,1,65.4,12,0,1,0.12,64.2
+Maryland,Terraced duplex,3,3,102.6,1,0,0,0.74,121.5
+Ikorodu,Terraced duplex,3,3,96.5,17,0,1,0.32,48.6
+Ikoyi,Detached house,5,6,208.3,26,1,0,0.06,972.0
+Lekki (Ajah),Flat/Apartment,1,1,30.0,19,1,1,1.18,41.1
+Surulere,Terraced duplex,4,4,144.4,19,1,0,0.39,106.3
+Lekki (Ajah),Flat/Apartment,2,3,80.9,23,0,1,1.46,55.1
+Yaba,Flat/Apartment,2,2,52.5,28,1,1,0.24,58.5
+Victoria Island,Flat/Apartment,3,4,106.7,4,1,1,0.68,209.8
+Lekki Phase 1,Flat/Apartment,1,1,53.5,21,0,1,1.85,97.1
+Lekki (Ajah),Flat/Apartment,1,1,46.8,28,0,0,2.14,38.5
+Victoria Island,Flat/Apartment,1,1,34.9,24,1,1,0.68,94.2
+Lekki (Ajah),Terraced duplex,4,5,135.0,2,1,1,2.46,210.0
+Lekki Phase 1,Terraced duplex,3,2,97.5,7,1,0,1.37,249.4
+Ikorodu,Flat/Apartment,1,1,34.9,28,0,1,4.19,13.7
+Lekki (Ajah),Flat/Apartment,3,2,135.3,4,0,1,0.76,130.5
+Lekki (Ajah),Terraced duplex,4,4,126.1,6,0,0,1.96,143.6
+Surulere,Flat/Apartment,2,1,64.6,22,1,0,1.47,34.6
+Yaba,Flat/Apartment,2,2,85.0,15,0,0,4.66,42.3
+Victoria Island,Detached house,6,6,220.5,29,1,1,0.65,900.3
+Lekki Phase 1,Flat/Apartment,2,3,65.9,25,0,1,1.27,88.7
+Yaba,Flat/Apartment,2,1,48.1,4,0,1,0.97,57.7
+Lekki Phase 1,Terraced duplex,3,2,133.4,10,1,0,0.74,294.9
+Lekki Phase 1,Flat/Apartment,3,2,87.6,15,1,0,1.82,125.7
+Yaba,Flat/Apartment,3,3,,3,1,1,1.32,109.5
+Ikeja GRA,Terraced duplex,4,4,166.9,12,1,0,1.69,385.7
+Lekki Phase 1,Terraced duplex,3,2,123.5,21,1,1,0.32,225.2
+Yaba,Detached house,4,5,,1,1,0,0.66,363.9
+Yaba,Flat/Apartment,2,2,56.3,22,1,1,0.14,55.2
+Victoria Island,Flat/Apartment,1,1,31.9,22,0,0,0.12,92.3
+Lekki Phase 1,Flat/Apartment,3,4,97.8,12,1,0,2.09,155.4
+Lekki (Ajah),Flat/Apartment,1,1,46.3,27,1,0,1.77,42.6
+Ikorodu,Flat/Apartment,3,4,98.9,20,1,1,0.07,45.9
+Victoria Island,Flat/Apartment,3,2,88.3,10,0,1,0.02,181.3
+Lekki (Ajah),Flat/Apartment,2,1,58.2,26,0,1,1.47,45.5
+Lekki Phase 1,Flat/Apartment,1,2,36.9,27,1,0,0.35,84.6
+Surulere,Flat/Apartment,3,2,87.4,0,0,1,1.3,62.7
+Ikorodu,Terraced duplex,3,3,67.7,13,1,1,0.44,45.2
+Victoria Island,Terraced duplex,3,4,124.2,20,0,1,1.4,329.8
+Ikorodu,Flat/Apartment,1,2,45.2,22,0,1,1.78,20.7
+Surulere,Terraced duplex,4,3,128.7,19,1,1,0.2,121.4
+Lekki Phase 1,Flat/Apartment,3,4,107.3,30,0,1,3.01,172.8
+Maryland,Flat/Apartment,1,1,30.0,14,1,1,1.53,49.4
+Lekki (Ajah),Flat/Apartment,3,4,124.4,5,0,1,0.3,119.3
+Surulere,Terraced duplex,3,4,105.9,6,1,0,0.71,104.1
+Victoria Island,Detached house,5,5,165.4,25,0,0,3.1,580.1
+Lekki (Ajah),Terraced duplex,3,2,120.6,10,1,1,0.07,169.0
+Ikeja GRA,Flat/Apartment,1,2,31.2,29,0,1,0.06,58.1
+Ikorodu,Terraced duplex,3,4,109.3,12,0,0,1.24,63.0
+Ikorodu,Flat/Apartment,2,2,73.5,12,0,1,2.56,24.4
+Ikeja GRA,Terraced duplex,4,4,166.5,25,0,1,1.11,331.3
+Victoria Island,Detached house,4,4,152.8,15,0,1,0.35,723.2
+Lekki (Ajah),Terraced duplex,3,3,124.5,22,1,1,1.59,174.5
+Lekki (Ajah),Flat/Apartment,3,4,135.2,24,1,0,0.84,89.2
+Maryland,Flat/Apartment,1,1,41.0,15,1,1,0.03,54.7
+Surulere,Flat/Apartment,3,2,85.8,29,1,1,0.91,64.6
+Lekki (Ajah),Terraced duplex,3,3,81.3,9,1,0,0.27,121.6
+Lekki (Ajah),Terraced duplex,4,5,143.5,22,0,1,0.89,171.1
+Surulere,Terraced duplex,3,4,116.6,27,0,1,1.76,109.0
+Victoria Island,Flat/Apartment,1,2,30.0,12,1,1,0.41,98.6
+Ikorodu,Terraced duplex,4,4,181.3,1,0,0,1.29,112.6
+Yaba,Flat/Apartment,3,2,127.9,6,1,1,1.26,121.0
+Lekki (Ajah),Detached house,6,5,226.5,11,1,1,1.08,558.5
+Surulere,Detached house,6,6,225.6,9,0,1,0.23,460.3
+Lekki (Ajah),Flat/Apartment,2,2,63.8,10,1,1,0.17,83.2
+Ikoyi,Terraced duplex,4,5,172.1,21,0,1,0.15,574.5
+Lekki (Ajah),Terraced duplex,4,3,188.2,15,0,1,3.56,214.8
+Victoria Island,Flat/Apartment,2,3,65.1,2,0,1,0.17,147.1
+Victoria Island,Flat/Apartment,3,4,80.6,1,1,1,0.88,176.2
+Lekki (Ajah),Flat/Apartment,1,1,50.4,18,0,1,0.9,47.1
+Ikorodu,Terraced duplex,4,3,162.1,13,1,1,0.93,91.6
+Lekki Phase 1,Flat/Apartment,2,1,68.0,19,1,0,1.09,88.6
+Ikeja GRA,Flat/Apartment,1,1,52.4,4,0,1,1.04,132.7
+Maryland,Terraced duplex,3,3,139.7,30,1,0,1.65,115.5
+Ikorodu,Flat/Apartment,3,2,135.0,1,0,0,0.01,53.1
+Ikorodu,Terraced duplex,4,5,135.8,7,0,1,1.68,93.0
+Yaba,Flat/Apartment,2,1,61.1,30,1,1,2.05,41.0
+Yaba,Flat/Apartment,2,2,72.4,19,1,1,0.37,62.5
+Yaba,Flat/Apartment,1,2,33.3,25,1,1,0.94,48.9
+Yaba,Flat/Apartment,2,1,67.3,0,1,1,0.78,69.6
+Ikeja GRA,Detached house,4,4,136.7,10,1,1,0.07,511.2
+Lekki (Ajah),Terraced duplex,3,2,102.0,12,1,1,0.85,123.6
+Lekki Phase 1,Flat/Apartment,2,3,69.5,20,1,1,0.47,125.0
+Victoria Island,Flat/Apartment,3,2,116.7,19,1,1,0.04,249.8
+Lekki (Ajah),Flat/Apartment,3,2,140.2,7,0,0,0.11,132.1
+Surulere,Detached house,4,3,168.5,0,1,0,0.28,281.2
+Yaba,Detached house,5,5,210.9,27,1,0,0.3,391.2
+Lekki Phase 1,Flat/Apartment,3,3,128.9,25,0,1,0.3,183.4
+Ikorodu,Flat/Apartment,1,1,30.0,19,0,1,1.31,18.8
+Victoria Island,Flat/Apartment,1,1,30.0,29,0,1,1.46,71.3
+Maryland,Flat/Apartment,3,4,131.9,13,1,1,0.11,134.5
+Yaba,Flat/Apartment,1,1,34.6,8,0,1,0.07,59.4
+Yaba,Flat/Apartment,2,1,59.3,8,1,1,0.39,68.3
+Lekki (Ajah),Flat/Apartment,3,2,98.9,5,1,0,0.33,89.9
+Ikorodu,Terraced duplex,4,5,142.1,13,0,0,0.55,69.5
+Victoria Island,Terraced duplex,4,5,118.3,4,1,1,0.08,388.0
+Victoria Island,Terraced duplex,4,4,128.3,23,0,1,0.09,305.2
+Ikeja GRA,Terraced duplex,3,3,109.7,14,0,1,0.15,215.8
+Lekki (Ajah),Flat/Apartment,1,1,41.1,24,1,1,0.1,56.0
+Lekki (Ajah),Flat/Apartment,2,1,59.2,10,1,0,3.3,55.0
+Ikeja GRA,Flat/Apartment,3,3,83.0,1,0,0,0.87,130.0
+Victoria Island,Flat/Apartment,3,2,120.2,3,1,1,0.44,219.8
+Maryland,Flat/Apartment,2,2,83.9,30,1,0,1.27,53.8
+Yaba,Flat/Apartment,1,2,30.0,13,0,0,0.02,51.7
+Victoria Island,Flat/Apartment,2,3,47.6,16,1,1,1.41,118.8
+Surulere,Flat/Apartment,1,2,43.1,17,1,0,0.01,31.9
+Ikeja GRA,Detached house,4,5,181.4,28,0,1,0.15,541.3
+Surulere,Detached house,6,6,258.8,22,1,1,1.95,601.3
+Surulere,Terraced duplex,3,3,113.4,1,1,1,0.04,147.7
+Maryland,Flat/Apartment,2,1,74.2,19,1,1,0.4,57.8
+Ikoyi,Flat/Apartment,3,4,109.7,26,0,1,1.45,209.7
+Maryland,Detached house,5,4,140.9,18,1,0,0.33,177.5
+Ikeja GRA,Terraced duplex,4,4,155.0,18,0,1,1.25,283.9
+Lekki Phase 1,Terraced duplex,3,2,78.9,20,1,1,0.28,162.3
+Lekki (Ajah),Terraced duplex,4,3,,2,0,0,1.78,235.4
+Lekki (Ajah),Detached house,4,4,147.5,12,0,1,0.14,263.8
+Ikorodu,Terraced duplex,4,3,144.7,0,1,0,2.5,108.9
+Ikeja GRA,Flat/Apartment,2,2,65.3,16,1,1,1.88,131.1
+Victoria Island,Flat/Apartment,3,3,106.4,7,1,0,6.7,206.5
+Surulere,Detached house,5,5,150.3,19,1,1,0.16,265.7
+Ikeja GRA,Flat/Apartment,2,2,65.7,28,0,1,1.38,74.2
+Ikorodu,Flat/Apartment,1,2,56.7,19,1,1,1.52,26.1
+Victoria Island,Flat/Apartment,2,1,48.9,20,0,1,0.22,123.4
+Ikorodu,Flat/Apartment,2,1,99.6,1,0,1,2.31,41.6
+Ikorodu,Flat/Apartment,2,3,96.2,10,1,1,0.93,40.4
+Victoria Island,Terraced duplex,3,4,99.2,18,1,0,1.47,242.6
+Ikeja GRA,Terraced duplex,3,2,142.1,9,0,1,1.03,235.5
+Ikoyi,Terraced duplex,4,5,143.7,1,0,1,0.74,547.0
+Ikeja GRA,Terraced duplex,3,3,122.6,22,1,1,0.32,221.0
+Victoria Island,Flat/Apartment,2,1,71.5,15,1,1,0.77,169.0
+Ikorodu,Terraced duplex,3,3,102.6,12,0,1,0.19,66.3
+Lekki Phase 1,Flat/Apartment,3,4,102.7,28,0,0,2.98,108.9
+Yaba,Flat/Apartment,3,3,120.9,2,1,1,0.64,145.5
+Yaba,Flat/Apartment,3,2,116.3,6,0,0,0.41,69.7
+Lekki (Ajah),Terraced duplex,3,4,144.8,19,1,1,1.06,156.2
+Lekki Phase 1,Terraced duplex,4,3,152.8,30,0,1,0.46,248.2
+Maryland,Terraced duplex,4,5,101.9,15,1,0,0.61,131.2
+Victoria Island,Terraced duplex,3,3,99.9,21,0,0,0.37,281.6
+Lekki Phase 1,Flat/Apartment,1,1,30.0,27,1,0,1.76,71.2
+Lekki (Ajah),Terraced duplex,4,3,126.0,2,0,1,0.01,189.4
+Yaba,Detached house,6,7,232.0,3,1,1,0.09,739.6
+Lekki (Ajah),Flat/Apartment,2,1,67.0,18,1,1,0.78,51.9
+Ikoyi,Terraced duplex,4,4,143.3,20,1,0,0.02,366.2
+Yaba,Flat/Apartment,3,3,100.1,23,0,0,1.49,76.1
+Surulere,Flat/Apartment,2,3,85.1,23,1,1,0.98,59.3
+Surulere,Terraced duplex,4,4,142.2,3,1,1,1.59,150.8
+Ikeja GRA,Flat/Apartment,3,4,83.9,15,0,1,0.28,124.9
+Lekki (Ajah),Flat/Apartment,1,1,52.1,0,1,1,1.12,65.0
+Victoria Island,Flat/Apartment,3,2,110.3,24,0,1,0.45,137.0
+Ikeja GRA,Flat/Apartment,2,3,63.5,30,0,0,0.35,75.1
+Yaba,Terraced duplex,4,3,153.2,27,0,1,0.78,141.6
+Lekki (Ajah),Terraced duplex,3,2,85.8,30,1,1,0.38,83.6
+Maryland,Flat/Apartment,2,2,65.7,22,1,1,1.18,55.1
